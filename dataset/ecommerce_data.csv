@@ -1,0 +1,2001 @@
+Order_ID,Customer_ID,Order_Date,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,City
+ORD1001,CUST103,2026-03-12,Headphones,Electronics,3,2500,7500,Net Banking,Delhi
+ORD1002,CUST103,2025-05-02,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Ahmedabad
+ORD1003,CUST100,2026-10-26,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Ahmedabad
+ORD1004,CUST294,2026-01-21,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD1005,CUST022,2025-09-10,Python Book,Books,1,600,600,Debit Card,Chennai
+ORD1006,CUST170,2026-04-21,Business Book,Books,3,700,2100,Cash on Delivery,Kolkata
+ORD1007,CUST244,2026-05-20,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Hyderabad
+ORD1008,CUST167,2025-10-01,Python Book,Books,4,600,2400,Credit Card,Bangalore
+ORD1009,CUST265,2025-12-12,Mobile,Electronics,4,20000,80000,Cash on Delivery,Kolkata
+ORD1010,CUST264,2025-02-04,T-Shirt,Clothing,4,800,3200,Credit Card,Ahmedabad
+ORD1011,CUST002,2026-01-25,Jeans,Clothing,4,1800,7200,Net Banking,Kolkata
+ORD1012,CUST218,2026-07-10,Jeans,Clothing,4,1800,7200,Cash on Delivery,Hyderabad
+ORD1013,CUST190,2025-10-23,Smartwatch,Electronics,5,5000,25000,Credit Card,Kolkata
+ORD1014,CUST053,2025-08-05,Business Book,Books,4,700,2800,Net Banking,Hyderabad
+ORD1015,CUST157,2025-01-15,Laptop,Electronics,1,45000,45000,UPI,Ahmedabad
+ORD1016,CUST129,2026-10-10,Novel,Books,3,400,1200,Debit Card,Hyderabad
+ORD1017,CUST163,2026-02-23,Headphones,Electronics,5,2500,12500,Credit Card,Kolkata
+ORD1018,CUST041,2025-01-28,Mixer,Home & Kitchen,4,3500,14000,Credit Card,Hyderabad
+ORD1019,CUST048,2026-05-18,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Mumbai
+ORD1020,CUST214,2026-07-01,Headphones,Electronics,5,2500,12500,Debit Card,Hyderabad
+ORD1021,CUST005,2025-08-06,Furniture,Home & Kitchen,3,12000,36000,UPI,Kolkata
+ORD1022,CUST015,2026-07-08,Python Book,Books,3,600,1800,UPI,Mumbai
+ORD1023,CUST096,2026-04-30,Furniture,Home & Kitchen,5,12000,60000,Debit Card,Delhi
+ORD1024,CUST036,2026-06-09,Novel,Books,3,400,1200,Debit Card,Pune
+ORD1025,CUST284,2026-08-01,T-Shirt,Clothing,1,800,800,Net Banking,Pune
+ORD1026,CUST284,2025-01-28,Business Book,Books,4,700,2800,Debit Card,Ahmedabad
+ORD1027,CUST231,2025-07-09,Laptop,Electronics,1,45000,45000,Debit Card,Pune
+ORD1028,CUST121,2026-09-20,Laptop,Electronics,3,45000,135000,Debit Card,Hyderabad
+ORD1029,CUST165,2025-08-13,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Pune
+ORD1030,CUST160,2026-08-31,Python Book,Books,4,600,2400,UPI,Pune
+ORD1031,CUST052,2025-09-25,Jacket,Clothing,2,3000,6000,Debit Card,Hyderabad
+ORD1032,CUST101,2026-09-17,Python Book,Books,3,600,1800,UPI,Bangalore
+ORD1033,CUST130,2025-08-08,Jacket,Clothing,5,3000,15000,UPI,Hyderabad
+ORD1034,CUST126,2025-05-10,Smartwatch,Electronics,2,5000,10000,Cash on Delivery,Kolkata
+ORD1035,CUST203,2025-07-03,Mixer,Home & Kitchen,5,3500,17500,Cash on Delivery,Bangalore
+ORD1036,CUST198,2026-05-26,Business Book,Books,1,700,700,UPI,Mumbai
+ORD1037,CUST187,2025-11-22,Python Book,Books,3,600,1800,Cash on Delivery,Mumbai
+ORD1038,CUST147,2025-05-28,Novel,Books,4,400,1600,UPI,Hyderabad
+ORD1039,CUST128,2026-07-05,Shoes,Clothing,1,2500,2500,Debit Card,Mumbai
+ORD1040,CUST151,2026-02-19,Jeans,Clothing,3,1800,5400,Cash on Delivery,Ahmedabad
+ORD1041,CUST112,2026-07-26,Mobile,Electronics,1,20000,20000,Cash on Delivery,Delhi
+ORD1042,CUST037,2025-06-09,Furniture,Home & Kitchen,1,12000,12000,UPI,Chennai
+ORD1043,CUST147,2025-07-27,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Chennai
+ORD1044,CUST113,2026-02-24,Shoes,Clothing,4,2500,10000,Debit Card,Ahmedabad
+ORD1045,CUST099,2025-06-02,Mobile,Electronics,2,20000,40000,Credit Card,Pune
+ORD1046,CUST163,2026-12-21,Laptop,Electronics,4,45000,180000,UPI,Mumbai
+ORD1047,CUST289,2026-02-02,Smartwatch,Electronics,4,5000,20000,Debit Card,Hyderabad
+ORD1048,CUST128,2025-02-02,Business Book,Books,3,700,2100,Debit Card,Pune
+ORD1049,CUST022,2026-11-01,Jeans,Clothing,5,1800,9000,Debit Card,Pune
+ORD1050,CUST264,2025-10-10,Cookware,Home & Kitchen,5,2000,10000,UPI,Mumbai
+ORD1051,CUST147,2026-05-31,Lamp,Home & Kitchen,1,1500,1500,UPI,Mumbai
+ORD1052,CUST220,2025-06-07,Mobile,Electronics,5,20000,100000,Debit Card,Mumbai
+ORD1053,CUST233,2025-02-06,Python Book,Books,1,600,600,Net Banking,Kolkata
+ORD1054,CUST099,2026-12-01,Smartwatch,Electronics,5,5000,25000,Net Banking,Ahmedabad
+ORD1055,CUST161,2025-09-13,Lamp,Home & Kitchen,2,1500,3000,UPI,Bangalore
+ORD1056,CUST223,2026-07-20,Jacket,Clothing,2,3000,6000,Credit Card,Kolkata
+ORD1057,CUST155,2026-05-05,Jeans,Clothing,1,1800,1800,UPI,Hyderabad
+ORD1058,CUST299,2025-09-03,Novel,Books,5,400,2000,Credit Card,Kolkata
+ORD1059,CUST026,2026-02-12,Smartwatch,Electronics,2,5000,10000,UPI,Mumbai
+ORD1060,CUST173,2025-01-20,Smartwatch,Electronics,4,5000,20000,Debit Card,Kolkata
+ORD1061,CUST143,2025-04-02,Jeans,Clothing,3,1800,5400,UPI,Bangalore
+ORD1062,CUST063,2025-07-09,Mobile,Electronics,2,20000,40000,Credit Card,Pune
+ORD1063,CUST180,2026-11-13,Jacket,Clothing,3,3000,9000,Cash on Delivery,Delhi
+ORD1064,CUST264,2025-02-22,Business Book,Books,4,700,2800,Net Banking,Kolkata
+ORD1065,CUST196,2025-12-16,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Bangalore
+ORD1066,CUST124,2025-04-16,Jacket,Clothing,1,3000,3000,Debit Card,Mumbai
+ORD1067,CUST058,2025-12-12,Mobile,Electronics,5,20000,100000,UPI,Mumbai
+ORD1068,CUST129,2025-02-27,T-Shirt,Clothing,2,800,1600,UPI,Ahmedabad
+ORD1069,CUST237,2025-09-29,Headphones,Electronics,5,2500,12500,Net Banking,Kolkata
+ORD1070,CUST076,2025-06-03,Novel,Books,5,400,2000,UPI,Delhi
+ORD1071,CUST220,2025-03-10,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Mumbai
+ORD1072,CUST218,2026-04-19,Python Book,Books,4,600,2400,UPI,Pune
+ORD1073,CUST222,2025-12-23,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Mumbai
+ORD1074,CUST290,2025-06-29,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Bangalore
+ORD1075,CUST096,2025-11-21,Smartwatch,Electronics,2,5000,10000,UPI,Mumbai
+ORD1076,CUST160,2026-04-20,Business Book,Books,4,700,2800,Credit Card,Chennai
+ORD1077,CUST033,2026-11-22,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Hyderabad
+ORD1078,CUST168,2025-02-12,Python Book,Books,5,600,3000,Cash on Delivery,Kolkata
+ORD1079,CUST253,2026-05-14,Jacket,Clothing,1,3000,3000,Credit Card,Ahmedabad
+ORD1080,CUST093,2026-08-25,Jeans,Clothing,3,1800,5400,UPI,Kolkata
+ORD1081,CUST196,2026-05-16,T-Shirt,Clothing,3,800,2400,Net Banking,Ahmedabad
+ORD1082,CUST217,2025-10-04,Laptop,Electronics,4,45000,180000,Credit Card,Delhi
+ORD1083,CUST192,2026-11-20,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Hyderabad
+ORD1084,CUST096,2026-10-26,Cookware,Home & Kitchen,5,2000,10000,Cash on Delivery,Hyderabad
+ORD1085,CUST183,2026-06-09,Mixer,Home & Kitchen,3,3500,10500,UPI,Pune
+ORD1086,CUST273,2025-03-03,Business Book,Books,1,700,700,Net Banking,Chennai
+ORD1087,CUST019,2025-06-26,Business Book,Books,5,700,3500,UPI,Chennai
+ORD1088,CUST076,2025-09-22,Lamp,Home & Kitchen,4,1500,6000,Debit Card,Bangalore
+ORD1089,CUST144,2025-03-10,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Chennai
+ORD1090,CUST053,2025-05-31,Python Book,Books,5,600,3000,Net Banking,Bangalore
+ORD1091,CUST186,2026-02-02,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Kolkata
+ORD1092,CUST221,2025-08-23,Cookware,Home & Kitchen,4,2000,8000,UPI,Bangalore
+ORD1093,CUST253,2025-08-18,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Hyderabad
+ORD1094,CUST283,2026-09-26,T-Shirt,Clothing,5,800,4000,Net Banking,Pune
+ORD1095,CUST136,2026-05-11,Laptop,Electronics,4,45000,180000,UPI,Kolkata
+ORD1096,CUST217,2025-10-28,Business Book,Books,4,700,2800,Debit Card,Delhi
+ORD1097,CUST182,2025-06-16,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Kolkata
+ORD1098,CUST126,2026-03-27,Laptop,Electronics,2,45000,90000,Cash on Delivery,Pune
+ORD1099,CUST058,2026-10-22,Business Book,Books,5,700,3500,UPI,Kolkata
+ORD1100,CUST001,2026-01-22,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Hyderabad
+ORD1101,CUST117,2025-05-14,Shoes,Clothing,5,2500,12500,Net Banking,Delhi
+ORD1102,CUST149,2025-03-21,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Delhi
+ORD1103,CUST164,2025-08-15,Lamp,Home & Kitchen,1,1500,1500,Credit Card,Kolkata
+ORD1104,CUST233,2025-11-01,Jacket,Clothing,1,3000,3000,Net Banking,Pune
+ORD1105,CUST259,2026-10-18,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Bangalore
+ORD1106,CUST224,2025-12-24,Business Book,Books,4,700,2800,Net Banking,Ahmedabad
+ORD1107,CUST122,2025-12-14,Data Science Book,Books,2,900,1800,Cash on Delivery,Bangalore
+ORD1108,CUST028,2025-02-10,Business Book,Books,3,700,2100,UPI,Hyderabad
+ORD1109,CUST212,2026-04-06,Business Book,Books,5,700,3500,Net Banking,Pune
+ORD1110,CUST035,2025-09-10,Jeans,Clothing,3,1800,5400,Net Banking,Kolkata
+ORD1111,CUST010,2025-08-30,Mixer,Home & Kitchen,5,3500,17500,UPI,Pune
+ORD1112,CUST065,2025-05-26,Novel,Books,1,400,400,Debit Card,Delhi
+ORD1113,CUST282,2025-03-04,Mobile,Electronics,3,20000,60000,Debit Card,Hyderabad
+ORD1114,CUST098,2025-04-15,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Ahmedabad
+ORD1115,CUST006,2026-04-21,Laptop,Electronics,5,45000,225000,Debit Card,Delhi
+ORD1116,CUST023,2026-07-19,Mobile,Electronics,2,20000,40000,Debit Card,Hyderabad
+ORD1117,CUST085,2025-03-19,Mobile,Electronics,1,20000,20000,Debit Card,Delhi
+ORD1118,CUST205,2026-03-22,Laptop,Electronics,2,45000,90000,Cash on Delivery,Kolkata
+ORD1119,CUST072,2026-07-05,Jeans,Clothing,2,1800,3600,Debit Card,Chennai
+ORD1120,CUST268,2025-02-23,Python Book,Books,3,600,1800,UPI,Hyderabad
+ORD1121,CUST112,2025-10-30,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Pune
+ORD1122,CUST066,2025-03-16,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Pune
+ORD1123,CUST098,2025-12-01,Furniture,Home & Kitchen,2,12000,24000,Cash on Delivery,Hyderabad
+ORD1124,CUST166,2026-04-26,Novel,Books,4,400,1600,Credit Card,Chennai
+ORD1125,CUST081,2025-05-13,Smartwatch,Electronics,2,5000,10000,UPI,Bangalore
+ORD1126,CUST273,2026-05-23,Business Book,Books,5,700,3500,Credit Card,Pune
+ORD1127,CUST053,2026-03-26,Mobile,Electronics,3,20000,60000,Debit Card,Ahmedabad
+ORD1128,CUST111,2026-10-25,Lamp,Home & Kitchen,3,1500,4500,Cash on Delivery,Ahmedabad
+ORD1129,CUST184,2025-10-08,Lamp,Home & Kitchen,3,1500,4500,Debit Card,Delhi
+ORD1130,CUST160,2025-03-02,Jacket,Clothing,3,3000,9000,Net Banking,Delhi
+ORD1131,CUST092,2026-11-13,Mobile,Electronics,5,20000,100000,UPI,Delhi
+ORD1132,CUST233,2026-06-08,Jeans,Clothing,2,1800,3600,UPI,Pune
+ORD1133,CUST218,2025-03-14,T-Shirt,Clothing,1,800,800,Debit Card,Kolkata
+ORD1134,CUST048,2026-07-27,Mobile,Electronics,4,20000,80000,UPI,Ahmedabad
+ORD1135,CUST113,2025-09-10,Novel,Books,2,400,800,Cash on Delivery,Kolkata
+ORD1136,CUST078,2025-08-04,T-Shirt,Clothing,2,800,1600,Debit Card,Ahmedabad
+ORD1137,CUST007,2025-01-03,Furniture,Home & Kitchen,3,12000,36000,Cash on Delivery,Delhi
+ORD1138,CUST274,2026-05-21,Jacket,Clothing,3,3000,9000,UPI,Kolkata
+ORD1139,CUST028,2026-12-15,Mixer,Home & Kitchen,1,3500,3500,Credit Card,Pune
+ORD1140,CUST300,2026-06-21,Laptop,Electronics,4,45000,180000,UPI,Mumbai
+ORD1141,CUST067,2025-08-21,Mobile,Electronics,4,20000,80000,Credit Card,Kolkata
+ORD1142,CUST264,2026-01-04,Novel,Books,2,400,800,UPI,Delhi
+ORD1143,CUST006,2026-11-23,Shoes,Clothing,2,2500,5000,Debit Card,Ahmedabad
+ORD1144,CUST229,2026-01-12,Laptop,Electronics,5,45000,225000,Cash on Delivery,Pune
+ORD1145,CUST095,2026-10-26,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Kolkata
+ORD1146,CUST040,2025-08-17,Business Book,Books,2,700,1400,Cash on Delivery,Mumbai
+ORD1147,CUST075,2025-01-04,Cookware,Home & Kitchen,1,2000,2000,Debit Card,Pune
+ORD1148,CUST194,2026-12-16,Data Science Book,Books,3,900,2700,Net Banking,Mumbai
+ORD1149,CUST133,2025-11-22,Jeans,Clothing,4,1800,7200,Debit Card,Mumbai
+ORD1150,CUST225,2026-06-16,Smartwatch,Electronics,1,5000,5000,Credit Card,Pune
+ORD1151,CUST038,2025-05-19,Lamp,Home & Kitchen,5,1500,7500,Debit Card,Chennai
+ORD1152,CUST161,2026-11-21,Data Science Book,Books,5,900,4500,Credit Card,Mumbai
+ORD1153,CUST013,2025-06-17,Shoes,Clothing,1,2500,2500,Net Banking,Hyderabad
+ORD1154,CUST273,2026-07-04,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Pune
+ORD1155,CUST236,2025-11-30,Smartwatch,Electronics,3,5000,15000,UPI,Bangalore
+ORD1156,CUST076,2026-07-01,Smartwatch,Electronics,4,5000,20000,Net Banking,Ahmedabad
+ORD1157,CUST267,2025-08-17,Shoes,Clothing,3,2500,7500,Net Banking,Delhi
+ORD1158,CUST005,2026-01-14,Jeans,Clothing,4,1800,7200,UPI,Delhi
+ORD1159,CUST042,2025-03-30,Shoes,Clothing,3,2500,7500,Net Banking,Pune
+ORD1160,CUST023,2026-07-29,Mixer,Home & Kitchen,1,3500,3500,UPI,Hyderabad
+ORD1161,CUST104,2025-04-14,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Kolkata
+ORD1162,CUST179,2026-07-08,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD1163,CUST231,2026-02-24,Mobile,Electronics,1,20000,20000,UPI,Delhi
+ORD1164,CUST289,2025-09-11,Data Science Book,Books,2,900,1800,Credit Card,Delhi
+ORD1165,CUST123,2025-04-28,T-Shirt,Clothing,4,800,3200,Net Banking,Ahmedabad
+ORD1166,CUST184,2025-01-15,Smartwatch,Electronics,5,5000,25000,Net Banking,Kolkata
+ORD1167,CUST173,2025-05-10,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Mumbai
+ORD1168,CUST292,2025-10-10,Smartwatch,Electronics,3,5000,15000,Credit Card,Ahmedabad
+ORD1169,CUST038,2025-05-14,Novel,Books,2,400,800,Debit Card,Mumbai
+ORD1170,CUST218,2025-05-21,Data Science Book,Books,2,900,1800,UPI,Hyderabad
+ORD1171,CUST111,2026-09-08,Novel,Books,4,400,1600,Cash on Delivery,Mumbai
+ORD1172,CUST133,2025-05-07,T-Shirt,Clothing,4,800,3200,Credit Card,Hyderabad
+ORD1173,CUST051,2025-01-29,Shoes,Clothing,1,2500,2500,Debit Card,Kolkata
+ORD1174,CUST257,2026-09-05,Mobile,Electronics,4,20000,80000,UPI,Hyderabad
+ORD1175,CUST055,2026-01-06,Novel,Books,5,400,2000,UPI,Delhi
+ORD1176,CUST137,2025-07-21,Python Book,Books,5,600,3000,Credit Card,Hyderabad
+ORD1177,CUST291,2026-07-29,Python Book,Books,2,600,1200,Debit Card,Pune
+ORD1178,CUST210,2026-04-20,Jacket,Clothing,1,3000,3000,Debit Card,Chennai
+ORD1179,CUST251,2025-06-28,Shoes,Clothing,1,2500,2500,Cash on Delivery,Pune
+ORD1180,CUST161,2025-06-26,Headphones,Electronics,3,2500,7500,Credit Card,Mumbai
+ORD1181,CUST049,2025-03-25,Laptop,Electronics,4,45000,180000,Cash on Delivery,Kolkata
+ORD1182,CUST189,2025-12-26,Headphones,Electronics,1,2500,2500,Net Banking,Pune
+ORD1183,CUST215,2026-03-11,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Hyderabad
+ORD1184,CUST286,2025-05-24,Novel,Books,2,400,800,UPI,Pune
+ORD1185,CUST175,2025-07-13,Shoes,Clothing,1,2500,2500,Credit Card,Pune
+ORD1186,CUST166,2026-10-06,Smartwatch,Electronics,5,5000,25000,Debit Card,Ahmedabad
+ORD1187,CUST266,2026-04-03,Cookware,Home & Kitchen,2,2000,4000,Cash on Delivery,Hyderabad
+ORD1188,CUST087,2025-02-24,Business Book,Books,2,700,1400,Net Banking,Ahmedabad
+ORD1189,CUST247,2026-03-19,Mixer,Home & Kitchen,1,3500,3500,Net Banking,Chennai
+ORD1190,CUST051,2026-09-01,Novel,Books,2,400,800,Debit Card,Ahmedabad
+ORD1191,CUST088,2025-03-19,Business Book,Books,3,700,2100,Cash on Delivery,Mumbai
+ORD1192,CUST165,2025-07-01,Mobile,Electronics,2,20000,40000,Credit Card,Kolkata
+ORD1193,CUST161,2025-05-31,Headphones,Electronics,5,2500,12500,Debit Card,Mumbai
+ORD1194,CUST285,2026-12-01,Jeans,Clothing,1,1800,1800,Net Banking,Mumbai
+ORD1195,CUST011,2026-01-21,Furniture,Home & Kitchen,4,12000,48000,Cash on Delivery,Delhi
+ORD1196,CUST293,2025-09-13,T-Shirt,Clothing,2,800,1600,Net Banking,Mumbai
+ORD1197,CUST280,2026-08-16,Jeans,Clothing,3,1800,5400,UPI,Bangalore
+ORD1198,CUST115,2025-07-28,T-Shirt,Clothing,2,800,1600,Net Banking,Hyderabad
+ORD1199,CUST201,2025-10-05,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Bangalore
+ORD1200,CUST029,2025-04-19,Jacket,Clothing,5,3000,15000,Debit Card,Pune
+ORD1201,CUST146,2025-05-08,Mobile,Electronics,4,20000,80000,UPI,Pune
+ORD1202,CUST034,2025-01-17,Laptop,Electronics,2,45000,90000,Cash on Delivery,Kolkata
+ORD1203,CUST117,2025-12-08,Headphones,Electronics,1,2500,2500,Debit Card,Ahmedabad
+ORD1204,CUST098,2025-09-25,Laptop,Electronics,5,45000,225000,Credit Card,Delhi
+ORD1205,CUST190,2026-09-26,Shoes,Clothing,2,2500,5000,Cash on Delivery,Pune
+ORD1206,CUST193,2026-11-24,Novel,Books,2,400,800,Net Banking,Delhi
+ORD1207,CUST267,2025-10-23,Lamp,Home & Kitchen,4,1500,6000,UPI,Chennai
+ORD1208,CUST295,2025-08-15,Jeans,Clothing,5,1800,9000,UPI,Bangalore
+ORD1209,CUST036,2025-05-28,Furniture,Home & Kitchen,4,12000,48000,Debit Card,Hyderabad
+ORD1210,CUST201,2025-06-03,T-Shirt,Clothing,1,800,800,UPI,Ahmedabad
+ORD1211,CUST017,2026-10-03,Laptop,Electronics,3,45000,135000,Credit Card,Hyderabad
+ORD1212,CUST039,2025-05-11,T-Shirt,Clothing,4,800,3200,Cash on Delivery,Chennai
+ORD1213,CUST102,2026-06-08,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Chennai
+ORD1214,CUST017,2025-11-26,Headphones,Electronics,1,2500,2500,Cash on Delivery,Pune
+ORD1215,CUST080,2025-08-04,Lamp,Home & Kitchen,5,1500,7500,UPI,Kolkata
+ORD1216,CUST198,2025-07-19,Mobile,Electronics,1,20000,20000,Cash on Delivery,Kolkata
+ORD1217,CUST059,2026-05-04,Mobile,Electronics,2,20000,40000,UPI,Kolkata
+ORD1218,CUST282,2025-03-27,Jacket,Clothing,5,3000,15000,UPI,Chennai
+ORD1219,CUST176,2026-05-13,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Kolkata
+ORD1220,CUST103,2025-09-30,Jacket,Clothing,3,3000,9000,Cash on Delivery,Mumbai
+ORD1221,CUST098,2025-05-11,Headphones,Electronics,2,2500,5000,Cash on Delivery,Kolkata
+ORD1222,CUST015,2026-05-12,Python Book,Books,1,600,600,Net Banking,Bangalore
+ORD1223,CUST161,2025-01-16,Mobile,Electronics,4,20000,80000,Credit Card,Kolkata
+ORD1224,CUST227,2025-06-19,Jeans,Clothing,3,1800,5400,Net Banking,Delhi
+ORD1225,CUST274,2026-02-20,Novel,Books,3,400,1200,Cash on Delivery,Delhi
+ORD1226,CUST245,2026-11-28,Business Book,Books,4,700,2800,UPI,Bangalore
+ORD1227,CUST065,2026-11-20,Mixer,Home & Kitchen,2,3500,7000,Cash on Delivery,Bangalore
+ORD1228,CUST293,2026-10-27,Python Book,Books,5,600,3000,UPI,Kolkata
+ORD1229,CUST140,2025-07-06,T-Shirt,Clothing,5,800,4000,Net Banking,Chennai
+ORD1230,CUST198,2026-03-16,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Bangalore
+ORD1231,CUST153,2026-12-12,Business Book,Books,3,700,2100,Cash on Delivery,Delhi
+ORD1232,CUST063,2025-11-06,Headphones,Electronics,5,2500,12500,Credit Card,Chennai
+ORD1233,CUST226,2025-08-06,Laptop,Electronics,2,45000,90000,Debit Card,Ahmedabad
+ORD1234,CUST262,2026-06-01,Mobile,Electronics,1,20000,20000,UPI,Chennai
+ORD1235,CUST020,2026-07-27,Cookware,Home & Kitchen,3,2000,6000,Credit Card,Bangalore
+ORD1236,CUST062,2025-05-25,Novel,Books,3,400,1200,Net Banking,Ahmedabad
+ORD1237,CUST089,2025-11-25,Data Science Book,Books,5,900,4500,Credit Card,Chennai
+ORD1238,CUST105,2025-11-19,Lamp,Home & Kitchen,5,1500,7500,UPI,Chennai
+ORD1239,CUST226,2025-11-28,T-Shirt,Clothing,1,800,800,Net Banking,Chennai
+ORD1240,CUST226,2025-05-04,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Ahmedabad
+ORD1241,CUST090,2026-03-30,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Delhi
+ORD1242,CUST081,2025-04-24,Python Book,Books,5,600,3000,Debit Card,Bangalore
+ORD1243,CUST056,2025-02-09,Shoes,Clothing,3,2500,7500,Net Banking,Delhi
+ORD1244,CUST289,2025-09-19,Novel,Books,4,400,1600,UPI,Chennai
+ORD1245,CUST059,2026-11-12,Headphones,Electronics,5,2500,12500,UPI,Delhi
+ORD1246,CUST170,2025-12-22,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Chennai
+ORD1247,CUST045,2025-01-31,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Delhi
+ORD1248,CUST158,2026-07-05,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Pune
+ORD1249,CUST077,2026-06-08,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Hyderabad
+ORD1250,CUST233,2025-01-17,Novel,Books,2,400,800,Cash on Delivery,Ahmedabad
+ORD1251,CUST163,2025-11-22,Cookware,Home & Kitchen,2,2000,4000,UPI,Ahmedabad
+ORD1252,CUST060,2025-12-01,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Mumbai
+ORD1253,CUST242,2025-11-20,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Pune
+ORD1254,CUST193,2025-01-22,Shoes,Clothing,3,2500,7500,Credit Card,Bangalore
+ORD1255,CUST270,2026-12-05,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Chennai
+ORD1256,CUST227,2026-01-16,Novel,Books,5,400,2000,Debit Card,Hyderabad
+ORD1257,CUST134,2025-03-20,Novel,Books,3,400,1200,Credit Card,Kolkata
+ORD1258,CUST026,2026-04-27,Jeans,Clothing,5,1800,9000,Cash on Delivery,Hyderabad
+ORD1259,CUST099,2026-02-01,Headphones,Electronics,5,2500,12500,Net Banking,Chennai
+ORD1260,CUST288,2025-05-10,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Chennai
+ORD1261,CUST195,2026-01-17,Business Book,Books,4,700,2800,Net Banking,Delhi
+ORD1262,CUST084,2026-10-21,Laptop,Electronics,3,45000,135000,Debit Card,Hyderabad
+ORD1263,CUST058,2026-06-11,T-Shirt,Clothing,3,800,2400,UPI,Hyderabad
+ORD1264,CUST280,2026-06-08,Jacket,Clothing,4,3000,12000,Debit Card,Ahmedabad
+ORD1265,CUST060,2026-03-06,Laptop,Electronics,5,45000,225000,Net Banking,Ahmedabad
+ORD1266,CUST079,2025-01-27,Jeans,Clothing,4,1800,7200,Debit Card,Delhi
+ORD1267,CUST181,2026-06-20,Data Science Book,Books,3,900,2700,Cash on Delivery,Pune
+ORD1268,CUST015,2025-06-02,Jeans,Clothing,1,1800,1800,Cash on Delivery,Mumbai
+ORD1269,CUST228,2026-06-05,Shoes,Clothing,1,2500,2500,Cash on Delivery,Kolkata
+ORD1270,CUST214,2026-05-16,Mobile,Electronics,3,20000,60000,Net Banking,Hyderabad
+ORD1271,CUST072,2025-10-01,Shoes,Clothing,2,2500,5000,Debit Card,Delhi
+ORD1272,CUST217,2025-04-12,Smartwatch,Electronics,3,5000,15000,Debit Card,Ahmedabad
+ORD1273,CUST041,2026-02-05,Python Book,Books,4,600,2400,Cash on Delivery,Hyderabad
+ORD1274,CUST202,2025-08-30,Python Book,Books,2,600,1200,UPI,Hyderabad
+ORD1275,CUST233,2026-08-12,Data Science Book,Books,2,900,1800,Credit Card,Pune
+ORD1276,CUST122,2025-05-23,Jeans,Clothing,4,1800,7200,UPI,Ahmedabad
+ORD1277,CUST123,2025-01-09,T-Shirt,Clothing,1,800,800,Credit Card,Mumbai
+ORD1278,CUST264,2026-11-21,Data Science Book,Books,4,900,3600,Debit Card,Kolkata
+ORD1279,CUST007,2026-04-04,Business Book,Books,4,700,2800,Credit Card,Pune
+ORD1280,CUST003,2025-05-07,Smartwatch,Electronics,2,5000,10000,Debit Card,Bangalore
+ORD1281,CUST012,2025-03-28,Python Book,Books,1,600,600,Net Banking,Chennai
+ORD1282,CUST122,2025-05-27,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Ahmedabad
+ORD1283,CUST221,2026-09-23,Headphones,Electronics,3,2500,7500,Cash on Delivery,Bangalore
+ORD1284,CUST211,2026-10-24,Smartwatch,Electronics,1,5000,5000,Debit Card,Chennai
+ORD1285,CUST202,2025-02-04,Laptop,Electronics,1,45000,45000,Cash on Delivery,Hyderabad
+ORD1286,CUST213,2025-06-08,T-Shirt,Clothing,4,800,3200,Net Banking,Mumbai
+ORD1287,CUST220,2025-12-30,Shoes,Clothing,4,2500,10000,Credit Card,Hyderabad
+ORD1288,CUST096,2026-09-09,Data Science Book,Books,5,900,4500,Credit Card,Ahmedabad
+ORD1289,CUST228,2026-08-01,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Chennai
+ORD1290,CUST186,2025-09-03,Smartwatch,Electronics,3,5000,15000,Net Banking,Bangalore
+ORD1291,CUST040,2025-01-21,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Ahmedabad
+ORD1292,CUST100,2026-04-23,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Kolkata
+ORD1293,CUST293,2026-07-07,Jeans,Clothing,4,1800,7200,Net Banking,Kolkata
+ORD1294,CUST014,2026-05-19,Mixer,Home & Kitchen,4,3500,14000,Credit Card,Kolkata
+ORD1295,CUST145,2025-01-28,Jacket,Clothing,5,3000,15000,Net Banking,Kolkata
+ORD1296,CUST164,2025-10-28,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Chennai
+ORD1297,CUST118,2025-09-27,Data Science Book,Books,5,900,4500,Credit Card,Mumbai
+ORD1298,CUST257,2025-05-13,Business Book,Books,3,700,2100,Cash on Delivery,Hyderabad
+ORD1299,CUST064,2025-10-11,Headphones,Electronics,5,2500,12500,Net Banking,Mumbai
+ORD1300,CUST165,2025-11-01,Smartwatch,Electronics,4,5000,20000,Cash on Delivery,Kolkata
+ORD1301,CUST207,2026-09-12,Mixer,Home & Kitchen,4,3500,14000,Credit Card,Pune
+ORD1302,CUST130,2026-05-26,Smartwatch,Electronics,2,5000,10000,Net Banking,Hyderabad
+ORD1303,CUST119,2025-02-04,T-Shirt,Clothing,5,800,4000,Debit Card,Delhi
+ORD1304,CUST161,2026-11-22,Shoes,Clothing,2,2500,5000,Cash on Delivery,Delhi
+ORD1305,CUST242,2025-08-04,Furniture,Home & Kitchen,2,12000,24000,UPI,Bangalore
+ORD1306,CUST285,2025-07-04,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Kolkata
+ORD1307,CUST294,2025-05-31,Data Science Book,Books,5,900,4500,Cash on Delivery,Ahmedabad
+ORD1308,CUST234,2026-01-10,Data Science Book,Books,5,900,4500,UPI,Kolkata
+ORD1309,CUST264,2026-10-31,Data Science Book,Books,5,900,4500,Credit Card,Hyderabad
+ORD1310,CUST119,2025-08-06,Cookware,Home & Kitchen,2,2000,4000,Credit Card,Hyderabad
+ORD1311,CUST026,2026-10-10,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Chennai
+ORD1312,CUST289,2025-01-01,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Hyderabad
+ORD1313,CUST090,2025-08-08,Jeans,Clothing,1,1800,1800,UPI,Hyderabad
+ORD1314,CUST089,2026-11-19,Laptop,Electronics,5,45000,225000,Net Banking,Kolkata
+ORD1315,CUST098,2026-01-16,Jeans,Clothing,4,1800,7200,Debit Card,Pune
+ORD1316,CUST082,2026-02-01,Headphones,Electronics,3,2500,7500,Net Banking,Chennai
+ORD1317,CUST129,2025-12-10,Jeans,Clothing,1,1800,1800,Net Banking,Kolkata
+ORD1318,CUST065,2025-03-17,Jacket,Clothing,5,3000,15000,Debit Card,Mumbai
+ORD1319,CUST093,2026-04-18,Laptop,Electronics,1,45000,45000,Debit Card,Mumbai
+ORD1320,CUST102,2025-09-24,Lamp,Home & Kitchen,2,1500,3000,Credit Card,Pune
+ORD1321,CUST265,2025-01-03,Mobile,Electronics,2,20000,40000,Cash on Delivery,Delhi
+ORD1322,CUST221,2025-06-03,Smartwatch,Electronics,5,5000,25000,Credit Card,Ahmedabad
+ORD1323,CUST293,2025-10-27,Novel,Books,3,400,1200,Credit Card,Mumbai
+ORD1324,CUST021,2026-02-11,Furniture,Home & Kitchen,5,12000,60000,Cash on Delivery,Kolkata
+ORD1325,CUST281,2026-12-16,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Delhi
+ORD1326,CUST275,2025-11-30,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Pune
+ORD1327,CUST027,2026-10-31,Lamp,Home & Kitchen,3,1500,4500,Credit Card,Mumbai
+ORD1328,CUST158,2026-10-20,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Bangalore
+ORD1329,CUST263,2025-12-17,Data Science Book,Books,5,900,4500,UPI,Bangalore
+ORD1330,CUST298,2025-02-05,Business Book,Books,1,700,700,Cash on Delivery,Ahmedabad
+ORD1331,CUST173,2025-12-28,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Pune
+ORD1332,CUST220,2025-01-26,Headphones,Electronics,2,2500,5000,Credit Card,Hyderabad
+ORD1333,CUST125,2026-11-13,Business Book,Books,1,700,700,Credit Card,Chennai
+ORD1334,CUST293,2026-08-03,Shoes,Clothing,3,2500,7500,Cash on Delivery,Mumbai
+ORD1335,CUST167,2025-07-21,Mobile,Electronics,3,20000,60000,Cash on Delivery,Bangalore
+ORD1336,CUST242,2026-08-04,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Bangalore
+ORD1337,CUST161,2026-09-23,Laptop,Electronics,5,45000,225000,Debit Card,Mumbai
+ORD1338,CUST160,2026-06-07,T-Shirt,Clothing,5,800,4000,Net Banking,Hyderabad
+ORD1339,CUST254,2025-11-16,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Chennai
+ORD1340,CUST042,2026-01-09,Headphones,Electronics,1,2500,2500,UPI,Chennai
+ORD1341,CUST280,2026-12-01,Jacket,Clothing,4,3000,12000,Credit Card,Pune
+ORD1342,CUST042,2025-10-15,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Hyderabad
+ORD1343,CUST164,2025-03-14,Python Book,Books,3,600,1800,UPI,Kolkata
+ORD1344,CUST196,2026-07-15,Data Science Book,Books,4,900,3600,Net Banking,Mumbai
+ORD1345,CUST027,2025-06-09,Smartwatch,Electronics,2,5000,10000,Debit Card,Pune
+ORD1346,CUST300,2026-01-16,Jacket,Clothing,2,3000,6000,Cash on Delivery,Bangalore
+ORD1347,CUST102,2025-07-28,Cookware,Home & Kitchen,4,2000,8000,Cash on Delivery,Bangalore
+ORD1348,CUST036,2026-03-29,Laptop,Electronics,1,45000,45000,Credit Card,Pune
+ORD1349,CUST158,2026-09-25,Lamp,Home & Kitchen,4,1500,6000,UPI,Ahmedabad
+ORD1350,CUST136,2026-05-30,Data Science Book,Books,5,900,4500,Cash on Delivery,Chennai
+ORD1351,CUST104,2026-09-22,Smartwatch,Electronics,4,5000,20000,UPI,Hyderabad
+ORD1352,CUST286,2025-05-29,Data Science Book,Books,2,900,1800,UPI,Delhi
+ORD1353,CUST272,2026-04-05,Shoes,Clothing,2,2500,5000,Net Banking,Pune
+ORD1354,CUST292,2026-04-26,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Hyderabad
+ORD1355,CUST258,2026-03-25,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Mumbai
+ORD1356,CUST262,2026-02-23,Jacket,Clothing,4,3000,12000,Net Banking,Mumbai
+ORD1357,CUST012,2025-08-27,Mobile,Electronics,2,20000,40000,Net Banking,Chennai
+ORD1358,CUST158,2025-08-04,Jeans,Clothing,3,1800,5400,Cash on Delivery,Pune
+ORD1359,CUST073,2026-02-03,Headphones,Electronics,2,2500,5000,Debit Card,Bangalore
+ORD1360,CUST206,2025-09-23,Mobile,Electronics,1,20000,20000,Net Banking,Pune
+ORD1361,CUST289,2025-06-13,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Mumbai
+ORD1362,CUST025,2026-10-15,Mobile,Electronics,5,20000,100000,Credit Card,Mumbai
+ORD1363,CUST025,2025-03-20,Python Book,Books,4,600,2400,Cash on Delivery,Ahmedabad
+ORD1364,CUST128,2026-08-31,Python Book,Books,4,600,2400,Credit Card,Delhi
+ORD1365,CUST160,2025-02-12,Jeans,Clothing,4,1800,7200,Debit Card,Kolkata
+ORD1366,CUST005,2026-04-12,Jeans,Clothing,1,1800,1800,Credit Card,Pune
+ORD1367,CUST267,2026-11-21,Headphones,Electronics,1,2500,2500,Debit Card,Hyderabad
+ORD1368,CUST099,2025-05-29,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Hyderabad
+ORD1369,CUST260,2026-09-07,Python Book,Books,5,600,3000,Cash on Delivery,Mumbai
+ORD1370,CUST221,2026-02-24,Data Science Book,Books,2,900,1800,Net Banking,Mumbai
+ORD1371,CUST191,2026-07-28,Python Book,Books,3,600,1800,Debit Card,Mumbai
+ORD1372,CUST014,2026-03-31,Laptop,Electronics,5,45000,225000,Credit Card,Pune
+ORD1373,CUST219,2026-02-09,Jeans,Clothing,5,1800,9000,Credit Card,Kolkata
+ORD1374,CUST065,2025-01-13,Mobile,Electronics,2,20000,40000,Net Banking,Delhi
+ORD1375,CUST181,2025-12-04,Laptop,Electronics,4,45000,180000,UPI,Chennai
+ORD1376,CUST188,2026-01-30,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Bangalore
+ORD1377,CUST196,2026-06-30,Business Book,Books,4,700,2800,Credit Card,Ahmedabad
+ORD1378,CUST227,2026-03-12,Mobile,Electronics,2,20000,40000,Net Banking,Bangalore
+ORD1379,CUST113,2025-04-15,Python Book,Books,1,600,600,UPI,Hyderabad
+ORD1380,CUST130,2026-07-26,Python Book,Books,1,600,600,Credit Card,Bangalore
+ORD1381,CUST232,2025-10-11,Furniture,Home & Kitchen,2,12000,24000,Debit Card,Pune
+ORD1382,CUST200,2025-03-20,Smartwatch,Electronics,5,5000,25000,Debit Card,Delhi
+ORD1383,CUST087,2025-04-11,Python Book,Books,1,600,600,Debit Card,Hyderabad
+ORD1384,CUST109,2026-03-11,Novel,Books,1,400,400,Net Banking,Mumbai
+ORD1385,CUST277,2025-08-20,Jacket,Clothing,4,3000,12000,Debit Card,Mumbai
+ORD1386,CUST211,2026-01-26,Lamp,Home & Kitchen,3,1500,4500,Debit Card,Bangalore
+ORD1387,CUST261,2025-12-16,Shoes,Clothing,2,2500,5000,Cash on Delivery,Hyderabad
+ORD1388,CUST223,2026-10-10,Business Book,Books,1,700,700,UPI,Bangalore
+ORD1389,CUST049,2026-01-17,Data Science Book,Books,1,900,900,UPI,Hyderabad
+ORD1390,CUST119,2025-07-09,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Mumbai
+ORD1391,CUST140,2026-05-03,Jeans,Clothing,5,1800,9000,Net Banking,Ahmedabad
+ORD1392,CUST288,2025-10-15,Data Science Book,Books,3,900,2700,Credit Card,Kolkata
+ORD1393,CUST273,2026-02-06,Mixer,Home & Kitchen,1,3500,3500,Debit Card,Pune
+ORD1394,CUST124,2026-09-18,Shoes,Clothing,4,2500,10000,Net Banking,Mumbai
+ORD1395,CUST288,2026-03-11,T-Shirt,Clothing,5,800,4000,Debit Card,Bangalore
+ORD1396,CUST032,2025-08-10,Furniture,Home & Kitchen,1,12000,12000,Cash on Delivery,Hyderabad
+ORD1397,CUST018,2025-05-29,Mobile,Electronics,5,20000,100000,Cash on Delivery,Ahmedabad
+ORD1398,CUST203,2025-09-13,Jeans,Clothing,3,1800,5400,UPI,Pune
+ORD1399,CUST285,2026-04-11,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Chennai
+ORD1400,CUST050,2026-08-30,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Pune
+ORD1401,CUST171,2026-02-25,Laptop,Electronics,3,45000,135000,Debit Card,Kolkata
+ORD1402,CUST030,2025-04-18,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Bangalore
+ORD1403,CUST144,2026-08-07,Smartwatch,Electronics,5,5000,25000,Debit Card,Hyderabad
+ORD1404,CUST104,2026-04-28,Business Book,Books,2,700,1400,Credit Card,Chennai
+ORD1405,CUST010,2026-02-09,Data Science Book,Books,3,900,2700,Debit Card,Bangalore
+ORD1406,CUST112,2025-01-13,Smartwatch,Electronics,4,5000,20000,Credit Card,Bangalore
+ORD1407,CUST054,2025-01-12,Mobile,Electronics,1,20000,20000,Credit Card,Delhi
+ORD1408,CUST020,2026-08-10,Novel,Books,3,400,1200,Net Banking,Bangalore
+ORD1409,CUST132,2026-09-15,Smartwatch,Electronics,4,5000,20000,Credit Card,Ahmedabad
+ORD1410,CUST227,2025-06-03,Mobile,Electronics,5,20000,100000,Net Banking,Bangalore
+ORD1411,CUST038,2025-07-07,Laptop,Electronics,4,45000,180000,UPI,Kolkata
+ORD1412,CUST071,2026-05-31,Mobile,Electronics,3,20000,60000,Net Banking,Ahmedabad
+ORD1413,CUST186,2025-02-24,Business Book,Books,2,700,1400,Credit Card,Chennai
+ORD1414,CUST159,2025-07-07,Novel,Books,1,400,400,Debit Card,Pune
+ORD1415,CUST152,2025-04-19,Data Science Book,Books,2,900,1800,Net Banking,Kolkata
+ORD1416,CUST192,2025-01-19,Python Book,Books,4,600,2400,UPI,Kolkata
+ORD1417,CUST146,2026-09-20,Headphones,Electronics,4,2500,10000,Debit Card,Kolkata
+ORD1418,CUST118,2025-06-10,Mobile,Electronics,4,20000,80000,Cash on Delivery,Ahmedabad
+ORD1419,CUST047,2026-02-03,Jacket,Clothing,4,3000,12000,Debit Card,Kolkata
+ORD1420,CUST137,2026-08-25,Python Book,Books,1,600,600,Cash on Delivery,Delhi
+ORD1421,CUST138,2025-02-19,Mixer,Home & Kitchen,3,3500,10500,UPI,Pune
+ORD1422,CUST254,2026-09-22,Mobile,Electronics,1,20000,20000,Debit Card,Delhi
+ORD1423,CUST051,2026-03-02,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Delhi
+ORD1424,CUST049,2025-03-15,Python Book,Books,4,600,2400,Credit Card,Mumbai
+ORD1425,CUST126,2025-10-22,Jacket,Clothing,1,3000,3000,UPI,Mumbai
+ORD1426,CUST297,2025-07-01,Shoes,Clothing,4,2500,10000,Cash on Delivery,Hyderabad
+ORD1427,CUST031,2026-08-19,Python Book,Books,4,600,2400,Net Banking,Pune
+ORD1428,CUST106,2026-02-18,Shoes,Clothing,3,2500,7500,Cash on Delivery,Pune
+ORD1429,CUST120,2026-02-04,Jacket,Clothing,2,3000,6000,UPI,Delhi
+ORD1430,CUST070,2026-07-10,Laptop,Electronics,4,45000,180000,Debit Card,Mumbai
+ORD1431,CUST250,2026-03-17,Smartwatch,Electronics,2,5000,10000,UPI,Chennai
+ORD1432,CUST007,2025-03-11,Furniture,Home & Kitchen,2,12000,24000,Debit Card,Mumbai
+ORD1433,CUST143,2025-07-18,Mobile,Electronics,2,20000,40000,Cash on Delivery,Ahmedabad
+ORD1434,CUST142,2025-11-09,Mobile,Electronics,5,20000,100000,Credit Card,Delhi
+ORD1435,CUST131,2026-08-22,T-Shirt,Clothing,1,800,800,Debit Card,Chennai
+ORD1436,CUST161,2025-06-27,Smartwatch,Electronics,2,5000,10000,UPI,Kolkata
+ORD1437,CUST086,2025-10-16,Smartwatch,Electronics,5,5000,25000,Net Banking,Bangalore
+ORD1438,CUST028,2025-02-12,Headphones,Electronics,1,2500,2500,UPI,Bangalore
+ORD1439,CUST198,2026-09-02,Mobile,Electronics,5,20000,100000,Net Banking,Bangalore
+ORD1440,CUST022,2025-04-22,Mobile,Electronics,2,20000,40000,Credit Card,Ahmedabad
+ORD1441,CUST125,2026-11-10,Shoes,Clothing,4,2500,10000,Debit Card,Bangalore
+ORD1442,CUST099,2026-12-05,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Mumbai
+ORD1443,CUST154,2026-01-18,Data Science Book,Books,4,900,3600,Net Banking,Kolkata
+ORD1444,CUST214,2026-09-20,Data Science Book,Books,3,900,2700,Net Banking,Hyderabad
+ORD1445,CUST168,2025-02-27,Data Science Book,Books,1,900,900,Credit Card,Hyderabad
+ORD1446,CUST248,2025-09-11,Lamp,Home & Kitchen,4,1500,6000,UPI,Bangalore
+ORD1447,CUST227,2026-11-10,Novel,Books,1,400,400,Debit Card,Bangalore
+ORD1448,CUST197,2025-11-03,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Ahmedabad
+ORD1449,CUST297,2025-06-13,Laptop,Electronics,1,45000,45000,Credit Card,Bangalore
+ORD1450,CUST268,2026-01-21,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Chennai
+ORD1451,CUST283,2026-09-18,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Hyderabad
+ORD1452,CUST008,2026-09-05,Business Book,Books,3,700,2100,Net Banking,Mumbai
+ORD1453,CUST246,2026-06-28,Smartwatch,Electronics,3,5000,15000,UPI,Kolkata
+ORD1454,CUST109,2026-06-17,T-Shirt,Clothing,2,800,1600,Cash on Delivery,Mumbai
+ORD1455,CUST102,2026-05-21,Furniture,Home & Kitchen,3,12000,36000,Net Banking,Hyderabad
+ORD1456,CUST131,2025-12-19,Python Book,Books,4,600,2400,Credit Card,Bangalore
+ORD1457,CUST133,2025-08-15,Smartwatch,Electronics,5,5000,25000,UPI,Mumbai
+ORD1458,CUST134,2025-07-30,Business Book,Books,1,700,700,Debit Card,Bangalore
+ORD1459,CUST213,2026-12-29,Jeans,Clothing,3,1800,5400,Cash on Delivery,Mumbai
+ORD1460,CUST286,2025-10-04,Business Book,Books,2,700,1400,UPI,Delhi
+ORD1461,CUST163,2026-11-23,T-Shirt,Clothing,3,800,2400,Credit Card,Bangalore
+ORD1462,CUST075,2025-10-06,Business Book,Books,1,700,700,Net Banking,Mumbai
+ORD1463,CUST139,2025-10-16,Python Book,Books,2,600,1200,Credit Card,Chennai
+ORD1464,CUST248,2025-06-05,Furniture,Home & Kitchen,1,12000,12000,Cash on Delivery,Mumbai
+ORD1465,CUST001,2026-10-02,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Hyderabad
+ORD1466,CUST294,2025-05-23,Mixer,Home & Kitchen,3,3500,10500,UPI,Delhi
+ORD1467,CUST142,2026-04-05,Headphones,Electronics,1,2500,2500,Debit Card,Mumbai
+ORD1468,CUST207,2025-07-29,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Kolkata
+ORD1469,CUST091,2025-12-20,Data Science Book,Books,4,900,3600,Net Banking,Ahmedabad
+ORD1470,CUST190,2026-07-01,Cookware,Home & Kitchen,3,2000,6000,Cash on Delivery,Hyderabad
+ORD1471,CUST281,2026-02-28,Data Science Book,Books,2,900,1800,UPI,Chennai
+ORD1472,CUST110,2026-03-02,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Delhi
+ORD1473,CUST206,2025-03-04,Headphones,Electronics,4,2500,10000,UPI,Mumbai
+ORD1474,CUST275,2026-02-02,Data Science Book,Books,5,900,4500,Net Banking,Mumbai
+ORD1475,CUST286,2025-09-22,Python Book,Books,4,600,2400,UPI,Pune
+ORD1476,CUST203,2025-11-30,T-Shirt,Clothing,4,800,3200,Debit Card,Mumbai
+ORD1477,CUST264,2026-05-29,Laptop,Electronics,1,45000,45000,Net Banking,Pune
+ORD1478,CUST158,2025-09-25,Furniture,Home & Kitchen,2,12000,24000,Net Banking,Kolkata
+ORD1479,CUST149,2025-11-21,Business Book,Books,5,700,3500,Debit Card,Mumbai
+ORD1480,CUST201,2026-03-21,Smartwatch,Electronics,3,5000,15000,UPI,Bangalore
+ORD1481,CUST216,2026-04-25,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Pune
+ORD1482,CUST076,2025-06-23,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Bangalore
+ORD1483,CUST093,2026-02-10,Python Book,Books,3,600,1800,Cash on Delivery,Hyderabad
+ORD1484,CUST157,2025-06-28,Novel,Books,4,400,1600,Cash on Delivery,Mumbai
+ORD1485,CUST076,2026-08-02,Shoes,Clothing,2,2500,5000,Credit Card,Chennai
+ORD1486,CUST257,2026-08-07,Cookware,Home & Kitchen,1,2000,2000,Credit Card,Hyderabad
+ORD1487,CUST061,2025-09-19,Jacket,Clothing,3,3000,9000,Cash on Delivery,Bangalore
+ORD1488,CUST093,2026-09-13,Headphones,Electronics,3,2500,7500,Net Banking,Mumbai
+ORD1489,CUST177,2026-10-15,Mobile,Electronics,1,20000,20000,UPI,Pune
+ORD1490,CUST136,2026-07-09,Business Book,Books,1,700,700,Credit Card,Kolkata
+ORD1491,CUST245,2026-12-05,Jeans,Clothing,3,1800,5400,UPI,Hyderabad
+ORD1492,CUST037,2026-07-07,Smartwatch,Electronics,5,5000,25000,Debit Card,Chennai
+ORD1493,CUST183,2025-02-10,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Chennai
+ORD1494,CUST127,2026-07-12,Laptop,Electronics,4,45000,180000,Debit Card,Mumbai
+ORD1495,CUST072,2026-04-01,Laptop,Electronics,5,45000,225000,Cash on Delivery,Delhi
+ORD1496,CUST240,2025-10-28,Jacket,Clothing,4,3000,12000,Credit Card,Delhi
+ORD1497,CUST008,2025-06-02,Cookware,Home & Kitchen,5,2000,10000,UPI,Kolkata
+ORD1498,CUST146,2025-11-20,T-Shirt,Clothing,4,800,3200,Credit Card,Delhi
+ORD1499,CUST147,2026-02-16,Business Book,Books,1,700,700,UPI,Mumbai
+ORD1500,CUST243,2026-10-17,Headphones,Electronics,2,2500,5000,Net Banking,Hyderabad
+ORD1501,CUST202,2026-03-26,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Pune
+ORD1502,CUST210,2026-07-17,T-Shirt,Clothing,1,800,800,Cash on Delivery,Chennai
+ORD1503,CUST084,2026-03-30,Mixer,Home & Kitchen,2,3500,7000,Net Banking,Pune
+ORD1504,CUST296,2025-09-15,Laptop,Electronics,4,45000,180000,Debit Card,Chennai
+ORD1505,CUST213,2026-07-28,Headphones,Electronics,1,2500,2500,UPI,Pune
+ORD1506,CUST284,2025-10-04,Jacket,Clothing,2,3000,6000,Cash on Delivery,Chennai
+ORD1507,CUST073,2026-09-26,Shoes,Clothing,4,2500,10000,Credit Card,Ahmedabad
+ORD1508,CUST195,2025-06-05,Novel,Books,1,400,400,Debit Card,Ahmedabad
+ORD1509,CUST160,2025-04-28,Business Book,Books,1,700,700,Credit Card,Ahmedabad
+ORD1510,CUST156,2025-01-07,Python Book,Books,1,600,600,UPI,Kolkata
+ORD1511,CUST148,2026-10-31,Shoes,Clothing,2,2500,5000,Cash on Delivery,Chennai
+ORD1512,CUST126,2026-01-30,Laptop,Electronics,5,45000,225000,Credit Card,Ahmedabad
+ORD1513,CUST116,2026-03-16,Data Science Book,Books,1,900,900,Cash on Delivery,Hyderabad
+ORD1514,CUST067,2025-03-16,Smartwatch,Electronics,2,5000,10000,Debit Card,Pune
+ORD1515,CUST234,2026-07-17,Jeans,Clothing,3,1800,5400,Net Banking,Kolkata
+ORD1516,CUST245,2026-06-26,T-Shirt,Clothing,2,800,1600,Net Banking,Delhi
+ORD1517,CUST170,2025-05-04,Headphones,Electronics,4,2500,10000,Credit Card,Mumbai
+ORD1518,CUST201,2026-01-04,Laptop,Electronics,3,45000,135000,Cash on Delivery,Hyderabad
+ORD1519,CUST109,2025-10-05,Python Book,Books,5,600,3000,UPI,Hyderabad
+ORD1520,CUST162,2025-12-31,T-Shirt,Clothing,3,800,2400,Debit Card,Chennai
+ORD1521,CUST042,2025-12-20,Python Book,Books,3,600,1800,Credit Card,Hyderabad
+ORD1522,CUST021,2025-10-27,Furniture,Home & Kitchen,4,12000,48000,Debit Card,Hyderabad
+ORD1523,CUST092,2025-10-07,Headphones,Electronics,5,2500,12500,Credit Card,Chennai
+ORD1524,CUST273,2025-04-09,Data Science Book,Books,1,900,900,Credit Card,Chennai
+ORD1525,CUST165,2026-06-04,Python Book,Books,1,600,600,Net Banking,Mumbai
+ORD1526,CUST147,2025-03-05,Mixer,Home & Kitchen,2,3500,7000,Debit Card,Pune
+ORD1527,CUST173,2026-07-13,Data Science Book,Books,5,900,4500,Debit Card,Kolkata
+ORD1528,CUST005,2025-07-03,Python Book,Books,2,600,1200,Cash on Delivery,Pune
+ORD1529,CUST017,2025-05-27,Shoes,Clothing,4,2500,10000,Cash on Delivery,Mumbai
+ORD1530,CUST070,2026-11-26,Shoes,Clothing,3,2500,7500,UPI,Pune
+ORD1531,CUST216,2026-02-11,Furniture,Home & Kitchen,3,12000,36000,UPI,Chennai
+ORD1532,CUST242,2026-04-10,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Mumbai
+ORD1533,CUST175,2025-12-31,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Delhi
+ORD1534,CUST225,2025-05-27,Cookware,Home & Kitchen,3,2000,6000,Debit Card,Delhi
+ORD1535,CUST013,2026-05-09,Headphones,Electronics,2,2500,5000,Net Banking,Pune
+ORD1536,CUST171,2026-07-20,Jeans,Clothing,5,1800,9000,Cash on Delivery,Bangalore
+ORD1537,CUST169,2026-10-26,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Chennai
+ORD1538,CUST264,2025-04-23,Novel,Books,3,400,1200,UPI,Mumbai
+ORD1539,CUST025,2026-07-03,Headphones,Electronics,5,2500,12500,Net Banking,Ahmedabad
+ORD1540,CUST136,2025-07-07,Python Book,Books,1,600,600,Cash on Delivery,Chennai
+ORD1541,CUST194,2026-12-04,Novel,Books,1,400,400,Credit Card,Pune
+ORD1542,CUST260,2026-02-18,Cookware,Home & Kitchen,3,2000,6000,Debit Card,Ahmedabad
+ORD1543,CUST259,2025-07-07,Laptop,Electronics,2,45000,90000,Net Banking,Delhi
+ORD1544,CUST083,2025-05-03,Shoes,Clothing,2,2500,5000,UPI,Kolkata
+ORD1545,CUST162,2026-01-15,Data Science Book,Books,4,900,3600,Credit Card,Bangalore
+ORD1546,CUST013,2025-07-03,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Kolkata
+ORD1547,CUST215,2026-09-24,Jacket,Clothing,3,3000,9000,Net Banking,Kolkata
+ORD1548,CUST053,2025-11-17,Laptop,Electronics,5,45000,225000,Net Banking,Delhi
+ORD1549,CUST053,2025-11-09,Mobile,Electronics,1,20000,20000,Credit Card,Bangalore
+ORD1550,CUST054,2026-07-18,Business Book,Books,2,700,1400,Credit Card,Mumbai
+ORD1551,CUST053,2026-02-12,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Chennai
+ORD1552,CUST264,2026-04-11,Novel,Books,2,400,800,Credit Card,Ahmedabad
+ORD1553,CUST127,2025-03-16,Smartwatch,Electronics,1,5000,5000,UPI,Kolkata
+ORD1554,CUST241,2025-06-03,Shoes,Clothing,1,2500,2500,Credit Card,Ahmedabad
+ORD1555,CUST157,2026-10-30,Mixer,Home & Kitchen,1,3500,3500,Debit Card,Chennai
+ORD1556,CUST137,2026-11-05,Business Book,Books,4,700,2800,Credit Card,Kolkata
+ORD1557,CUST141,2025-03-24,Mobile,Electronics,4,20000,80000,Debit Card,Delhi
+ORD1558,CUST186,2026-04-16,T-Shirt,Clothing,1,800,800,Cash on Delivery,Chennai
+ORD1559,CUST217,2026-09-24,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Chennai
+ORD1560,CUST013,2025-04-11,Smartwatch,Electronics,4,5000,20000,Debit Card,Hyderabad
+ORD1561,CUST281,2026-08-29,Laptop,Electronics,4,45000,180000,Debit Card,Chennai
+ORD1562,CUST140,2025-10-20,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Ahmedabad
+ORD1563,CUST041,2025-12-21,Lamp,Home & Kitchen,2,1500,3000,Debit Card,Mumbai
+ORD1564,CUST013,2025-07-29,Laptop,Electronics,4,45000,180000,Credit Card,Ahmedabad
+ORD1565,CUST137,2025-11-25,Jacket,Clothing,1,3000,3000,Cash on Delivery,Delhi
+ORD1566,CUST173,2025-06-11,Smartwatch,Electronics,4,5000,20000,Credit Card,Chennai
+ORD1567,CUST028,2025-11-22,Business Book,Books,5,700,3500,Cash on Delivery,Ahmedabad
+ORD1568,CUST065,2025-12-22,Smartwatch,Electronics,3,5000,15000,Debit Card,Delhi
+ORD1569,CUST049,2025-04-28,Jeans,Clothing,5,1800,9000,Cash on Delivery,Kolkata
+ORD1570,CUST053,2026-08-09,T-Shirt,Clothing,5,800,4000,Credit Card,Pune
+ORD1571,CUST138,2026-11-06,Headphones,Electronics,1,2500,2500,Cash on Delivery,Pune
+ORD1572,CUST024,2026-06-25,Mixer,Home & Kitchen,4,3500,14000,Credit Card,Mumbai
+ORD1573,CUST230,2025-04-29,Business Book,Books,1,700,700,Cash on Delivery,Bangalore
+ORD1574,CUST283,2026-05-17,Mobile,Electronics,3,20000,60000,UPI,Bangalore
+ORD1575,CUST134,2026-01-26,Business Book,Books,5,700,3500,UPI,Hyderabad
+ORD1576,CUST055,2026-06-03,Python Book,Books,4,600,2400,Debit Card,Delhi
+ORD1577,CUST135,2025-08-16,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Ahmedabad
+ORD1578,CUST225,2026-12-30,Business Book,Books,5,700,3500,Debit Card,Mumbai
+ORD1579,CUST104,2025-07-14,Laptop,Electronics,5,45000,225000,Credit Card,Bangalore
+ORD1580,CUST205,2025-03-20,Novel,Books,4,400,1600,Credit Card,Mumbai
+ORD1581,CUST090,2025-04-14,Headphones,Electronics,5,2500,12500,Cash on Delivery,Bangalore
+ORD1582,CUST143,2026-06-24,T-Shirt,Clothing,1,800,800,Debit Card,Bangalore
+ORD1583,CUST199,2025-12-28,Mobile,Electronics,1,20000,20000,Credit Card,Chennai
+ORD1584,CUST267,2026-04-06,Smartwatch,Electronics,4,5000,20000,Cash on Delivery,Chennai
+ORD1585,CUST049,2026-11-18,Data Science Book,Books,4,900,3600,UPI,Kolkata
+ORD1586,CUST159,2026-05-04,Jeans,Clothing,2,1800,3600,UPI,Bangalore
+ORD1587,CUST005,2026-08-19,Python Book,Books,3,600,1800,UPI,Bangalore
+ORD1588,CUST226,2025-01-15,Python Book,Books,2,600,1200,Net Banking,Pune
+ORD1589,CUST294,2026-07-28,Jeans,Clothing,2,1800,3600,Credit Card,Pune
+ORD1590,CUST223,2025-01-03,Jeans,Clothing,5,1800,9000,Cash on Delivery,Delhi
+ORD1591,CUST235,2026-09-12,Laptop,Electronics,3,45000,135000,Net Banking,Bangalore
+ORD1592,CUST011,2026-10-30,Data Science Book,Books,1,900,900,Cash on Delivery,Chennai
+ORD1593,CUST252,2026-07-14,Business Book,Books,3,700,2100,Credit Card,Pune
+ORD1594,CUST139,2025-12-23,Mobile,Electronics,3,20000,60000,Credit Card,Bangalore
+ORD1595,CUST260,2026-09-12,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Bangalore
+ORD1596,CUST273,2026-09-11,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Kolkata
+ORD1597,CUST008,2025-05-21,Shoes,Clothing,4,2500,10000,UPI,Chennai
+ORD1598,CUST039,2026-08-16,Lamp,Home & Kitchen,2,1500,3000,Net Banking,Pune
+ORD1599,CUST044,2025-05-17,Mobile,Electronics,4,20000,80000,Net Banking,Mumbai
+ORD1600,CUST156,2025-09-12,Mixer,Home & Kitchen,2,3500,7000,Cash on Delivery,Ahmedabad
+ORD1601,CUST055,2026-04-01,Novel,Books,5,400,2000,Debit Card,Hyderabad
+ORD1602,CUST141,2025-06-22,Shoes,Clothing,1,2500,2500,Debit Card,Bangalore
+ORD1603,CUST129,2026-11-03,Laptop,Electronics,1,45000,45000,Debit Card,Mumbai
+ORD1604,CUST117,2026-08-29,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Bangalore
+ORD1605,CUST206,2025-01-17,T-Shirt,Clothing,4,800,3200,Net Banking,Mumbai
+ORD1606,CUST181,2025-04-01,Shoes,Clothing,1,2500,2500,Credit Card,Hyderabad
+ORD1607,CUST058,2025-06-03,Smartwatch,Electronics,4,5000,20000,Credit Card,Chennai
+ORD1608,CUST203,2025-02-10,Laptop,Electronics,2,45000,90000,UPI,Hyderabad
+ORD1609,CUST278,2025-12-20,Python Book,Books,1,600,600,Net Banking,Mumbai
+ORD1610,CUST197,2025-09-13,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Chennai
+ORD1611,CUST076,2025-10-09,Furniture,Home & Kitchen,5,12000,60000,Cash on Delivery,Kolkata
+ORD1612,CUST154,2026-07-06,Laptop,Electronics,4,45000,180000,Credit Card,Mumbai
+ORD1613,CUST242,2026-09-20,Laptop,Electronics,1,45000,45000,Debit Card,Ahmedabad
+ORD1614,CUST103,2026-07-12,Data Science Book,Books,1,900,900,Debit Card,Mumbai
+ORD1615,CUST271,2026-02-25,Headphones,Electronics,3,2500,7500,Net Banking,Mumbai
+ORD1616,CUST024,2026-06-20,Shoes,Clothing,3,2500,7500,Credit Card,Hyderabad
+ORD1617,CUST181,2025-09-05,Novel,Books,5,400,2000,Net Banking,Kolkata
+ORD1618,CUST254,2025-06-30,T-Shirt,Clothing,1,800,800,Net Banking,Hyderabad
+ORD1619,CUST188,2026-07-20,T-Shirt,Clothing,1,800,800,Credit Card,Ahmedabad
+ORD1620,CUST103,2025-03-26,Smartwatch,Electronics,3,5000,15000,Debit Card,Pune
+ORD1621,CUST038,2026-05-26,Novel,Books,1,400,400,Net Banking,Delhi
+ORD1622,CUST030,2026-12-03,Laptop,Electronics,3,45000,135000,Debit Card,Pune
+ORD1623,CUST185,2026-01-17,Novel,Books,4,400,1600,Net Banking,Pune
+ORD1624,CUST149,2025-09-29,Furniture,Home & Kitchen,2,12000,24000,Credit Card,Ahmedabad
+ORD1625,CUST162,2025-09-11,Laptop,Electronics,3,45000,135000,Credit Card,Pune
+ORD1626,CUST273,2026-07-14,Novel,Books,1,400,400,Debit Card,Delhi
+ORD1627,CUST102,2025-07-10,Headphones,Electronics,4,2500,10000,UPI,Hyderabad
+ORD1628,CUST088,2025-07-13,Novel,Books,3,400,1200,UPI,Kolkata
+ORD1629,CUST167,2026-05-24,T-Shirt,Clothing,1,800,800,Credit Card,Chennai
+ORD1630,CUST169,2026-04-22,Laptop,Electronics,4,45000,180000,Cash on Delivery,Delhi
+ORD1631,CUST003,2025-12-03,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Kolkata
+ORD1632,CUST192,2025-03-06,Headphones,Electronics,2,2500,5000,Cash on Delivery,Ahmedabad
+ORD1633,CUST128,2026-03-28,T-Shirt,Clothing,3,800,2400,Debit Card,Mumbai
+ORD1634,CUST078,2025-09-27,T-Shirt,Clothing,4,800,3200,Debit Card,Delhi
+ORD1635,CUST168,2025-12-05,Laptop,Electronics,5,45000,225000,Debit Card,Ahmedabad
+ORD1636,CUST013,2025-08-28,Data Science Book,Books,3,900,2700,Debit Card,Mumbai
+ORD1637,CUST080,2026-07-09,T-Shirt,Clothing,4,800,3200,Cash on Delivery,Mumbai
+ORD1638,CUST151,2026-05-29,Data Science Book,Books,3,900,2700,UPI,Delhi
+ORD1639,CUST007,2025-07-25,Novel,Books,3,400,1200,Credit Card,Ahmedabad
+ORD1640,CUST083,2025-06-28,Shoes,Clothing,4,2500,10000,UPI,Hyderabad
+ORD1641,CUST012,2025-05-06,Headphones,Electronics,5,2500,12500,Debit Card,Mumbai
+ORD1642,CUST097,2026-06-01,Smartwatch,Electronics,5,5000,25000,Debit Card,Hyderabad
+ORD1643,CUST050,2026-05-04,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Bangalore
+ORD1644,CUST047,2026-11-10,Python Book,Books,5,600,3000,Cash on Delivery,Pune
+ORD1645,CUST079,2025-08-03,Jacket,Clothing,3,3000,9000,Net Banking,Ahmedabad
+ORD1646,CUST029,2025-12-04,Cookware,Home & Kitchen,1,2000,2000,UPI,Ahmedabad
+ORD1647,CUST218,2026-07-28,Mobile,Electronics,1,20000,20000,Credit Card,Pune
+ORD1648,CUST058,2025-11-21,Data Science Book,Books,1,900,900,Net Banking,Bangalore
+ORD1649,CUST219,2026-11-20,Novel,Books,3,400,1200,Debit Card,Bangalore
+ORD1650,CUST098,2025-12-11,Lamp,Home & Kitchen,2,1500,3000,Cash on Delivery,Ahmedabad
+ORD1651,CUST074,2025-06-15,Jeans,Clothing,3,1800,5400,Debit Card,Delhi
+ORD1652,CUST230,2025-01-20,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Chennai
+ORD1653,CUST084,2026-04-28,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Pune
+ORD1654,CUST134,2026-12-20,Cookware,Home & Kitchen,1,2000,2000,UPI,Ahmedabad
+ORD1655,CUST048,2025-11-22,Headphones,Electronics,4,2500,10000,Debit Card,Mumbai
+ORD1656,CUST258,2026-02-17,Python Book,Books,3,600,1800,Credit Card,Hyderabad
+ORD1657,CUST266,2025-03-20,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Chennai
+ORD1658,CUST248,2026-09-02,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Hyderabad
+ORD1659,CUST068,2025-01-07,Laptop,Electronics,4,45000,180000,Debit Card,Hyderabad
+ORD1660,CUST138,2026-02-24,Laptop,Electronics,2,45000,90000,UPI,Bangalore
+ORD1661,CUST283,2025-02-23,Jacket,Clothing,4,3000,12000,Debit Card,Delhi
+ORD1662,CUST127,2026-02-13,Novel,Books,4,400,1600,Net Banking,Chennai
+ORD1663,CUST073,2025-09-05,Python Book,Books,3,600,1800,UPI,Hyderabad
+ORD1664,CUST170,2025-07-31,Smartwatch,Electronics,1,5000,5000,Net Banking,Kolkata
+ORD1665,CUST111,2026-04-25,Novel,Books,1,400,400,UPI,Pune
+ORD1666,CUST069,2025-10-26,Data Science Book,Books,3,900,2700,Net Banking,Bangalore
+ORD1667,CUST161,2025-11-27,Data Science Book,Books,2,900,1800,Credit Card,Pune
+ORD1668,CUST127,2025-10-02,Novel,Books,5,400,2000,Debit Card,Bangalore
+ORD1669,CUST091,2026-11-22,Jeans,Clothing,1,1800,1800,UPI,Delhi
+ORD1670,CUST107,2025-10-22,Smartwatch,Electronics,4,5000,20000,UPI,Pune
+ORD1671,CUST037,2026-10-11,Shoes,Clothing,3,2500,7500,Net Banking,Bangalore
+ORD1672,CUST058,2025-12-29,Lamp,Home & Kitchen,2,1500,3000,Cash on Delivery,Bangalore
+ORD1673,CUST252,2026-09-11,Headphones,Electronics,4,2500,10000,Credit Card,Bangalore
+ORD1674,CUST063,2026-10-24,Novel,Books,2,400,800,UPI,Delhi
+ORD1675,CUST260,2025-08-02,Novel,Books,5,400,2000,Debit Card,Pune
+ORD1676,CUST088,2025-07-26,Headphones,Electronics,3,2500,7500,Credit Card,Hyderabad
+ORD1677,CUST102,2025-02-07,Smartwatch,Electronics,5,5000,25000,Net Banking,Hyderabad
+ORD1678,CUST202,2025-01-21,Jacket,Clothing,3,3000,9000,Net Banking,Kolkata
+ORD1679,CUST084,2026-08-18,Lamp,Home & Kitchen,5,1500,7500,UPI,Mumbai
+ORD1680,CUST140,2026-03-20,Lamp,Home & Kitchen,2,1500,3000,UPI,Delhi
+ORD1681,CUST061,2025-11-15,Shoes,Clothing,1,2500,2500,Net Banking,Kolkata
+ORD1682,CUST032,2026-07-21,Python Book,Books,4,600,2400,Credit Card,Hyderabad
+ORD1683,CUST295,2025-04-07,Laptop,Electronics,5,45000,225000,UPI,Pune
+ORD1684,CUST109,2026-07-01,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Bangalore
+ORD1685,CUST087,2026-04-10,Novel,Books,3,400,1200,UPI,Kolkata
+ORD1686,CUST214,2026-04-02,Headphones,Electronics,5,2500,12500,Net Banking,Ahmedabad
+ORD1687,CUST046,2026-01-07,Lamp,Home & Kitchen,5,1500,7500,UPI,Kolkata
+ORD1688,CUST104,2026-08-20,T-Shirt,Clothing,4,800,3200,Credit Card,Pune
+ORD1689,CUST150,2025-10-16,T-Shirt,Clothing,3,800,2400,Credit Card,Chennai
+ORD1690,CUST122,2026-10-12,Lamp,Home & Kitchen,3,1500,4500,Cash on Delivery,Bangalore
+ORD1691,CUST201,2025-08-22,Novel,Books,3,400,1200,Cash on Delivery,Ahmedabad
+ORD1692,CUST072,2025-12-29,Laptop,Electronics,1,45000,45000,UPI,Chennai
+ORD1693,CUST195,2025-11-26,Novel,Books,2,400,800,UPI,Delhi
+ORD1694,CUST141,2025-04-03,Novel,Books,5,400,2000,UPI,Delhi
+ORD1695,CUST295,2026-10-02,Data Science Book,Books,1,900,900,Net Banking,Delhi
+ORD1696,CUST282,2025-11-01,Furniture,Home & Kitchen,2,12000,24000,UPI,Kolkata
+ORD1697,CUST193,2026-07-28,Headphones,Electronics,1,2500,2500,Debit Card,Delhi
+ORD1698,CUST207,2026-06-25,Headphones,Electronics,2,2500,5000,Cash on Delivery,Ahmedabad
+ORD1699,CUST025,2026-10-30,Smartwatch,Electronics,1,5000,5000,Net Banking,Hyderabad
+ORD1700,CUST086,2025-12-02,Headphones,Electronics,4,2500,10000,Debit Card,Pune
+ORD1701,CUST233,2025-07-18,T-Shirt,Clothing,3,800,2400,Debit Card,Bangalore
+ORD1702,CUST271,2025-05-19,Mobile,Electronics,1,20000,20000,Credit Card,Chennai
+ORD1703,CUST048,2025-07-13,Business Book,Books,4,700,2800,UPI,Ahmedabad
+ORD1704,CUST292,2025-12-01,Business Book,Books,1,700,700,UPI,Delhi
+ORD1705,CUST082,2025-11-29,Mobile,Electronics,4,20000,80000,Net Banking,Chennai
+ORD1706,CUST234,2025-11-19,Furniture,Home & Kitchen,3,12000,36000,Cash on Delivery,Chennai
+ORD1707,CUST060,2025-05-02,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Bangalore
+ORD1708,CUST062,2025-09-13,Laptop,Electronics,4,45000,180000,Cash on Delivery,Bangalore
+ORD1709,CUST207,2025-02-17,Smartwatch,Electronics,1,5000,5000,Credit Card,Bangalore
+ORD1710,CUST295,2026-04-25,Shoes,Clothing,1,2500,2500,Debit Card,Delhi
+ORD1711,CUST211,2026-12-05,Python Book,Books,3,600,1800,Cash on Delivery,Hyderabad
+ORD1712,CUST220,2026-03-18,Smartwatch,Electronics,3,5000,15000,Net Banking,Ahmedabad
+ORD1713,CUST292,2026-05-05,Laptop,Electronics,2,45000,90000,Cash on Delivery,Bangalore
+ORD1714,CUST269,2025-09-24,Shoes,Clothing,3,2500,7500,UPI,Ahmedabad
+ORD1715,CUST237,2026-01-21,Jeans,Clothing,4,1800,7200,Credit Card,Mumbai
+ORD1716,CUST207,2025-12-02,Mobile,Electronics,2,20000,40000,Credit Card,Mumbai
+ORD1717,CUST279,2026-10-20,Shoes,Clothing,1,2500,2500,UPI,Kolkata
+ORD1718,CUST195,2026-11-09,Cookware,Home & Kitchen,5,2000,10000,UPI,Pune
+ORD1719,CUST173,2025-06-05,Mobile,Electronics,5,20000,100000,Debit Card,Mumbai
+ORD1720,CUST278,2026-08-09,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Bangalore
+ORD1721,CUST204,2025-06-10,Business Book,Books,1,700,700,Net Banking,Kolkata
+ORD1722,CUST022,2025-03-11,Laptop,Electronics,3,45000,135000,Net Banking,Mumbai
+ORD1723,CUST120,2026-11-21,Data Science Book,Books,1,900,900,Debit Card,Ahmedabad
+ORD1724,CUST232,2026-03-31,Python Book,Books,2,600,1200,Credit Card,Ahmedabad
+ORD1725,CUST182,2026-07-04,Novel,Books,4,400,1600,Cash on Delivery,Chennai
+ORD1726,CUST287,2025-04-01,Python Book,Books,2,600,1200,Debit Card,Delhi
+ORD1727,CUST163,2025-12-17,Lamp,Home & Kitchen,5,1500,7500,Net Banking,Hyderabad
+ORD1728,CUST291,2026-04-04,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Pune
+ORD1729,CUST291,2026-08-21,Jacket,Clothing,2,3000,6000,UPI,Ahmedabad
+ORD1730,CUST183,2025-07-26,Novel,Books,2,400,800,Debit Card,Chennai
+ORD1731,CUST208,2026-12-10,Laptop,Electronics,2,45000,90000,Debit Card,Hyderabad
+ORD1732,CUST068,2026-07-27,Headphones,Electronics,3,2500,7500,Debit Card,Bangalore
+ORD1733,CUST074,2026-07-27,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Kolkata
+ORD1734,CUST139,2026-09-14,Jacket,Clothing,4,3000,12000,Net Banking,Kolkata
+ORD1735,CUST051,2026-10-23,Data Science Book,Books,4,900,3600,UPI,Bangalore
+ORD1736,CUST166,2025-01-14,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Bangalore
+ORD1737,CUST155,2026-07-21,Jeans,Clothing,3,1800,5400,Net Banking,Mumbai
+ORD1738,CUST133,2025-12-09,Headphones,Electronics,1,2500,2500,UPI,Pune
+ORD1739,CUST064,2025-09-17,Headphones,Electronics,4,2500,10000,Credit Card,Kolkata
+ORD1740,CUST209,2025-04-03,Jeans,Clothing,2,1800,3600,Cash on Delivery,Bangalore
+ORD1741,CUST112,2026-01-10,Furniture,Home & Kitchen,4,12000,48000,Cash on Delivery,Pune
+ORD1742,CUST166,2026-10-05,Business Book,Books,2,700,1400,Net Banking,Delhi
+ORD1743,CUST293,2026-03-14,Jacket,Clothing,4,3000,12000,Debit Card,Pune
+ORD1744,CUST148,2025-01-08,Smartwatch,Electronics,2,5000,10000,UPI,Ahmedabad
+ORD1745,CUST116,2026-03-15,Data Science Book,Books,3,900,2700,Net Banking,Chennai
+ORD1746,CUST239,2025-06-04,Headphones,Electronics,1,2500,2500,Debit Card,Chennai
+ORD1747,CUST212,2025-08-22,Headphones,Electronics,1,2500,2500,Net Banking,Pune
+ORD1748,CUST276,2026-01-15,Mixer,Home & Kitchen,4,3500,14000,UPI,Hyderabad
+ORD1749,CUST064,2025-12-16,Headphones,Electronics,3,2500,7500,Credit Card,Bangalore
+ORD1750,CUST071,2025-12-30,Jeans,Clothing,3,1800,5400,Cash on Delivery,Bangalore
+ORD1751,CUST216,2026-07-18,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Delhi
+ORD1752,CUST126,2026-08-07,Business Book,Books,3,700,2100,Net Banking,Pune
+ORD1753,CUST056,2025-03-01,Jacket,Clothing,4,3000,12000,UPI,Mumbai
+ORD1754,CUST125,2025-01-13,Business Book,Books,5,700,3500,Credit Card,Pune
+ORD1755,CUST004,2025-08-11,Shoes,Clothing,2,2500,5000,Debit Card,Mumbai
+ORD1756,CUST096,2025-07-09,Smartwatch,Electronics,2,5000,10000,Debit Card,Mumbai
+ORD1757,CUST112,2026-03-22,Mixer,Home & Kitchen,1,3500,3500,Credit Card,Hyderabad
+ORD1758,CUST106,2025-06-30,Data Science Book,Books,1,900,900,Net Banking,Hyderabad
+ORD1759,CUST176,2026-06-14,Lamp,Home & Kitchen,1,1500,1500,Credit Card,Kolkata
+ORD1760,CUST167,2026-06-09,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Bangalore
+ORD1761,CUST219,2025-03-23,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Mumbai
+ORD1762,CUST038,2025-07-30,Novel,Books,1,400,400,Debit Card,Ahmedabad
+ORD1763,CUST018,2026-03-15,Lamp,Home & Kitchen,3,1500,4500,UPI,Ahmedabad
+ORD1764,CUST229,2026-01-25,Mixer,Home & Kitchen,1,3500,3500,Cash on Delivery,Bangalore
+ORD1765,CUST270,2026-08-30,Shoes,Clothing,4,2500,10000,UPI,Delhi
+ORD1766,CUST160,2025-07-06,Jacket,Clothing,4,3000,12000,Net Banking,Pune
+ORD1767,CUST131,2025-08-25,Jeans,Clothing,5,1800,9000,UPI,Pune
+ORD1768,CUST206,2026-06-28,Cookware,Home & Kitchen,3,2000,6000,Debit Card,Mumbai
+ORD1769,CUST177,2025-12-15,Mixer,Home & Kitchen,4,3500,14000,UPI,Kolkata
+ORD1770,CUST287,2026-12-26,Shoes,Clothing,4,2500,10000,Net Banking,Delhi
+ORD1771,CUST127,2026-09-18,Smartwatch,Electronics,4,5000,20000,Net Banking,Hyderabad
+ORD1772,CUST273,2025-02-27,Data Science Book,Books,3,900,2700,Net Banking,Kolkata
+ORD1773,CUST174,2025-11-24,Novel,Books,2,400,800,Debit Card,Delhi
+ORD1774,CUST229,2026-05-12,Python Book,Books,5,600,3000,Credit Card,Pune
+ORD1775,CUST210,2026-05-26,Mobile,Electronics,5,20000,100000,Credit Card,Delhi
+ORD1776,CUST238,2025-04-04,T-Shirt,Clothing,3,800,2400,Net Banking,Pune
+ORD1777,CUST149,2026-09-16,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Kolkata
+ORD1778,CUST201,2025-06-29,Shoes,Clothing,5,2500,12500,Cash on Delivery,Pune
+ORD1779,CUST137,2026-11-25,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Chennai
+ORD1780,CUST098,2026-12-21,Smartwatch,Electronics,4,5000,20000,UPI,Delhi
+ORD1781,CUST072,2026-10-29,Shoes,Clothing,1,2500,2500,Debit Card,Ahmedabad
+ORD1782,CUST042,2026-12-03,Furniture,Home & Kitchen,3,12000,36000,UPI,Hyderabad
+ORD1783,CUST221,2026-12-26,Smartwatch,Electronics,2,5000,10000,Net Banking,Delhi
+ORD1784,CUST192,2026-05-14,Shoes,Clothing,1,2500,2500,UPI,Chennai
+ORD1785,CUST139,2025-05-29,Cookware,Home & Kitchen,3,2000,6000,Cash on Delivery,Chennai
+ORD1786,CUST273,2025-01-06,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Pune
+ORD1787,CUST119,2025-10-20,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Hyderabad
+ORD1788,CUST299,2026-11-07,T-Shirt,Clothing,4,800,3200,Credit Card,Ahmedabad
+ORD1789,CUST105,2025-08-16,Lamp,Home & Kitchen,3,1500,4500,Credit Card,Mumbai
+ORD1790,CUST238,2026-11-27,Lamp,Home & Kitchen,1,1500,1500,Credit Card,Bangalore
+ORD1791,CUST296,2026-09-01,Lamp,Home & Kitchen,2,1500,3000,Cash on Delivery,Pune
+ORD1792,CUST137,2026-01-02,Business Book,Books,4,700,2800,Net Banking,Hyderabad
+ORD1793,CUST290,2026-08-02,Shoes,Clothing,2,2500,5000,UPI,Bangalore
+ORD1794,CUST010,2025-07-30,Lamp,Home & Kitchen,5,1500,7500,Debit Card,Bangalore
+ORD1795,CUST283,2026-04-09,Headphones,Electronics,3,2500,7500,Cash on Delivery,Hyderabad
+ORD1796,CUST181,2026-07-10,Jacket,Clothing,2,3000,6000,Credit Card,Mumbai
+ORD1797,CUST140,2026-04-16,Novel,Books,1,400,400,UPI,Bangalore
+ORD1798,CUST158,2026-01-13,Laptop,Electronics,4,45000,180000,UPI,Mumbai
+ORD1799,CUST214,2026-04-14,T-Shirt,Clothing,1,800,800,Cash on Delivery,Pune
+ORD1800,CUST253,2025-05-23,Jeans,Clothing,4,1800,7200,UPI,Delhi
+ORD1801,CUST070,2026-09-17,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Chennai
+ORD1802,CUST018,2026-10-23,Novel,Books,3,400,1200,Credit Card,Bangalore
+ORD1803,CUST180,2026-12-13,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Bangalore
+ORD1804,CUST237,2026-11-24,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Pune
+ORD1805,CUST197,2026-08-08,Lamp,Home & Kitchen,2,1500,3000,UPI,Ahmedabad
+ORD1806,CUST188,2025-01-30,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Kolkata
+ORD1807,CUST090,2026-12-18,Lamp,Home & Kitchen,5,1500,7500,Net Banking,Pune
+ORD1808,CUST220,2026-08-29,Headphones,Electronics,2,2500,5000,Net Banking,Ahmedabad
+ORD1809,CUST162,2025-09-04,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Hyderabad
+ORD1810,CUST278,2026-07-06,Headphones,Electronics,1,2500,2500,UPI,Hyderabad
+ORD1811,CUST191,2026-05-05,Jeans,Clothing,5,1800,9000,UPI,Pune
+ORD1812,CUST166,2026-09-03,Smartwatch,Electronics,1,5000,5000,UPI,Pune
+ORD1813,CUST090,2026-10-15,Mobile,Electronics,1,20000,20000,Net Banking,Pune
+ORD1814,CUST163,2026-01-01,Jacket,Clothing,5,3000,15000,Net Banking,Chennai
+ORD1815,CUST269,2026-02-19,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Pune
+ORD1816,CUST197,2026-07-24,Headphones,Electronics,1,2500,2500,Credit Card,Bangalore
+ORD1817,CUST005,2026-06-16,Jeans,Clothing,3,1800,5400,Credit Card,Bangalore
+ORD1818,CUST273,2025-09-06,Jeans,Clothing,5,1800,9000,Cash on Delivery,Kolkata
+ORD1819,CUST019,2026-07-29,Furniture,Home & Kitchen,4,12000,48000,Debit Card,Hyderabad
+ORD1820,CUST100,2026-11-06,Data Science Book,Books,4,900,3600,Net Banking,Delhi
+ORD1821,CUST145,2025-11-23,Cookware,Home & Kitchen,1,2000,2000,Debit Card,Ahmedabad
+ORD1822,CUST164,2025-05-21,Jeans,Clothing,5,1800,9000,Cash on Delivery,Ahmedabad
+ORD1823,CUST187,2026-12-21,Business Book,Books,4,700,2800,Net Banking,Bangalore
+ORD1824,CUST284,2025-08-25,Jacket,Clothing,3,3000,9000,Debit Card,Kolkata
+ORD1825,CUST201,2026-05-02,Mobile,Electronics,4,20000,80000,Debit Card,Kolkata
+ORD1826,CUST125,2025-11-09,Novel,Books,2,400,800,Credit Card,Bangalore
+ORD1827,CUST197,2026-02-27,Data Science Book,Books,3,900,2700,Net Banking,Kolkata
+ORD1828,CUST122,2026-05-09,Business Book,Books,5,700,3500,Credit Card,Bangalore
+ORD1829,CUST271,2026-02-28,Shoes,Clothing,1,2500,2500,Net Banking,Bangalore
+ORD1830,CUST212,2025-01-06,Business Book,Books,3,700,2100,Debit Card,Bangalore
+ORD1831,CUST139,2026-02-05,Business Book,Books,4,700,2800,UPI,Hyderabad
+ORD1832,CUST214,2026-05-19,Jacket,Clothing,1,3000,3000,Cash on Delivery,Pune
+ORD1833,CUST247,2026-05-30,Smartwatch,Electronics,4,5000,20000,UPI,Bangalore
+ORD1834,CUST113,2025-09-08,Laptop,Electronics,2,45000,90000,Debit Card,Delhi
+ORD1835,CUST175,2025-03-10,Lamp,Home & Kitchen,1,1500,1500,Cash on Delivery,Bangalore
+ORD1836,CUST237,2025-09-05,Novel,Books,1,400,400,Credit Card,Pune
+ORD1837,CUST094,2026-01-10,Mixer,Home & Kitchen,1,3500,3500,Debit Card,Mumbai
+ORD1838,CUST048,2025-04-09,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Pune
+ORD1839,CUST173,2026-05-18,Smartwatch,Electronics,2,5000,10000,Cash on Delivery,Hyderabad
+ORD1840,CUST298,2025-02-23,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Bangalore
+ORD1841,CUST187,2026-10-18,T-Shirt,Clothing,4,800,3200,Debit Card,Kolkata
+ORD1842,CUST239,2025-10-31,Shoes,Clothing,4,2500,10000,Net Banking,Mumbai
+ORD1843,CUST246,2026-10-04,Jacket,Clothing,3,3000,9000,Debit Card,Kolkata
+ORD1844,CUST072,2025-09-20,Furniture,Home & Kitchen,4,12000,48000,Cash on Delivery,Delhi
+ORD1845,CUST254,2026-07-09,Headphones,Electronics,5,2500,12500,UPI,Ahmedabad
+ORD1846,CUST292,2026-06-04,Mobile,Electronics,4,20000,80000,Cash on Delivery,Pune
+ORD1847,CUST175,2025-03-17,Mobile,Electronics,2,20000,40000,Net Banking,Mumbai
+ORD1848,CUST124,2026-01-16,Laptop,Electronics,3,45000,135000,Cash on Delivery,Kolkata
+ORD1849,CUST275,2026-04-06,T-Shirt,Clothing,5,800,4000,Debit Card,Kolkata
+ORD1850,CUST285,2026-10-22,Mobile,Electronics,4,20000,80000,Credit Card,Pune
+ORD1851,CUST224,2025-05-26,Mobile,Electronics,4,20000,80000,Net Banking,Chennai
+ORD1852,CUST034,2026-10-15,Cookware,Home & Kitchen,5,2000,10000,Cash on Delivery,Pune
+ORD1853,CUST180,2026-01-02,Python Book,Books,3,600,1800,Debit Card,Pune
+ORD1854,CUST070,2025-04-26,Furniture,Home & Kitchen,1,12000,12000,Cash on Delivery,Hyderabad
+ORD1855,CUST288,2026-01-23,Jeans,Clothing,5,1800,9000,Cash on Delivery,Kolkata
+ORD1856,CUST126,2026-08-10,Mobile,Electronics,2,20000,40000,Cash on Delivery,Delhi
+ORD1857,CUST300,2026-08-12,T-Shirt,Clothing,2,800,1600,Cash on Delivery,Chennai
+ORD1858,CUST159,2026-01-19,Mixer,Home & Kitchen,5,3500,17500,Net Banking,Kolkata
+ORD1859,CUST095,2025-06-30,Data Science Book,Books,3,900,2700,Cash on Delivery,Bangalore
+ORD1860,CUST130,2025-07-13,Business Book,Books,1,700,700,Net Banking,Kolkata
+ORD1861,CUST107,2025-03-29,Headphones,Electronics,5,2500,12500,Cash on Delivery,Kolkata
+ORD1862,CUST095,2026-12-22,Headphones,Electronics,4,2500,10000,UPI,Kolkata
+ORD1863,CUST181,2026-09-10,Cookware,Home & Kitchen,2,2000,4000,Cash on Delivery,Mumbai
+ORD1864,CUST019,2026-02-14,Lamp,Home & Kitchen,2,1500,3000,Debit Card,Chennai
+ORD1865,CUST195,2025-01-12,Cookware,Home & Kitchen,3,2000,6000,UPI,Pune
+ORD1866,CUST144,2025-11-12,Jeans,Clothing,4,1800,7200,Cash on Delivery,Hyderabad
+ORD1867,CUST096,2026-01-16,Shoes,Clothing,2,2500,5000,UPI,Delhi
+ORD1868,CUST042,2025-10-30,Mobile,Electronics,5,20000,100000,UPI,Mumbai
+ORD1869,CUST242,2025-12-29,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Hyderabad
+ORD1870,CUST012,2026-02-28,Smartwatch,Electronics,2,5000,10000,UPI,Bangalore
+ORD1871,CUST226,2026-11-19,Novel,Books,4,400,1600,Credit Card,Hyderabad
+ORD1872,CUST124,2026-11-07,Data Science Book,Books,3,900,2700,Credit Card,Kolkata
+ORD1873,CUST057,2025-03-19,T-Shirt,Clothing,4,800,3200,Net Banking,Mumbai
+ORD1874,CUST125,2025-10-07,Mobile,Electronics,5,20000,100000,Credit Card,Ahmedabad
+ORD1875,CUST162,2025-05-08,Shoes,Clothing,4,2500,10000,Net Banking,Mumbai
+ORD1876,CUST022,2025-07-25,Lamp,Home & Kitchen,5,1500,7500,Cash on Delivery,Ahmedabad
+ORD1877,CUST217,2025-04-06,Laptop,Electronics,4,45000,180000,Cash on Delivery,Bangalore
+ORD1878,CUST294,2025-07-14,Lamp,Home & Kitchen,5,1500,7500,Debit Card,Ahmedabad
+ORD1879,CUST187,2026-03-28,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Ahmedabad
+ORD1880,CUST087,2025-05-22,Headphones,Electronics,4,2500,10000,UPI,Hyderabad
+ORD1881,CUST044,2026-09-02,Laptop,Electronics,3,45000,135000,Cash on Delivery,Kolkata
+ORD1882,CUST104,2025-07-25,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Kolkata
+ORD1883,CUST273,2026-04-21,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Mumbai
+ORD1884,CUST291,2026-10-07,Laptop,Electronics,1,45000,45000,Credit Card,Delhi
+ORD1885,CUST219,2026-08-24,Novel,Books,1,400,400,Cash on Delivery,Mumbai
+ORD1886,CUST096,2026-08-10,Furniture,Home & Kitchen,3,12000,36000,Net Banking,Pune
+ORD1887,CUST218,2026-06-12,Lamp,Home & Kitchen,3,1500,4500,UPI,Kolkata
+ORD1888,CUST058,2026-03-13,Mixer,Home & Kitchen,1,3500,3500,Credit Card,Delhi
+ORD1889,CUST008,2025-01-29,Novel,Books,1,400,400,Debit Card,Mumbai
+ORD1890,CUST163,2026-12-10,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Delhi
+ORD1891,CUST276,2025-03-14,Lamp,Home & Kitchen,3,1500,4500,Debit Card,Pune
+ORD1892,CUST173,2025-06-20,Laptop,Electronics,4,45000,180000,UPI,Pune
+ORD1893,CUST052,2025-04-21,Laptop,Electronics,3,45000,135000,Debit Card,Ahmedabad
+ORD1894,CUST200,2026-09-19,Jacket,Clothing,3,3000,9000,Net Banking,Mumbai
+ORD1895,CUST137,2025-01-20,Novel,Books,3,400,1200,Cash on Delivery,Kolkata
+ORD1896,CUST267,2026-10-28,Jacket,Clothing,3,3000,9000,Credit Card,Chennai
+ORD1897,CUST275,2026-03-24,Jeans,Clothing,4,1800,7200,UPI,Bangalore
+ORD1898,CUST220,2026-07-31,Lamp,Home & Kitchen,3,1500,4500,Cash on Delivery,Pune
+ORD1899,CUST263,2025-09-24,Mixer,Home & Kitchen,4,3500,14000,UPI,Mumbai
+ORD1900,CUST154,2026-10-14,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Pune
+ORD1901,CUST088,2026-12-21,Laptop,Electronics,1,45000,45000,Net Banking,Pune
+ORD1902,CUST054,2025-04-26,Shoes,Clothing,3,2500,7500,UPI,Kolkata
+ORD1903,CUST122,2026-06-07,Data Science Book,Books,1,900,900,Net Banking,Kolkata
+ORD1904,CUST028,2026-01-02,Mobile,Electronics,1,20000,20000,Net Banking,Chennai
+ORD1905,CUST164,2025-11-30,Cookware,Home & Kitchen,4,2000,8000,UPI,Chennai
+ORD1906,CUST208,2026-02-18,Python Book,Books,5,600,3000,UPI,Chennai
+ORD1907,CUST106,2026-05-22,Mixer,Home & Kitchen,4,3500,14000,Credit Card,Pune
+ORD1908,CUST087,2025-08-05,Jacket,Clothing,1,3000,3000,Credit Card,Hyderabad
+ORD1909,CUST169,2025-11-26,T-Shirt,Clothing,5,800,4000,Credit Card,Pune
+ORD1910,CUST161,2026-05-28,Python Book,Books,4,600,2400,Credit Card,Mumbai
+ORD1911,CUST132,2026-03-03,Jeans,Clothing,4,1800,7200,UPI,Kolkata
+ORD1912,CUST178,2026-04-02,Headphones,Electronics,5,2500,12500,Debit Card,Mumbai
+ORD1913,CUST244,2026-09-27,Furniture,Home & Kitchen,1,12000,12000,Credit Card,Mumbai
+ORD1914,CUST016,2025-12-21,Furniture,Home & Kitchen,3,12000,36000,Cash on Delivery,Delhi
+ORD1915,CUST017,2026-07-05,Data Science Book,Books,2,900,1800,UPI,Mumbai
+ORD1916,CUST030,2026-11-01,Jacket,Clothing,2,3000,6000,Cash on Delivery,Mumbai
+ORD1917,CUST222,2026-06-14,T-Shirt,Clothing,5,800,4000,UPI,Kolkata
+ORD1918,CUST087,2025-03-31,Mobile,Electronics,4,20000,80000,Debit Card,Delhi
+ORD1919,CUST095,2025-12-23,T-Shirt,Clothing,2,800,1600,UPI,Bangalore
+ORD1920,CUST229,2026-06-08,Jeans,Clothing,3,1800,5400,UPI,Pune
+ORD1921,CUST247,2026-06-25,Headphones,Electronics,5,2500,12500,Credit Card,Mumbai
+ORD1922,CUST172,2025-10-01,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Mumbai
+ORD1923,CUST186,2025-12-30,Furniture,Home & Kitchen,2,12000,24000,Debit Card,Mumbai
+ORD1924,CUST210,2025-07-15,Mobile,Electronics,5,20000,100000,Credit Card,Mumbai
+ORD1925,CUST134,2026-03-02,Headphones,Electronics,1,2500,2500,Net Banking,Kolkata
+ORD1926,CUST251,2025-05-24,Cookware,Home & Kitchen,4,2000,8000,Cash on Delivery,Chennai
+ORD1927,CUST119,2026-03-09,Mobile,Electronics,5,20000,100000,Net Banking,Kolkata
+ORD1928,CUST197,2026-07-08,Smartwatch,Electronics,3,5000,15000,Credit Card,Chennai
+ORD1929,CUST295,2025-05-03,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Mumbai
+ORD1930,CUST029,2025-02-04,Shoes,Clothing,5,2500,12500,Net Banking,Chennai
+ORD1931,CUST067,2026-06-04,Cookware,Home & Kitchen,4,2000,8000,Cash on Delivery,Chennai
+ORD1932,CUST085,2026-03-27,Smartwatch,Electronics,5,5000,25000,Debit Card,Ahmedabad
+ORD1933,CUST009,2025-11-30,Laptop,Electronics,1,45000,45000,Credit Card,Hyderabad
+ORD1934,CUST278,2026-02-12,Laptop,Electronics,4,45000,180000,UPI,Bangalore
+ORD1935,CUST208,2026-09-14,Business Book,Books,1,700,700,UPI,Bangalore
+ORD1936,CUST012,2025-12-11,Smartwatch,Electronics,2,5000,10000,UPI,Mumbai
+ORD1937,CUST279,2025-06-20,Jacket,Clothing,5,3000,15000,Debit Card,Hyderabad
+ORD1938,CUST018,2025-07-09,Headphones,Electronics,4,2500,10000,Credit Card,Chennai
+ORD1939,CUST092,2025-06-28,Novel,Books,1,400,400,Cash on Delivery,Mumbai
+ORD1940,CUST068,2025-09-06,Shoes,Clothing,3,2500,7500,Credit Card,Ahmedabad
+ORD1941,CUST006,2026-03-08,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Delhi
+ORD1942,CUST025,2025-05-28,Jeans,Clothing,2,1800,3600,Credit Card,Bangalore
+ORD1943,CUST175,2026-08-11,Mixer,Home & Kitchen,2,3500,7000,UPI,Kolkata
+ORD1944,CUST203,2025-05-27,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Pune
+ORD1945,CUST014,2026-01-09,Smartwatch,Electronics,1,5000,5000,UPI,Chennai
+ORD1946,CUST214,2026-10-25,Data Science Book,Books,3,900,2700,Credit Card,Mumbai
+ORD1947,CUST220,2026-11-30,Headphones,Electronics,4,2500,10000,Debit Card,Mumbai
+ORD1948,CUST253,2025-05-06,Laptop,Electronics,2,45000,90000,Debit Card,Bangalore
+ORD1949,CUST127,2026-04-28,Business Book,Books,5,700,3500,Cash on Delivery,Pune
+ORD1950,CUST150,2026-06-12,Business Book,Books,3,700,2100,Cash on Delivery,Delhi
+ORD1951,CUST046,2025-08-24,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Ahmedabad
+ORD1952,CUST085,2026-05-04,Mobile,Electronics,3,20000,60000,Debit Card,Chennai
+ORD1953,CUST158,2026-08-12,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Hyderabad
+ORD1954,CUST103,2026-04-11,Novel,Books,3,400,1200,Credit Card,Kolkata
+ORD1955,CUST050,2026-03-08,Novel,Books,3,400,1200,UPI,Delhi
+ORD1956,CUST109,2026-06-17,Shoes,Clothing,5,2500,12500,Net Banking,Hyderabad
+ORD1957,CUST148,2025-04-11,T-Shirt,Clothing,4,800,3200,UPI,Mumbai
+ORD1958,CUST025,2025-02-27,T-Shirt,Clothing,3,800,2400,UPI,Delhi
+ORD1959,CUST038,2025-03-16,Jeans,Clothing,3,1800,5400,Net Banking,Chennai
+ORD1960,CUST225,2026-10-26,Cookware,Home & Kitchen,1,2000,2000,Cash on Delivery,Delhi
+ORD1961,CUST237,2025-02-04,T-Shirt,Clothing,4,800,3200,UPI,Delhi
+ORD1962,CUST126,2026-05-06,T-Shirt,Clothing,2,800,1600,Net Banking,Chennai
+ORD1963,CUST211,2025-01-25,Data Science Book,Books,3,900,2700,UPI,Hyderabad
+ORD1964,CUST042,2026-04-26,Shoes,Clothing,4,2500,10000,Credit Card,Bangalore
+ORD1965,CUST045,2026-10-08,Mobile,Electronics,1,20000,20000,Debit Card,Kolkata
+ORD1966,CUST287,2025-01-10,T-Shirt,Clothing,4,800,3200,Credit Card,Mumbai
+ORD1967,CUST088,2026-01-16,Headphones,Electronics,4,2500,10000,UPI,Delhi
+ORD1968,CUST137,2025-06-03,Python Book,Books,3,600,1800,UPI,Mumbai
+ORD1969,CUST069,2025-09-04,Smartwatch,Electronics,2,5000,10000,Credit Card,Delhi
+ORD1970,CUST013,2026-09-13,T-Shirt,Clothing,1,800,800,Debit Card,Ahmedabad
+ORD1971,CUST191,2026-01-01,Python Book,Books,5,600,3000,Debit Card,Chennai
+ORD1972,CUST298,2025-06-13,Python Book,Books,4,600,2400,Net Banking,Bangalore
+ORD1973,CUST073,2025-11-04,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Kolkata
+ORD1974,CUST157,2025-07-25,Jacket,Clothing,5,3000,15000,UPI,Kolkata
+ORD1975,CUST276,2025-07-02,Laptop,Electronics,2,45000,90000,UPI,Delhi
+ORD1976,CUST122,2025-04-16,Cookware,Home & Kitchen,3,2000,6000,Credit Card,Chennai
+ORD1977,CUST082,2026-08-10,Shoes,Clothing,5,2500,12500,Debit Card,Pune
+ORD1978,CUST144,2026-01-19,Python Book,Books,4,600,2400,UPI,Mumbai
+ORD1979,CUST035,2025-07-02,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Kolkata
+ORD1980,CUST030,2026-04-12,Laptop,Electronics,3,45000,135000,Credit Card,Mumbai
+ORD1981,CUST080,2026-05-15,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Delhi
+ORD1982,CUST007,2025-06-04,Jeans,Clothing,4,1800,7200,UPI,Pune
+ORD1983,CUST215,2025-05-14,Mobile,Electronics,1,20000,20000,UPI,Pune
+ORD1984,CUST152,2025-11-27,Jacket,Clothing,3,3000,9000,Credit Card,Mumbai
+ORD1985,CUST075,2025-06-15,Mobile,Electronics,3,20000,60000,Credit Card,Ahmedabad
+ORD1986,CUST021,2026-07-20,Novel,Books,3,400,1200,Debit Card,Mumbai
+ORD1987,CUST112,2026-12-27,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Hyderabad
+ORD1988,CUST157,2025-07-10,Business Book,Books,4,700,2800,Debit Card,Chennai
+ORD1989,CUST246,2025-08-25,Novel,Books,3,400,1200,UPI,Chennai
+ORD1990,CUST230,2025-06-21,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Bangalore
+ORD1991,CUST178,2026-07-29,Python Book,Books,1,600,600,Debit Card,Kolkata
+ORD1992,CUST209,2026-03-08,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Kolkata
+ORD1993,CUST099,2025-04-26,Jacket,Clothing,5,3000,15000,Net Banking,Kolkata
+ORD1994,CUST095,2025-01-24,Novel,Books,2,400,800,Credit Card,Pune
+ORD1995,CUST206,2026-05-13,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Mumbai
+ORD1996,CUST247,2026-08-14,Cookware,Home & Kitchen,5,2000,10000,UPI,Bangalore
+ORD1997,CUST189,2025-09-13,Shoes,Clothing,1,2500,2500,Net Banking,Hyderabad
+ORD1998,CUST034,2026-03-22,Lamp,Home & Kitchen,1,1500,1500,Net Banking,Bangalore
+ORD1999,CUST082,2026-05-17,Mixer,Home & Kitchen,5,3500,17500,UPI,Pune
+ORD2000,CUST014,2026-01-27,Cookware,Home & Kitchen,2,2000,4000,UPI,Delhi
+ORD2001,CUST089,2026-07-22,T-Shirt,Clothing,4,800,3200,Net Banking,Delhi
+ORD2002,CUST245,2025-01-22,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Ahmedabad
+ORD2003,CUST113,2025-09-30,Data Science Book,Books,2,900,1800,Cash on Delivery,Delhi
+ORD2004,CUST081,2025-11-21,Smartwatch,Electronics,3,5000,15000,UPI,Delhi
+ORD2005,CUST201,2026-12-10,T-Shirt,Clothing,2,800,1600,UPI,Chennai
+ORD2006,CUST100,2025-12-08,Data Science Book,Books,2,900,1800,Net Banking,Pune
+ORD2007,CUST251,2026-09-01,Jacket,Clothing,1,3000,3000,UPI,Hyderabad
+ORD2008,CUST216,2025-05-12,Python Book,Books,2,600,1200,Debit Card,Chennai
+ORD2009,CUST059,2026-06-28,Smartwatch,Electronics,2,5000,10000,UPI,Kolkata
+ORD2010,CUST228,2026-12-01,Jeans,Clothing,2,1800,3600,Credit Card,Bangalore
+ORD2011,CUST056,2026-09-17,Smartwatch,Electronics,2,5000,10000,Net Banking,Hyderabad
+ORD2012,CUST229,2025-06-20,Mixer,Home & Kitchen,2,3500,7000,UPI,Kolkata
+ORD2013,CUST146,2025-07-01,Cookware,Home & Kitchen,2,2000,4000,Credit Card,Bangalore
+ORD2014,CUST196,2025-03-12,Data Science Book,Books,2,900,1800,Credit Card,Hyderabad
+ORD2015,CUST068,2026-05-09,Smartwatch,Electronics,2,5000,10000,Debit Card,Delhi
+ORD2016,CUST009,2026-03-07,Data Science Book,Books,3,900,2700,Debit Card,Pune
+ORD2017,CUST128,2026-06-16,Novel,Books,1,400,400,UPI,Hyderabad
+ORD2018,CUST024,2026-01-19,Furniture,Home & Kitchen,3,12000,36000,UPI,Kolkata
+ORD2019,CUST099,2026-07-28,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Pune
+ORD2020,CUST042,2026-09-02,Headphones,Electronics,2,2500,5000,Credit Card,Hyderabad
+ORD2021,CUST294,2026-02-02,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Hyderabad
+ORD2022,CUST291,2025-04-24,Laptop,Electronics,4,45000,180000,Net Banking,Delhi
+ORD2023,CUST198,2025-11-17,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Delhi
+ORD2024,CUST016,2026-05-07,Mixer,Home & Kitchen,2,3500,7000,Cash on Delivery,Hyderabad
+ORD2025,CUST100,2026-08-09,Novel,Books,1,400,400,UPI,Chennai
+ORD2026,CUST023,2026-01-26,Python Book,Books,4,600,2400,Credit Card,Pune
+ORD2027,CUST206,2026-08-13,Novel,Books,3,400,1200,Credit Card,Bangalore
+ORD2028,CUST125,2025-03-22,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Hyderabad
+ORD2029,CUST239,2026-05-16,Jeans,Clothing,3,1800,5400,Credit Card,Pune
+ORD2030,CUST045,2025-04-07,Furniture,Home & Kitchen,2,12000,24000,Net Banking,Kolkata
+ORD2031,CUST044,2025-01-27,T-Shirt,Clothing,4,800,3200,Net Banking,Kolkata
+ORD2032,CUST192,2025-08-07,Laptop,Electronics,5,45000,225000,Credit Card,Kolkata
+ORD2033,CUST097,2026-08-22,Jacket,Clothing,5,3000,15000,Credit Card,Chennai
+ORD2034,CUST079,2026-08-02,Mixer,Home & Kitchen,2,3500,7000,UPI,Hyderabad
+ORD2035,CUST169,2026-10-25,Furniture,Home & Kitchen,2,12000,24000,Credit Card,Chennai
+ORD2036,CUST105,2025-01-01,Mobile,Electronics,4,20000,80000,Credit Card,Kolkata
+ORD2037,CUST090,2025-08-14,Shoes,Clothing,5,2500,12500,Cash on Delivery,Hyderabad
+ORD2038,CUST097,2025-03-15,Furniture,Home & Kitchen,2,12000,24000,Debit Card,Ahmedabad
+ORD2039,CUST204,2025-02-25,Python Book,Books,3,600,1800,Cash on Delivery,Hyderabad
+ORD2040,CUST187,2026-05-13,Jeans,Clothing,4,1800,7200,Credit Card,Kolkata
+ORD2041,CUST013,2025-09-28,Headphones,Electronics,4,2500,10000,Credit Card,Hyderabad
+ORD2042,CUST203,2025-03-15,Laptop,Electronics,3,45000,135000,Net Banking,Pune
+ORD2043,CUST041,2026-03-05,Business Book,Books,1,700,700,UPI,Ahmedabad
+ORD2044,CUST229,2025-05-10,Python Book,Books,4,600,2400,UPI,Mumbai
+ORD2045,CUST273,2025-04-27,Shoes,Clothing,2,2500,5000,Debit Card,Delhi
+ORD2046,CUST149,2026-11-26,Smartwatch,Electronics,2,5000,10000,Net Banking,Hyderabad
+ORD2047,CUST274,2026-07-08,Business Book,Books,5,700,3500,Net Banking,Bangalore
+ORD2048,CUST017,2025-03-14,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Bangalore
+ORD2049,CUST047,2025-04-17,Python Book,Books,5,600,3000,Debit Card,Kolkata
+ORD2050,CUST247,2026-06-15,Shoes,Clothing,2,2500,5000,UPI,Bangalore
+ORD2051,CUST154,2026-11-17,Python Book,Books,2,600,1200,Net Banking,Chennai
+ORD2052,CUST298,2025-09-30,Python Book,Books,4,600,2400,UPI,Ahmedabad
+ORD2053,CUST131,2025-02-18,Cookware,Home & Kitchen,3,2000,6000,Cash on Delivery,Mumbai
+ORD2054,CUST118,2025-02-15,Shoes,Clothing,5,2500,12500,UPI,Hyderabad
+ORD2055,CUST025,2025-09-23,Shoes,Clothing,2,2500,5000,Net Banking,Kolkata
+ORD2056,CUST134,2025-05-28,Novel,Books,1,400,400,Debit Card,Bangalore
+ORD2057,CUST090,2025-11-30,Mixer,Home & Kitchen,2,3500,7000,UPI,Delhi
+ORD2058,CUST212,2026-07-29,Lamp,Home & Kitchen,4,1500,6000,Net Banking,Bangalore
+ORD2059,CUST002,2026-02-02,Data Science Book,Books,1,900,900,Cash on Delivery,Bangalore
+ORD2060,CUST044,2026-08-13,Data Science Book,Books,2,900,1800,Cash on Delivery,Bangalore
+ORD2061,CUST149,2026-08-01,T-Shirt,Clothing,5,800,4000,UPI,Pune
+ORD2062,CUST130,2026-08-19,Novel,Books,3,400,1200,Cash on Delivery,Ahmedabad
+ORD2063,CUST100,2025-03-19,Novel,Books,2,400,800,Cash on Delivery,Delhi
+ORD2064,CUST238,2025-05-14,Smartwatch,Electronics,4,5000,20000,Credit Card,Mumbai
+ORD2065,CUST180,2025-05-03,Jeans,Clothing,5,1800,9000,Debit Card,Ahmedabad
+ORD2066,CUST071,2026-04-25,Novel,Books,4,400,1600,Debit Card,Delhi
+ORD2067,CUST107,2025-12-23,Novel,Books,3,400,1200,Net Banking,Chennai
+ORD2068,CUST143,2025-07-11,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Delhi
+ORD2069,CUST009,2025-09-28,Mixer,Home & Kitchen,1,3500,3500,Credit Card,Delhi
+ORD2070,CUST149,2025-09-24,Shoes,Clothing,2,2500,5000,Net Banking,Chennai
+ORD2071,CUST119,2026-06-10,Cookware,Home & Kitchen,2,2000,4000,Cash on Delivery,Pune
+ORD2072,CUST119,2025-08-26,T-Shirt,Clothing,2,800,1600,Credit Card,Hyderabad
+ORD2073,CUST145,2026-05-31,T-Shirt,Clothing,2,800,1600,Credit Card,Delhi
+ORD2074,CUST214,2025-05-01,Data Science Book,Books,5,900,4500,Debit Card,Bangalore
+ORD2075,CUST012,2025-03-22,Jeans,Clothing,5,1800,9000,Debit Card,Chennai
+ORD2076,CUST140,2025-01-02,Data Science Book,Books,3,900,2700,Cash on Delivery,Delhi
+ORD2077,CUST228,2026-06-06,Smartwatch,Electronics,4,5000,20000,Net Banking,Bangalore
+ORD2078,CUST253,2026-06-10,Data Science Book,Books,2,900,1800,Net Banking,Pune
+ORD2079,CUST149,2025-08-24,Jeans,Clothing,4,1800,7200,UPI,Hyderabad
+ORD2080,CUST294,2025-09-03,Smartwatch,Electronics,4,5000,20000,Credit Card,Kolkata
+ORD2081,CUST145,2025-02-20,Jeans,Clothing,3,1800,5400,Credit Card,Ahmedabad
+ORD2082,CUST200,2025-09-05,T-Shirt,Clothing,1,800,800,UPI,Chennai
+ORD2083,CUST018,2025-12-18,Business Book,Books,2,700,1400,Debit Card,Bangalore
+ORD2084,CUST110,2025-06-29,Shoes,Clothing,2,2500,5000,Credit Card,Hyderabad
+ORD2085,CUST279,2025-02-26,Business Book,Books,5,700,3500,UPI,Delhi
+ORD2086,CUST258,2026-06-14,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Mumbai
+ORD2087,CUST291,2026-03-11,T-Shirt,Clothing,2,800,1600,Net Banking,Pune
+ORD2088,CUST172,2025-11-05,Jacket,Clothing,4,3000,12000,UPI,Chennai
+ORD2089,CUST194,2025-07-05,Shoes,Clothing,1,2500,2500,Net Banking,Ahmedabad
+ORD2090,CUST089,2025-02-11,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Bangalore
+ORD2091,CUST279,2025-09-08,Shoes,Clothing,1,2500,2500,Cash on Delivery,Ahmedabad
+ORD2092,CUST034,2026-06-14,Smartwatch,Electronics,5,5000,25000,Credit Card,Pune
+ORD2093,CUST182,2025-01-13,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Ahmedabad
+ORD2094,CUST186,2025-09-07,Lamp,Home & Kitchen,2,1500,3000,Debit Card,Mumbai
+ORD2095,CUST156,2026-08-17,Laptop,Electronics,4,45000,180000,Credit Card,Kolkata
+ORD2096,CUST282,2025-03-29,Business Book,Books,4,700,2800,UPI,Ahmedabad
+ORD2097,CUST271,2026-02-01,Headphones,Electronics,2,2500,5000,Cash on Delivery,Delhi
+ORD2098,CUST169,2026-11-24,Jeans,Clothing,2,1800,3600,Cash on Delivery,Ahmedabad
+ORD2099,CUST255,2025-05-23,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD2100,CUST011,2026-09-12,T-Shirt,Clothing,5,800,4000,Net Banking,Delhi
+ORD2101,CUST237,2025-08-25,Headphones,Electronics,5,2500,12500,Debit Card,Ahmedabad
+ORD2102,CUST189,2025-09-12,Business Book,Books,5,700,3500,Credit Card,Hyderabad
+ORD2103,CUST300,2026-08-25,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Hyderabad
+ORD2104,CUST012,2026-11-25,Business Book,Books,3,700,2100,Net Banking,Bangalore
+ORD2105,CUST226,2026-09-07,T-Shirt,Clothing,2,800,1600,Debit Card,Bangalore
+ORD2106,CUST181,2026-06-29,Lamp,Home & Kitchen,1,1500,1500,Net Banking,Ahmedabad
+ORD2107,CUST074,2026-11-14,Headphones,Electronics,5,2500,12500,Net Banking,Chennai
+ORD2108,CUST182,2025-11-03,Shoes,Clothing,4,2500,10000,Credit Card,Ahmedabad
+ORD2109,CUST292,2025-10-08,Lamp,Home & Kitchen,2,1500,3000,Cash on Delivery,Delhi
+ORD2110,CUST009,2026-07-27,Mobile,Electronics,3,20000,60000,Debit Card,Pune
+ORD2111,CUST063,2026-09-25,Cookware,Home & Kitchen,1,2000,2000,Cash on Delivery,Delhi
+ORD2112,CUST255,2026-03-05,Jacket,Clothing,4,3000,12000,Credit Card,Ahmedabad
+ORD2113,CUST076,2026-09-20,Mobile,Electronics,2,20000,40000,UPI,Kolkata
+ORD2114,CUST218,2026-01-03,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Pune
+ORD2115,CUST090,2026-07-15,Jeans,Clothing,4,1800,7200,UPI,Chennai
+ORD2116,CUST199,2025-08-03,T-Shirt,Clothing,3,800,2400,Debit Card,Bangalore
+ORD2117,CUST216,2026-11-20,Data Science Book,Books,1,900,900,Net Banking,Kolkata
+ORD2118,CUST027,2026-03-28,Business Book,Books,4,700,2800,Cash on Delivery,Chennai
+ORD2119,CUST214,2026-01-04,Jeans,Clothing,1,1800,1800,Credit Card,Kolkata
+ORD2120,CUST124,2026-08-11,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Kolkata
+ORD2121,CUST186,2025-09-03,Smartwatch,Electronics,4,5000,20000,Net Banking,Delhi
+ORD2122,CUST145,2025-02-06,Headphones,Electronics,5,2500,12500,Credit Card,Pune
+ORD2123,CUST062,2026-02-24,Business Book,Books,4,700,2800,Debit Card,Delhi
+ORD2124,CUST300,2025-01-07,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Chennai
+ORD2125,CUST034,2026-12-07,Headphones,Electronics,2,2500,5000,Credit Card,Hyderabad
+ORD2126,CUST231,2026-03-29,Jeans,Clothing,2,1800,3600,Debit Card,Mumbai
+ORD2127,CUST128,2026-11-22,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Hyderabad
+ORD2128,CUST231,2025-03-19,Mobile,Electronics,5,20000,100000,UPI,Hyderabad
+ORD2129,CUST145,2025-03-10,T-Shirt,Clothing,4,800,3200,Net Banking,Ahmedabad
+ORD2130,CUST166,2025-06-20,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Hyderabad
+ORD2131,CUST141,2026-09-01,T-Shirt,Clothing,3,800,2400,UPI,Mumbai
+ORD2132,CUST108,2025-09-23,Cookware,Home & Kitchen,1,2000,2000,UPI,Kolkata
+ORD2133,CUST219,2026-06-17,Novel,Books,4,400,1600,Cash on Delivery,Pune
+ORD2134,CUST182,2025-01-25,Python Book,Books,5,600,3000,Credit Card,Kolkata
+ORD2135,CUST198,2025-02-26,Headphones,Electronics,1,2500,2500,UPI,Delhi
+ORD2136,CUST277,2025-08-15,Smartwatch,Electronics,3,5000,15000,UPI,Kolkata
+ORD2137,CUST237,2025-02-24,Business Book,Books,4,700,2800,Net Banking,Bangalore
+ORD2138,CUST184,2026-01-03,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Delhi
+ORD2139,CUST087,2025-07-20,Laptop,Electronics,2,45000,90000,Debit Card,Chennai
+ORD2140,CUST118,2026-12-04,Jeans,Clothing,3,1800,5400,Cash on Delivery,Hyderabad
+ORD2141,CUST017,2025-10-10,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Hyderabad
+ORD2142,CUST246,2025-03-22,Lamp,Home & Kitchen,5,1500,7500,Cash on Delivery,Pune
+ORD2143,CUST197,2026-11-01,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD2144,CUST152,2025-01-14,Mobile,Electronics,2,20000,40000,UPI,Chennai
+ORD2145,CUST268,2025-07-29,Mobile,Electronics,3,20000,60000,Debit Card,Kolkata
+ORD2146,CUST209,2026-10-03,Lamp,Home & Kitchen,4,1500,6000,UPI,Kolkata
+ORD2147,CUST188,2026-02-23,Jacket,Clothing,3,3000,9000,Net Banking,Mumbai
+ORD2148,CUST148,2025-11-17,Laptop,Electronics,5,45000,225000,UPI,Bangalore
+ORD2149,CUST047,2026-01-14,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Ahmedabad
+ORD2150,CUST027,2026-06-14,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Bangalore
+ORD2151,CUST072,2026-04-24,Jeans,Clothing,4,1800,7200,Credit Card,Mumbai
+ORD2152,CUST038,2026-05-26,Headphones,Electronics,1,2500,2500,Debit Card,Chennai
+ORD2153,CUST082,2026-01-24,Shoes,Clothing,4,2500,10000,Cash on Delivery,Ahmedabad
+ORD2154,CUST204,2025-07-13,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Pune
+ORD2155,CUST068,2026-04-08,Python Book,Books,1,600,600,UPI,Kolkata
+ORD2156,CUST140,2026-09-10,Smartwatch,Electronics,2,5000,10000,Credit Card,Pune
+ORD2157,CUST146,2026-03-26,Jacket,Clothing,4,3000,12000,Credit Card,Hyderabad
+ORD2158,CUST196,2025-11-23,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Chennai
+ORD2159,CUST119,2026-11-05,Jeans,Clothing,5,1800,9000,Credit Card,Chennai
+ORD2160,CUST044,2025-03-19,Jeans,Clothing,5,1800,9000,Credit Card,Ahmedabad
+ORD2161,CUST003,2025-08-02,Jeans,Clothing,3,1800,5400,Debit Card,Delhi
+ORD2162,CUST093,2026-11-19,Headphones,Electronics,5,2500,12500,Credit Card,Mumbai
+ORD2163,CUST138,2025-08-19,Python Book,Books,4,600,2400,Debit Card,Delhi
+ORD2164,CUST219,2026-12-18,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Chennai
+ORD2165,CUST259,2025-11-20,Laptop,Electronics,3,45000,135000,Cash on Delivery,Hyderabad
+ORD2166,CUST296,2026-04-06,Data Science Book,Books,5,900,4500,Debit Card,Pune
+ORD2167,CUST273,2026-02-24,Python Book,Books,3,600,1800,UPI,Hyderabad
+ORD2168,CUST258,2026-08-12,Data Science Book,Books,4,900,3600,Cash on Delivery,Chennai
+ORD2169,CUST022,2026-01-02,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Mumbai
+ORD2170,CUST216,2026-08-04,Novel,Books,5,400,2000,UPI,Hyderabad
+ORD2171,CUST181,2026-05-08,Python Book,Books,2,600,1200,UPI,Hyderabad
+ORD2172,CUST040,2025-12-02,Python Book,Books,3,600,1800,Debit Card,Ahmedabad
+ORD2173,CUST005,2026-12-31,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Bangalore
+ORD2174,CUST116,2025-06-11,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Kolkata
+ORD2175,CUST066,2025-03-11,Headphones,Electronics,4,2500,10000,UPI,Bangalore
+ORD2176,CUST199,2026-07-05,Laptop,Electronics,3,45000,135000,Net Banking,Kolkata
+ORD2177,CUST091,2025-03-11,Jeans,Clothing,4,1800,7200,UPI,Kolkata
+ORD2178,CUST252,2026-01-04,Smartwatch,Electronics,5,5000,25000,UPI,Mumbai
+ORD2179,CUST289,2026-09-18,Mixer,Home & Kitchen,2,3500,7000,Net Banking,Delhi
+ORD2180,CUST243,2026-04-24,Data Science Book,Books,2,900,1800,Debit Card,Ahmedabad
+ORD2181,CUST300,2025-03-23,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Mumbai
+ORD2182,CUST002,2025-12-16,Laptop,Electronics,3,45000,135000,Net Banking,Kolkata
+ORD2183,CUST092,2025-06-30,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Chennai
+ORD2184,CUST128,2026-06-03,Jacket,Clothing,5,3000,15000,Debit Card,Pune
+ORD2185,CUST226,2026-07-19,Lamp,Home & Kitchen,2,1500,3000,Debit Card,Hyderabad
+ORD2186,CUST064,2025-12-15,T-Shirt,Clothing,2,800,1600,Debit Card,Kolkata
+ORD2187,CUST260,2025-01-03,Business Book,Books,5,700,3500,Cash on Delivery,Chennai
+ORD2188,CUST097,2026-03-18,Furniture,Home & Kitchen,1,12000,12000,Net Banking,Kolkata
+ORD2189,CUST223,2025-04-12,Jeans,Clothing,3,1800,5400,Cash on Delivery,Chennai
+ORD2190,CUST111,2025-12-04,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Kolkata
+ORD2191,CUST103,2025-10-08,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Kolkata
+ORD2192,CUST051,2025-07-29,Shoes,Clothing,5,2500,12500,Credit Card,Delhi
+ORD2193,CUST265,2025-09-15,Shoes,Clothing,5,2500,12500,Credit Card,Bangalore
+ORD2194,CUST076,2026-11-07,T-Shirt,Clothing,1,800,800,UPI,Chennai
+ORD2195,CUST218,2026-12-02,Laptop,Electronics,2,45000,90000,Cash on Delivery,Bangalore
+ORD2196,CUST072,2025-09-18,Jacket,Clothing,3,3000,9000,UPI,Ahmedabad
+ORD2197,CUST259,2025-02-16,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Bangalore
+ORD2198,CUST155,2026-11-09,Jeans,Clothing,3,1800,5400,UPI,Chennai
+ORD2199,CUST264,2026-09-01,Headphones,Electronics,5,2500,12500,Debit Card,Pune
+ORD2200,CUST248,2025-09-21,Jeans,Clothing,2,1800,3600,UPI,Delhi
+ORD2201,CUST265,2025-09-28,Jeans,Clothing,2,1800,3600,Net Banking,Pune
+ORD2202,CUST080,2025-03-25,Mobile,Electronics,5,20000,100000,UPI,Ahmedabad
+ORD2203,CUST093,2026-09-06,Business Book,Books,5,700,3500,UPI,Hyderabad
+ORD2204,CUST073,2025-09-06,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Delhi
+ORD2205,CUST220,2026-12-28,Laptop,Electronics,2,45000,90000,Credit Card,Mumbai
+ORD2206,CUST283,2025-02-27,Jeans,Clothing,1,1800,1800,UPI,Delhi
+ORD2207,CUST129,2026-08-22,Jeans,Clothing,4,1800,7200,UPI,Pune
+ORD2208,CUST125,2025-03-08,T-Shirt,Clothing,2,800,1600,Net Banking,Bangalore
+ORD2209,CUST082,2026-08-22,Shoes,Clothing,5,2500,12500,Cash on Delivery,Kolkata
+ORD2210,CUST024,2026-01-03,Python Book,Books,1,600,600,UPI,Chennai
+ORD2211,CUST117,2026-09-20,Mobile,Electronics,1,20000,20000,Debit Card,Pune
+ORD2212,CUST216,2026-05-07,Mobile,Electronics,5,20000,100000,UPI,Ahmedabad
+ORD2213,CUST035,2026-06-20,Business Book,Books,3,700,2100,UPI,Chennai
+ORD2214,CUST207,2025-09-28,Mobile,Electronics,3,20000,60000,UPI,Kolkata
+ORD2215,CUST218,2025-04-25,Novel,Books,5,400,2000,Debit Card,Delhi
+ORD2216,CUST075,2026-04-27,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Kolkata
+ORD2217,CUST039,2025-09-16,Novel,Books,1,400,400,Credit Card,Hyderabad
+ORD2218,CUST176,2026-08-14,T-Shirt,Clothing,4,800,3200,Cash on Delivery,Bangalore
+ORD2219,CUST117,2026-11-07,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD2220,CUST056,2026-07-01,Data Science Book,Books,4,900,3600,UPI,Kolkata
+ORD2221,CUST217,2026-08-15,Jacket,Clothing,1,3000,3000,Net Banking,Ahmedabad
+ORD2222,CUST022,2026-12-29,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Delhi
+ORD2223,CUST164,2025-03-09,Business Book,Books,5,700,3500,Credit Card,Bangalore
+ORD2224,CUST169,2026-06-18,T-Shirt,Clothing,4,800,3200,Cash on Delivery,Kolkata
+ORD2225,CUST047,2025-02-08,Mobile,Electronics,2,20000,40000,Net Banking,Hyderabad
+ORD2226,CUST188,2026-11-02,Mixer,Home & Kitchen,1,3500,3500,Net Banking,Bangalore
+ORD2227,CUST244,2025-06-25,Jeans,Clothing,3,1800,5400,UPI,Chennai
+ORD2228,CUST002,2025-10-24,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Ahmedabad
+ORD2229,CUST140,2026-06-25,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Delhi
+ORD2230,CUST106,2025-02-01,Jacket,Clothing,1,3000,3000,Net Banking,Delhi
+ORD2231,CUST137,2026-03-09,Smartwatch,Electronics,4,5000,20000,Credit Card,Hyderabad
+ORD2232,CUST062,2026-11-28,Laptop,Electronics,2,45000,90000,UPI,Kolkata
+ORD2233,CUST120,2026-11-13,Headphones,Electronics,5,2500,12500,Cash on Delivery,Bangalore
+ORD2234,CUST242,2026-03-17,Smartwatch,Electronics,3,5000,15000,Debit Card,Chennai
+ORD2235,CUST114,2025-03-03,Shoes,Clothing,5,2500,12500,Credit Card,Bangalore
+ORD2236,CUST255,2026-06-16,Shoes,Clothing,1,2500,2500,UPI,Pune
+ORD2237,CUST196,2026-04-07,Smartwatch,Electronics,4,5000,20000,Net Banking,Ahmedabad
+ORD2238,CUST300,2025-04-08,Python Book,Books,5,600,3000,Net Banking,Hyderabad
+ORD2239,CUST234,2025-02-01,Mobile,Electronics,3,20000,60000,Credit Card,Mumbai
+ORD2240,CUST029,2026-10-05,T-Shirt,Clothing,5,800,4000,UPI,Bangalore
+ORD2241,CUST062,2026-05-30,Shoes,Clothing,1,2500,2500,Debit Card,Delhi
+ORD2242,CUST231,2025-10-27,Furniture,Home & Kitchen,1,12000,12000,Credit Card,Delhi
+ORD2243,CUST246,2025-06-21,Novel,Books,4,400,1600,Credit Card,Ahmedabad
+ORD2244,CUST110,2026-08-04,Jeans,Clothing,4,1800,7200,Credit Card,Ahmedabad
+ORD2245,CUST171,2026-01-18,Mobile,Electronics,5,20000,100000,Debit Card,Delhi
+ORD2246,CUST003,2025-01-26,Mobile,Electronics,5,20000,100000,Debit Card,Mumbai
+ORD2247,CUST186,2026-12-17,Smartwatch,Electronics,2,5000,10000,Debit Card,Kolkata
+ORD2248,CUST146,2026-08-20,Business Book,Books,4,700,2800,Cash on Delivery,Pune
+ORD2249,CUST181,2026-11-30,Jeans,Clothing,3,1800,5400,Net Banking,Mumbai
+ORD2250,CUST030,2025-09-21,T-Shirt,Clothing,1,800,800,Debit Card,Mumbai
+ORD2251,CUST281,2025-10-02,Headphones,Electronics,3,2500,7500,Debit Card,Ahmedabad
+ORD2252,CUST026,2025-01-27,Jacket,Clothing,2,3000,6000,Credit Card,Delhi
+ORD2253,CUST167,2026-12-01,Laptop,Electronics,3,45000,135000,Net Banking,Chennai
+ORD2254,CUST097,2026-01-02,Novel,Books,2,400,800,Cash on Delivery,Ahmedabad
+ORD2255,CUST133,2025-04-16,Python Book,Books,5,600,3000,UPI,Bangalore
+ORD2256,CUST133,2026-06-18,Mixer,Home & Kitchen,4,3500,14000,UPI,Chennai
+ORD2257,CUST279,2025-01-18,T-Shirt,Clothing,2,800,1600,Net Banking,Kolkata
+ORD2258,CUST154,2026-11-19,Laptop,Electronics,2,45000,90000,UPI,Pune
+ORD2259,CUST046,2025-02-19,Jeans,Clothing,2,1800,3600,Debit Card,Hyderabad
+ORD2260,CUST072,2026-03-22,Mobile,Electronics,2,20000,40000,Cash on Delivery,Chennai
+ORD2261,CUST278,2026-07-17,Lamp,Home & Kitchen,2,1500,3000,UPI,Delhi
+ORD2262,CUST213,2025-08-21,T-Shirt,Clothing,3,800,2400,UPI,Kolkata
+ORD2263,CUST052,2025-08-14,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Pune
+ORD2264,CUST131,2026-09-24,Cookware,Home & Kitchen,1,2000,2000,Debit Card,Chennai
+ORD2265,CUST210,2026-09-07,Smartwatch,Electronics,4,5000,20000,Net Banking,Chennai
+ORD2266,CUST139,2025-05-01,Shoes,Clothing,5,2500,12500,UPI,Chennai
+ORD2267,CUST092,2026-07-29,Mobile,Electronics,4,20000,80000,Net Banking,Hyderabad
+ORD2268,CUST130,2025-10-20,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Chennai
+ORD2269,CUST174,2025-01-29,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Hyderabad
+ORD2270,CUST299,2026-12-21,T-Shirt,Clothing,3,800,2400,Credit Card,Ahmedabad
+ORD2271,CUST215,2025-06-15,Furniture,Home & Kitchen,2,12000,24000,Net Banking,Chennai
+ORD2272,CUST256,2025-10-31,Laptop,Electronics,3,45000,135000,Credit Card,Bangalore
+ORD2273,CUST294,2026-08-22,Laptop,Electronics,1,45000,45000,Net Banking,Chennai
+ORD2274,CUST198,2026-07-10,Business Book,Books,5,700,3500,UPI,Kolkata
+ORD2275,CUST168,2026-05-21,Novel,Books,4,400,1600,Cash on Delivery,Bangalore
+ORD2276,CUST248,2025-10-29,Jacket,Clothing,5,3000,15000,UPI,Delhi
+ORD2277,CUST267,2025-03-10,Furniture,Home & Kitchen,1,12000,12000,Credit Card,Ahmedabad
+ORD2278,CUST161,2026-02-27,Jeans,Clothing,5,1800,9000,Debit Card,Mumbai
+ORD2279,CUST031,2026-06-07,Mixer,Home & Kitchen,2,3500,7000,UPI,Chennai
+ORD2280,CUST227,2025-01-02,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Delhi
+ORD2281,CUST180,2025-12-07,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Bangalore
+ORD2282,CUST025,2026-01-21,Smartwatch,Electronics,2,5000,10000,UPI,Hyderabad
+ORD2283,CUST225,2026-05-28,Mixer,Home & Kitchen,5,3500,17500,Debit Card,Mumbai
+ORD2284,CUST048,2026-01-06,Lamp,Home & Kitchen,5,1500,7500,Credit Card,Pune
+ORD2285,CUST205,2026-11-28,Cookware,Home & Kitchen,3,2000,6000,Cash on Delivery,Delhi
+ORD2286,CUST069,2026-04-17,Data Science Book,Books,1,900,900,Credit Card,Mumbai
+ORD2287,CUST016,2026-05-13,Business Book,Books,5,700,3500,Net Banking,Bangalore
+ORD2288,CUST039,2026-08-24,Shoes,Clothing,4,2500,10000,UPI,Ahmedabad
+ORD2289,CUST178,2026-08-12,Novel,Books,2,400,800,Cash on Delivery,Hyderabad
+ORD2290,CUST214,2025-07-27,Mobile,Electronics,2,20000,40000,UPI,Bangalore
+ORD2291,CUST263,2026-05-31,T-Shirt,Clothing,4,800,3200,Debit Card,Ahmedabad
+ORD2292,CUST029,2026-10-25,Mobile,Electronics,1,20000,20000,UPI,Hyderabad
+ORD2293,CUST277,2026-02-05,Mixer,Home & Kitchen,3,3500,10500,UPI,Bangalore
+ORD2294,CUST093,2025-06-07,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Kolkata
+ORD2295,CUST238,2026-05-03,T-Shirt,Clothing,1,800,800,Net Banking,Pune
+ORD2296,CUST017,2026-06-15,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Bangalore
+ORD2297,CUST084,2026-12-09,Jeans,Clothing,5,1800,9000,Debit Card,Chennai
+ORD2298,CUST218,2026-03-21,Mobile,Electronics,1,20000,20000,Debit Card,Bangalore
+ORD2299,CUST016,2026-02-28,Shoes,Clothing,3,2500,7500,UPI,Delhi
+ORD2300,CUST178,2025-08-16,Python Book,Books,1,600,600,Debit Card,Mumbai
+ORD2301,CUST153,2025-03-07,Smartwatch,Electronics,5,5000,25000,Net Banking,Pune
+ORD2302,CUST259,2025-04-13,Headphones,Electronics,1,2500,2500,Net Banking,Pune
+ORD2303,CUST226,2026-04-08,Mobile,Electronics,1,20000,20000,Credit Card,Pune
+ORD2304,CUST199,2026-09-26,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Bangalore
+ORD2305,CUST224,2025-09-30,Shoes,Clothing,4,2500,10000,Credit Card,Ahmedabad
+ORD2306,CUST024,2025-04-19,Cookware,Home & Kitchen,3,2000,6000,UPI,Chennai
+ORD2307,CUST288,2026-09-20,Jeans,Clothing,2,1800,3600,Net Banking,Bangalore
+ORD2308,CUST137,2026-05-23,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Pune
+ORD2309,CUST053,2025-08-23,Furniture,Home & Kitchen,1,12000,12000,Cash on Delivery,Pune
+ORD2310,CUST087,2026-02-07,Novel,Books,3,400,1200,Net Banking,Delhi
+ORD2311,CUST029,2026-09-18,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Mumbai
+ORD2312,CUST271,2025-09-01,Data Science Book,Books,2,900,1800,Debit Card,Bangalore
+ORD2313,CUST194,2025-05-03,Python Book,Books,3,600,1800,Net Banking,Bangalore
+ORD2314,CUST050,2025-04-28,Jacket,Clothing,1,3000,3000,Debit Card,Chennai
+ORD2315,CUST191,2026-04-05,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Kolkata
+ORD2316,CUST281,2025-01-21,Jacket,Clothing,3,3000,9000,Net Banking,Mumbai
+ORD2317,CUST151,2025-05-21,Smartwatch,Electronics,4,5000,20000,UPI,Hyderabad
+ORD2318,CUST101,2026-10-23,Jeans,Clothing,1,1800,1800,Debit Card,Hyderabad
+ORD2319,CUST043,2025-04-05,Jeans,Clothing,3,1800,5400,Cash on Delivery,Mumbai
+ORD2320,CUST012,2025-08-25,Jeans,Clothing,5,1800,9000,UPI,Ahmedabad
+ORD2321,CUST135,2025-08-10,Data Science Book,Books,4,900,3600,UPI,Ahmedabad
+ORD2322,CUST262,2025-10-10,Shoes,Clothing,5,2500,12500,Credit Card,Ahmedabad
+ORD2323,CUST047,2026-12-16,Jeans,Clothing,1,1800,1800,Credit Card,Mumbai
+ORD2324,CUST156,2026-01-15,Furniture,Home & Kitchen,5,12000,60000,Credit Card,Chennai
+ORD2325,CUST234,2026-11-06,Python Book,Books,2,600,1200,Cash on Delivery,Chennai
+ORD2326,CUST210,2025-07-25,Shoes,Clothing,2,2500,5000,Net Banking,Delhi
+ORD2327,CUST100,2025-09-18,Laptop,Electronics,2,45000,90000,Credit Card,Hyderabad
+ORD2328,CUST293,2025-01-07,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Kolkata
+ORD2329,CUST053,2026-05-01,Data Science Book,Books,2,900,1800,Cash on Delivery,Ahmedabad
+ORD2330,CUST007,2026-10-30,Headphones,Electronics,4,2500,10000,Credit Card,Bangalore
+ORD2331,CUST083,2025-08-28,Novel,Books,3,400,1200,Net Banking,Kolkata
+ORD2332,CUST290,2026-02-07,T-Shirt,Clothing,3,800,2400,Credit Card,Hyderabad
+ORD2333,CUST173,2025-08-22,Smartwatch,Electronics,4,5000,20000,UPI,Chennai
+ORD2334,CUST039,2025-04-29,Lamp,Home & Kitchen,3,1500,4500,Credit Card,Kolkata
+ORD2335,CUST147,2025-10-11,Headphones,Electronics,1,2500,2500,Credit Card,Chennai
+ORD2336,CUST286,2025-01-22,Mixer,Home & Kitchen,1,3500,3500,Credit Card,Chennai
+ORD2337,CUST258,2026-12-17,Jeans,Clothing,3,1800,5400,Debit Card,Ahmedabad
+ORD2338,CUST221,2026-01-14,Jeans,Clothing,1,1800,1800,Credit Card,Delhi
+ORD2339,CUST225,2026-12-15,Shoes,Clothing,5,2500,12500,Cash on Delivery,Hyderabad
+ORD2340,CUST111,2025-01-06,Novel,Books,5,400,2000,Debit Card,Ahmedabad
+ORD2341,CUST155,2025-09-14,Lamp,Home & Kitchen,1,1500,1500,Net Banking,Hyderabad
+ORD2342,CUST264,2026-07-23,Jeans,Clothing,1,1800,1800,Debit Card,Bangalore
+ORD2343,CUST199,2026-04-08,Mobile,Electronics,4,20000,80000,Credit Card,Hyderabad
+ORD2344,CUST252,2026-12-03,Cookware,Home & Kitchen,2,2000,4000,Debit Card,Ahmedabad
+ORD2345,CUST008,2025-08-23,Mixer,Home & Kitchen,5,3500,17500,Debit Card,Mumbai
+ORD2346,CUST296,2026-06-30,Novel,Books,4,400,1600,UPI,Hyderabad
+ORD2347,CUST175,2025-11-04,Shoes,Clothing,5,2500,12500,UPI,Hyderabad
+ORD2348,CUST113,2025-07-24,Mobile,Electronics,5,20000,100000,Net Banking,Bangalore
+ORD2349,CUST262,2025-04-25,Laptop,Electronics,1,45000,45000,Cash on Delivery,Hyderabad
+ORD2350,CUST239,2025-10-29,Data Science Book,Books,1,900,900,UPI,Hyderabad
+ORD2351,CUST195,2025-01-12,T-Shirt,Clothing,1,800,800,UPI,Hyderabad
+ORD2352,CUST011,2026-03-22,Shoes,Clothing,5,2500,12500,Credit Card,Pune
+ORD2353,CUST056,2025-04-28,Python Book,Books,4,600,2400,Debit Card,Delhi
+ORD2354,CUST180,2026-02-19,Jacket,Clothing,4,3000,12000,Cash on Delivery,Ahmedabad
+ORD2355,CUST135,2025-01-22,Headphones,Electronics,1,2500,2500,Credit Card,Delhi
+ORD2356,CUST192,2025-04-13,Novel,Books,3,400,1200,Credit Card,Pune
+ORD2357,CUST240,2025-03-31,Python Book,Books,1,600,600,Credit Card,Delhi
+ORD2358,CUST292,2025-12-11,Business Book,Books,1,700,700,Credit Card,Delhi
+ORD2359,CUST093,2026-09-18,Business Book,Books,3,700,2100,UPI,Mumbai
+ORD2360,CUST170,2025-05-20,Laptop,Electronics,3,45000,135000,UPI,Delhi
+ORD2361,CUST085,2026-09-13,Mixer,Home & Kitchen,2,3500,7000,Debit Card,Pune
+ORD2362,CUST141,2026-10-30,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Kolkata
+ORD2363,CUST067,2025-03-03,Headphones,Electronics,5,2500,12500,Credit Card,Pune
+ORD2364,CUST052,2026-08-26,Mobile,Electronics,1,20000,20000,Credit Card,Mumbai
+ORD2365,CUST238,2026-01-17,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Delhi
+ORD2366,CUST064,2026-09-27,T-Shirt,Clothing,2,800,1600,Cash on Delivery,Ahmedabad
+ORD2367,CUST145,2025-07-27,Lamp,Home & Kitchen,5,1500,7500,Net Banking,Hyderabad
+ORD2368,CUST100,2026-08-25,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Kolkata
+ORD2369,CUST079,2026-08-08,Cookware,Home & Kitchen,4,2000,8000,UPI,Kolkata
+ORD2370,CUST224,2026-06-02,Shoes,Clothing,3,2500,7500,Cash on Delivery,Chennai
+ORD2371,CUST226,2025-08-18,Data Science Book,Books,1,900,900,Net Banking,Bangalore
+ORD2372,CUST144,2026-01-27,Smartwatch,Electronics,2,5000,10000,Cash on Delivery,Pune
+ORD2373,CUST184,2026-09-25,Python Book,Books,4,600,2400,Debit Card,Mumbai
+ORD2374,CUST133,2026-10-11,Jacket,Clothing,5,3000,15000,Debit Card,Mumbai
+ORD2375,CUST179,2025-11-30,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Chennai
+ORD2376,CUST104,2025-06-10,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Bangalore
+ORD2377,CUST113,2025-11-14,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Chennai
+ORD2378,CUST212,2026-02-22,Smartwatch,Electronics,4,5000,20000,UPI,Chennai
+ORD2379,CUST045,2025-04-18,Furniture,Home & Kitchen,3,12000,36000,UPI,Mumbai
+ORD2380,CUST191,2026-11-03,Jacket,Clothing,3,3000,9000,UPI,Pune
+ORD2381,CUST175,2025-10-17,Python Book,Books,1,600,600,Cash on Delivery,Delhi
+ORD2382,CUST040,2025-11-19,T-Shirt,Clothing,3,800,2400,Debit Card,Kolkata
+ORD2383,CUST262,2025-07-19,Data Science Book,Books,4,900,3600,Debit Card,Kolkata
+ORD2384,CUST177,2026-01-31,Mobile,Electronics,1,20000,20000,UPI,Mumbai
+ORD2385,CUST277,2025-10-20,Business Book,Books,1,700,700,Credit Card,Hyderabad
+ORD2386,CUST093,2025-04-04,Mixer,Home & Kitchen,2,3500,7000,Debit Card,Hyderabad
+ORD2387,CUST012,2025-02-04,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Hyderabad
+ORD2388,CUST141,2026-06-19,Cookware,Home & Kitchen,5,2000,10000,UPI,Mumbai
+ORD2389,CUST290,2026-03-31,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Kolkata
+ORD2390,CUST015,2025-11-09,Cookware,Home & Kitchen,4,2000,8000,Debit Card,Delhi
+ORD2391,CUST194,2025-01-16,Mixer,Home & Kitchen,5,3500,17500,UPI,Delhi
+ORD2392,CUST124,2026-06-15,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Bangalore
+ORD2393,CUST297,2026-05-25,Lamp,Home & Kitchen,5,1500,7500,Credit Card,Kolkata
+ORD2394,CUST103,2025-11-22,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Chennai
+ORD2395,CUST186,2025-11-22,Laptop,Electronics,5,45000,225000,Net Banking,Mumbai
+ORD2396,CUST286,2026-03-31,Laptop,Electronics,1,45000,45000,UPI,Chennai
+ORD2397,CUST262,2026-06-14,Shoes,Clothing,3,2500,7500,UPI,Hyderabad
+ORD2398,CUST052,2026-12-08,T-Shirt,Clothing,3,800,2400,UPI,Kolkata
+ORD2399,CUST093,2026-10-19,T-Shirt,Clothing,1,800,800,Credit Card,Kolkata
+ORD2400,CUST260,2026-11-07,Shoes,Clothing,5,2500,12500,Net Banking,Pune
+ORD2401,CUST089,2026-10-28,Furniture,Home & Kitchen,4,12000,48000,UPI,Pune
+ORD2402,CUST056,2025-08-16,Laptop,Electronics,4,45000,180000,Net Banking,Mumbai
+ORD2403,CUST008,2025-12-10,Mixer,Home & Kitchen,3,3500,10500,UPI,Bangalore
+ORD2404,CUST079,2026-08-21,Data Science Book,Books,2,900,1800,UPI,Chennai
+ORD2405,CUST141,2025-10-16,Mobile,Electronics,5,20000,100000,Debit Card,Hyderabad
+ORD2406,CUST152,2026-09-19,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Mumbai
+ORD2407,CUST172,2026-04-22,Mixer,Home & Kitchen,1,3500,3500,Net Banking,Hyderabad
+ORD2408,CUST203,2026-11-28,Mobile,Electronics,2,20000,40000,Credit Card,Chennai
+ORD2409,CUST216,2026-07-09,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Hyderabad
+ORD2410,CUST237,2025-05-14,Mobile,Electronics,2,20000,40000,UPI,Ahmedabad
+ORD2411,CUST153,2025-05-05,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Pune
+ORD2412,CUST246,2025-04-16,Smartwatch,Electronics,4,5000,20000,Credit Card,Mumbai
+ORD2413,CUST267,2025-09-25,Jeans,Clothing,3,1800,5400,Cash on Delivery,Mumbai
+ORD2414,CUST287,2025-05-21,T-Shirt,Clothing,2,800,1600,UPI,Ahmedabad
+ORD2415,CUST287,2025-09-10,Mobile,Electronics,4,20000,80000,Credit Card,Pune
+ORD2416,CUST271,2026-02-19,Jacket,Clothing,3,3000,9000,Net Banking,Mumbai
+ORD2417,CUST092,2025-05-18,Jacket,Clothing,1,3000,3000,Credit Card,Bangalore
+ORD2418,CUST071,2026-08-17,Python Book,Books,2,600,1200,Cash on Delivery,Bangalore
+ORD2419,CUST043,2026-10-28,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Chennai
+ORD2420,CUST065,2025-10-17,Python Book,Books,3,600,1800,Credit Card,Delhi
+ORD2421,CUST148,2026-07-27,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Pune
+ORD2422,CUST082,2026-10-03,Jeans,Clothing,1,1800,1800,Cash on Delivery,Delhi
+ORD2423,CUST203,2025-01-24,Novel,Books,5,400,2000,Net Banking,Ahmedabad
+ORD2424,CUST026,2026-12-07,Data Science Book,Books,1,900,900,UPI,Chennai
+ORD2425,CUST163,2026-06-25,Laptop,Electronics,2,45000,90000,Credit Card,Mumbai
+ORD2426,CUST285,2026-01-22,Data Science Book,Books,3,900,2700,Credit Card,Pune
+ORD2427,CUST204,2026-03-07,Jeans,Clothing,2,1800,3600,Credit Card,Chennai
+ORD2428,CUST056,2025-09-10,Jeans,Clothing,2,1800,3600,UPI,Pune
+ORD2429,CUST231,2025-11-04,Mixer,Home & Kitchen,2,3500,7000,UPI,Hyderabad
+ORD2430,CUST073,2025-12-06,Headphones,Electronics,4,2500,10000,Cash on Delivery,Ahmedabad
+ORD2431,CUST045,2026-03-28,Laptop,Electronics,2,45000,90000,Cash on Delivery,Bangalore
+ORD2432,CUST299,2025-06-16,Mobile,Electronics,3,20000,60000,Net Banking,Ahmedabad
+ORD2433,CUST037,2026-05-02,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Hyderabad
+ORD2434,CUST192,2026-12-31,Jeans,Clothing,5,1800,9000,Net Banking,Hyderabad
+ORD2435,CUST066,2025-08-27,Business Book,Books,2,700,1400,Debit Card,Hyderabad
+ORD2436,CUST202,2026-05-19,Python Book,Books,4,600,2400,Net Banking,Hyderabad
+ORD2437,CUST253,2026-12-07,Python Book,Books,2,600,1200,Debit Card,Hyderabad
+ORD2438,CUST028,2026-07-01,Headphones,Electronics,5,2500,12500,Credit Card,Hyderabad
+ORD2439,CUST042,2026-08-20,Smartwatch,Electronics,3,5000,15000,UPI,Delhi
+ORD2440,CUST105,2026-05-21,Shoes,Clothing,1,2500,2500,Cash on Delivery,Hyderabad
+ORD2441,CUST105,2025-06-11,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Hyderabad
+ORD2442,CUST225,2026-12-01,T-Shirt,Clothing,2,800,1600,UPI,Pune
+ORD2443,CUST014,2025-06-13,Python Book,Books,2,600,1200,Cash on Delivery,Ahmedabad
+ORD2444,CUST085,2025-01-28,Data Science Book,Books,4,900,3600,Debit Card,Ahmedabad
+ORD2445,CUST230,2026-03-02,Laptop,Electronics,2,45000,90000,Credit Card,Bangalore
+ORD2446,CUST167,2025-10-04,Headphones,Electronics,4,2500,10000,Cash on Delivery,Delhi
+ORD2447,CUST138,2025-12-09,Mobile,Electronics,4,20000,80000,UPI,Bangalore
+ORD2448,CUST231,2025-11-13,Jeans,Clothing,4,1800,7200,UPI,Delhi
+ORD2449,CUST001,2025-05-13,Novel,Books,1,400,400,Cash on Delivery,Kolkata
+ORD2450,CUST023,2026-05-11,Headphones,Electronics,1,2500,2500,UPI,Bangalore
+ORD2451,CUST139,2025-04-09,Headphones,Electronics,1,2500,2500,UPI,Bangalore
+ORD2452,CUST008,2026-12-18,Cookware,Home & Kitchen,5,2000,10000,UPI,Chennai
+ORD2453,CUST020,2026-07-14,Mobile,Electronics,5,20000,100000,UPI,Mumbai
+ORD2454,CUST054,2026-01-22,Mobile,Electronics,4,20000,80000,Credit Card,Bangalore
+ORD2455,CUST043,2026-08-09,Jeans,Clothing,2,1800,3600,Credit Card,Pune
+ORD2456,CUST194,2026-06-28,Shoes,Clothing,4,2500,10000,UPI,Delhi
+ORD2457,CUST072,2026-03-08,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Ahmedabad
+ORD2458,CUST046,2025-11-21,Jacket,Clothing,3,3000,9000,Debit Card,Delhi
+ORD2459,CUST299,2025-10-03,Python Book,Books,2,600,1200,UPI,Bangalore
+ORD2460,CUST154,2025-07-20,Jacket,Clothing,2,3000,6000,Cash on Delivery,Delhi
+ORD2461,CUST196,2026-08-25,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Delhi
+ORD2462,CUST179,2026-04-22,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Ahmedabad
+ORD2463,CUST199,2026-10-28,Data Science Book,Books,1,900,900,Debit Card,Kolkata
+ORD2464,CUST026,2026-03-02,Smartwatch,Electronics,5,5000,25000,UPI,Bangalore
+ORD2465,CUST194,2025-05-24,Smartwatch,Electronics,5,5000,25000,Debit Card,Hyderabad
+ORD2466,CUST287,2025-03-26,Data Science Book,Books,2,900,1800,Debit Card,Hyderabad
+ORD2467,CUST112,2025-08-18,Data Science Book,Books,2,900,1800,Cash on Delivery,Delhi
+ORD2468,CUST105,2026-12-06,Mobile,Electronics,4,20000,80000,Debit Card,Pune
+ORD2469,CUST138,2025-09-27,Shoes,Clothing,5,2500,12500,UPI,Ahmedabad
+ORD2470,CUST163,2026-03-26,Mixer,Home & Kitchen,1,3500,3500,Debit Card,Delhi
+ORD2471,CUST274,2025-01-20,Cookware,Home & Kitchen,2,2000,4000,UPI,Pune
+ORD2472,CUST031,2025-04-14,Jeans,Clothing,2,1800,3600,UPI,Kolkata
+ORD2473,CUST253,2025-01-19,Business Book,Books,3,700,2100,Debit Card,Mumbai
+ORD2474,CUST228,2026-10-16,Mixer,Home & Kitchen,5,3500,17500,Cash on Delivery,Delhi
+ORD2475,CUST139,2025-10-03,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Ahmedabad
+ORD2476,CUST004,2026-10-29,Business Book,Books,4,700,2800,Debit Card,Delhi
+ORD2477,CUST139,2025-07-24,Laptop,Electronics,4,45000,180000,Cash on Delivery,Hyderabad
+ORD2478,CUST077,2026-02-14,Jeans,Clothing,5,1800,9000,Cash on Delivery,Bangalore
+ORD2479,CUST275,2025-03-29,Mixer,Home & Kitchen,5,3500,17500,Net Banking,Bangalore
+ORD2480,CUST028,2025-09-02,Jeans,Clothing,5,1800,9000,Credit Card,Hyderabad
+ORD2481,CUST225,2025-05-22,Smartwatch,Electronics,4,5000,20000,UPI,Hyderabad
+ORD2482,CUST152,2025-06-07,T-Shirt,Clothing,3,800,2400,Credit Card,Hyderabad
+ORD2483,CUST224,2025-02-12,Business Book,Books,3,700,2100,Net Banking,Mumbai
+ORD2484,CUST084,2025-01-16,Shoes,Clothing,3,2500,7500,Net Banking,Hyderabad
+ORD2485,CUST063,2026-07-15,Cookware,Home & Kitchen,1,2000,2000,Debit Card,Mumbai
+ORD2486,CUST015,2025-09-12,Data Science Book,Books,1,900,900,Net Banking,Pune
+ORD2487,CUST199,2025-09-28,Data Science Book,Books,1,900,900,Cash on Delivery,Chennai
+ORD2488,CUST157,2026-12-03,Smartwatch,Electronics,1,5000,5000,Debit Card,Bangalore
+ORD2489,CUST150,2025-01-20,Smartwatch,Electronics,1,5000,5000,UPI,Bangalore
+ORD2490,CUST133,2025-02-24,Laptop,Electronics,5,45000,225000,Cash on Delivery,Delhi
+ORD2491,CUST271,2026-12-06,Jacket,Clothing,4,3000,12000,Credit Card,Kolkata
+ORD2492,CUST067,2025-01-10,Headphones,Electronics,1,2500,2500,Debit Card,Hyderabad
+ORD2493,CUST283,2026-09-17,Headphones,Electronics,3,2500,7500,UPI,Ahmedabad
+ORD2494,CUST271,2026-04-28,Mixer,Home & Kitchen,4,3500,14000,Cash on Delivery,Delhi
+ORD2495,CUST131,2025-11-25,T-Shirt,Clothing,2,800,1600,Credit Card,Kolkata
+ORD2496,CUST279,2026-04-14,Python Book,Books,5,600,3000,Cash on Delivery,Chennai
+ORD2497,CUST052,2025-07-28,Shoes,Clothing,1,2500,2500,Credit Card,Kolkata
+ORD2498,CUST051,2026-01-28,Smartwatch,Electronics,5,5000,25000,Debit Card,Mumbai
+ORD2499,CUST110,2025-07-15,Smartwatch,Electronics,4,5000,20000,Debit Card,Ahmedabad
+ORD2500,CUST105,2026-06-06,Business Book,Books,1,700,700,Net Banking,Mumbai
+ORD2501,CUST140,2026-12-03,Jeans,Clothing,4,1800,7200,Net Banking,Kolkata
+ORD2502,CUST025,2025-09-25,Laptop,Electronics,3,45000,135000,UPI,Pune
+ORD2503,CUST190,2026-05-26,Headphones,Electronics,4,2500,10000,UPI,Pune
+ORD2504,CUST257,2025-07-28,Headphones,Electronics,5,2500,12500,Net Banking,Hyderabad
+ORD2505,CUST147,2025-10-06,Mobile,Electronics,2,20000,40000,UPI,Bangalore
+ORD2506,CUST014,2025-09-14,Jeans,Clothing,1,1800,1800,Credit Card,Kolkata
+ORD2507,CUST172,2026-04-09,T-Shirt,Clothing,3,800,2400,Credit Card,Bangalore
+ORD2508,CUST283,2025-03-15,Furniture,Home & Kitchen,1,12000,12000,Cash on Delivery,Kolkata
+ORD2509,CUST068,2026-03-23,Mobile,Electronics,5,20000,100000,UPI,Mumbai
+ORD2510,CUST063,2025-12-12,Headphones,Electronics,4,2500,10000,Net Banking,Mumbai
+ORD2511,CUST194,2026-01-15,Lamp,Home & Kitchen,5,1500,7500,Debit Card,Chennai
+ORD2512,CUST214,2025-01-15,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Hyderabad
+ORD2513,CUST052,2026-10-02,Python Book,Books,1,600,600,Cash on Delivery,Bangalore
+ORD2514,CUST229,2025-07-29,Cookware,Home & Kitchen,1,2000,2000,Cash on Delivery,Delhi
+ORD2515,CUST054,2025-10-03,Furniture,Home & Kitchen,2,12000,24000,UPI,Bangalore
+ORD2516,CUST010,2026-05-11,Headphones,Electronics,4,2500,10000,Net Banking,Kolkata
+ORD2517,CUST067,2025-10-26,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Ahmedabad
+ORD2518,CUST239,2026-01-28,Cookware,Home & Kitchen,5,2000,10000,Cash on Delivery,Kolkata
+ORD2519,CUST109,2025-11-13,Business Book,Books,3,700,2100,Credit Card,Bangalore
+ORD2520,CUST222,2026-11-04,Data Science Book,Books,1,900,900,UPI,Pune
+ORD2521,CUST242,2026-08-25,Data Science Book,Books,2,900,1800,Debit Card,Hyderabad
+ORD2522,CUST265,2025-09-26,Jacket,Clothing,3,3000,9000,UPI,Delhi
+ORD2523,CUST180,2026-04-25,Headphones,Electronics,5,2500,12500,Net Banking,Hyderabad
+ORD2524,CUST288,2026-03-12,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Pune
+ORD2525,CUST192,2026-08-14,Jacket,Clothing,3,3000,9000,Cash on Delivery,Hyderabad
+ORD2526,CUST026,2025-07-29,Python Book,Books,3,600,1800,UPI,Ahmedabad
+ORD2527,CUST123,2025-11-05,Novel,Books,4,400,1600,Credit Card,Ahmedabad
+ORD2528,CUST253,2025-01-13,Lamp,Home & Kitchen,3,1500,4500,Debit Card,Delhi
+ORD2529,CUST219,2025-05-02,Lamp,Home & Kitchen,2,1500,3000,Net Banking,Mumbai
+ORD2530,CUST238,2026-01-11,Shoes,Clothing,4,2500,10000,Credit Card,Delhi
+ORD2531,CUST273,2026-08-03,Python Book,Books,5,600,3000,Debit Card,Delhi
+ORD2532,CUST196,2025-11-26,Headphones,Electronics,3,2500,7500,Credit Card,Hyderabad
+ORD2533,CUST089,2026-03-09,Jeans,Clothing,3,1800,5400,Debit Card,Hyderabad
+ORD2534,CUST146,2026-11-25,Laptop,Electronics,3,45000,135000,Cash on Delivery,Hyderabad
+ORD2535,CUST165,2025-09-28,Data Science Book,Books,2,900,1800,Debit Card,Ahmedabad
+ORD2536,CUST138,2026-09-06,T-Shirt,Clothing,1,800,800,Debit Card,Pune
+ORD2537,CUST261,2025-07-18,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Kolkata
+ORD2538,CUST023,2026-07-14,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Chennai
+ORD2539,CUST203,2025-11-21,Laptop,Electronics,4,45000,180000,Debit Card,Kolkata
+ORD2540,CUST249,2026-08-14,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Delhi
+ORD2541,CUST090,2025-12-08,Business Book,Books,5,700,3500,UPI,Bangalore
+ORD2542,CUST260,2026-09-17,Shoes,Clothing,2,2500,5000,Debit Card,Ahmedabad
+ORD2543,CUST103,2025-05-04,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Mumbai
+ORD2544,CUST249,2026-03-18,Headphones,Electronics,2,2500,5000,Cash on Delivery,Bangalore
+ORD2545,CUST280,2026-10-29,Mobile,Electronics,3,20000,60000,Credit Card,Hyderabad
+ORD2546,CUST004,2025-06-06,Laptop,Electronics,3,45000,135000,Credit Card,Pune
+ORD2547,CUST074,2025-07-06,T-Shirt,Clothing,4,800,3200,Credit Card,Ahmedabad
+ORD2548,CUST021,2025-05-21,Headphones,Electronics,3,2500,7500,UPI,Pune
+ORD2549,CUST198,2025-07-24,Shoes,Clothing,5,2500,12500,Debit Card,Bangalore
+ORD2550,CUST128,2026-03-07,T-Shirt,Clothing,2,800,1600,Cash on Delivery,Ahmedabad
+ORD2551,CUST226,2025-03-05,Cookware,Home & Kitchen,2,2000,4000,Credit Card,Hyderabad
+ORD2552,CUST060,2026-02-01,Laptop,Electronics,1,45000,45000,UPI,Bangalore
+ORD2553,CUST059,2026-02-21,Headphones,Electronics,1,2500,2500,UPI,Hyderabad
+ORD2554,CUST048,2025-11-24,Headphones,Electronics,1,2500,2500,Cash on Delivery,Delhi
+ORD2555,CUST216,2026-08-24,Laptop,Electronics,1,45000,45000,Credit Card,Bangalore
+ORD2556,CUST131,2025-02-18,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Bangalore
+ORD2557,CUST002,2025-05-25,Data Science Book,Books,4,900,3600,Net Banking,Hyderabad
+ORD2558,CUST049,2026-03-20,Data Science Book,Books,3,900,2700,Debit Card,Hyderabad
+ORD2559,CUST050,2025-06-27,Mobile,Electronics,2,20000,40000,UPI,Ahmedabad
+ORD2560,CUST139,2025-09-04,Data Science Book,Books,5,900,4500,Credit Card,Hyderabad
+ORD2561,CUST088,2025-03-29,Mobile,Electronics,4,20000,80000,UPI,Pune
+ORD2562,CUST089,2026-04-21,Headphones,Electronics,3,2500,7500,Debit Card,Pune
+ORD2563,CUST074,2025-03-02,Jacket,Clothing,3,3000,9000,Cash on Delivery,Pune
+ORD2564,CUST032,2025-06-09,Headphones,Electronics,5,2500,12500,Debit Card,Delhi
+ORD2565,CUST046,2025-12-07,Shoes,Clothing,4,2500,10000,Debit Card,Mumbai
+ORD2566,CUST247,2026-04-18,Furniture,Home & Kitchen,4,12000,48000,Cash on Delivery,Pune
+ORD2567,CUST119,2026-01-18,Laptop,Electronics,3,45000,135000,Debit Card,Hyderabad
+ORD2568,CUST117,2026-07-09,Novel,Books,3,400,1200,Net Banking,Pune
+ORD2569,CUST113,2026-07-01,Business Book,Books,5,700,3500,Credit Card,Hyderabad
+ORD2570,CUST228,2025-05-27,T-Shirt,Clothing,5,800,4000,Credit Card,Pune
+ORD2571,CUST058,2025-03-04,Business Book,Books,1,700,700,Cash on Delivery,Mumbai
+ORD2572,CUST168,2025-06-15,Laptop,Electronics,1,45000,45000,Net Banking,Chennai
+ORD2573,CUST189,2026-04-09,Novel,Books,2,400,800,Credit Card,Mumbai
+ORD2574,CUST072,2026-03-03,Jeans,Clothing,5,1800,9000,UPI,Hyderabad
+ORD2575,CUST195,2026-11-01,Python Book,Books,3,600,1800,UPI,Chennai
+ORD2576,CUST054,2026-09-08,Jeans,Clothing,5,1800,9000,Credit Card,Bangalore
+ORD2577,CUST242,2025-07-22,Mixer,Home & Kitchen,3,3500,10500,UPI,Pune
+ORD2578,CUST287,2026-11-19,Jeans,Clothing,4,1800,7200,Net Banking,Chennai
+ORD2579,CUST275,2025-05-03,Jeans,Clothing,3,1800,5400,UPI,Hyderabad
+ORD2580,CUST050,2026-08-30,Novel,Books,5,400,2000,Debit Card,Mumbai
+ORD2581,CUST059,2025-06-13,Cookware,Home & Kitchen,1,2000,2000,UPI,Kolkata
+ORD2582,CUST090,2025-11-07,Smartwatch,Electronics,1,5000,5000,Net Banking,Chennai
+ORD2583,CUST021,2025-02-21,Jacket,Clothing,4,3000,12000,Debit Card,Delhi
+ORD2584,CUST113,2025-10-27,Data Science Book,Books,5,900,4500,Cash on Delivery,Bangalore
+ORD2585,CUST028,2026-09-20,Mixer,Home & Kitchen,4,3500,14000,UPI,Mumbai
+ORD2586,CUST074,2026-11-18,Shoes,Clothing,2,2500,5000,UPI,Chennai
+ORD2587,CUST186,2026-04-24,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Chennai
+ORD2588,CUST293,2026-04-12,Laptop,Electronics,1,45000,45000,Cash on Delivery,Delhi
+ORD2589,CUST241,2026-02-21,Shoes,Clothing,3,2500,7500,Net Banking,Hyderabad
+ORD2590,CUST151,2026-03-28,Laptop,Electronics,3,45000,135000,Net Banking,Bangalore
+ORD2591,CUST041,2025-05-02,Cookware,Home & Kitchen,3,2000,6000,UPI,Delhi
+ORD2592,CUST247,2026-03-27,Smartwatch,Electronics,5,5000,25000,Debit Card,Pune
+ORD2593,CUST278,2025-11-30,Laptop,Electronics,3,45000,135000,Cash on Delivery,Ahmedabad
+ORD2594,CUST055,2025-11-03,Jacket,Clothing,1,3000,3000,UPI,Delhi
+ORD2595,CUST198,2026-11-02,Novel,Books,1,400,400,UPI,Delhi
+ORD2596,CUST052,2026-10-12,Data Science Book,Books,1,900,900,Net Banking,Chennai
+ORD2597,CUST187,2026-07-18,T-Shirt,Clothing,4,800,3200,Debit Card,Kolkata
+ORD2598,CUST109,2025-09-05,Smartwatch,Electronics,3,5000,15000,Net Banking,Mumbai
+ORD2599,CUST191,2026-04-15,Laptop,Electronics,4,45000,180000,Credit Card,Ahmedabad
+ORD2600,CUST263,2025-04-07,Laptop,Electronics,4,45000,180000,Net Banking,Ahmedabad
+ORD2601,CUST132,2025-05-01,Mobile,Electronics,2,20000,40000,Credit Card,Bangalore
+ORD2602,CUST260,2025-02-08,Shoes,Clothing,2,2500,5000,UPI,Hyderabad
+ORD2603,CUST200,2026-06-12,Laptop,Electronics,2,45000,90000,Credit Card,Pune
+ORD2604,CUST287,2026-05-15,Shoes,Clothing,1,2500,2500,Credit Card,Hyderabad
+ORD2605,CUST131,2025-04-25,T-Shirt,Clothing,2,800,1600,Debit Card,Ahmedabad
+ORD2606,CUST242,2026-01-22,T-Shirt,Clothing,2,800,1600,UPI,Delhi
+ORD2607,CUST199,2026-09-16,Mixer,Home & Kitchen,3,3500,10500,UPI,Kolkata
+ORD2608,CUST203,2026-02-21,Business Book,Books,5,700,3500,Cash on Delivery,Ahmedabad
+ORD2609,CUST298,2026-06-05,Laptop,Electronics,1,45000,45000,Credit Card,Chennai
+ORD2610,CUST238,2025-01-20,T-Shirt,Clothing,2,800,1600,Net Banking,Pune
+ORD2611,CUST017,2025-03-30,Shoes,Clothing,4,2500,10000,Debit Card,Kolkata
+ORD2612,CUST154,2026-03-16,Business Book,Books,1,700,700,Net Banking,Delhi
+ORD2613,CUST121,2026-02-15,Smartwatch,Electronics,2,5000,10000,Debit Card,Delhi
+ORD2614,CUST071,2025-01-31,Mixer,Home & Kitchen,4,3500,14000,Debit Card,Ahmedabad
+ORD2615,CUST032,2026-07-23,Shoes,Clothing,2,2500,5000,Debit Card,Mumbai
+ORD2616,CUST184,2026-06-29,Shoes,Clothing,4,2500,10000,Debit Card,Mumbai
+ORD2617,CUST125,2026-03-03,Novel,Books,4,400,1600,UPI,Ahmedabad
+ORD2618,CUST275,2026-10-23,T-Shirt,Clothing,1,800,800,UPI,Chennai
+ORD2619,CUST273,2025-01-08,Data Science Book,Books,5,900,4500,Debit Card,Hyderabad
+ORD2620,CUST001,2025-07-23,T-Shirt,Clothing,5,800,4000,Debit Card,Ahmedabad
+ORD2621,CUST274,2026-11-20,T-Shirt,Clothing,3,800,2400,Net Banking,Ahmedabad
+ORD2622,CUST025,2026-05-21,Headphones,Electronics,3,2500,7500,Credit Card,Bangalore
+ORD2623,CUST095,2026-06-29,Cookware,Home & Kitchen,5,2000,10000,UPI,Kolkata
+ORD2624,CUST272,2026-05-10,T-Shirt,Clothing,3,800,2400,Net Banking,Kolkata
+ORD2625,CUST160,2026-07-04,Jacket,Clothing,4,3000,12000,Net Banking,Ahmedabad
+ORD2626,CUST076,2026-10-19,Smartwatch,Electronics,3,5000,15000,UPI,Delhi
+ORD2627,CUST184,2025-09-25,Headphones,Electronics,3,2500,7500,UPI,Hyderabad
+ORD2628,CUST214,2026-07-16,Business Book,Books,1,700,700,UPI,Bangalore
+ORD2629,CUST029,2025-02-08,Lamp,Home & Kitchen,5,1500,7500,UPI,Ahmedabad
+ORD2630,CUST226,2026-07-12,Mixer,Home & Kitchen,3,3500,10500,Credit Card,Delhi
+ORD2631,CUST054,2025-05-18,Laptop,Electronics,1,45000,45000,Credit Card,Kolkata
+ORD2632,CUST128,2025-08-17,Mobile,Electronics,1,20000,20000,Cash on Delivery,Hyderabad
+ORD2633,CUST201,2025-09-15,Business Book,Books,2,700,1400,Net Banking,Chennai
+ORD2634,CUST171,2026-10-10,Mixer,Home & Kitchen,1,3500,3500,Cash on Delivery,Mumbai
+ORD2635,CUST095,2025-05-05,Headphones,Electronics,5,2500,12500,Net Banking,Hyderabad
+ORD2636,CUST030,2026-08-08,T-Shirt,Clothing,3,800,2400,Net Banking,Bangalore
+ORD2637,CUST266,2025-10-20,Mixer,Home & Kitchen,5,3500,17500,Net Banking,Kolkata
+ORD2638,CUST110,2025-07-19,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Bangalore
+ORD2639,CUST157,2025-09-18,Laptop,Electronics,3,45000,135000,Debit Card,Kolkata
+ORD2640,CUST228,2025-06-12,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Pune
+ORD2641,CUST296,2026-03-25,Mobile,Electronics,4,20000,80000,UPI,Kolkata
+ORD2642,CUST147,2025-09-16,Novel,Books,1,400,400,UPI,Chennai
+ORD2643,CUST115,2025-12-31,Shoes,Clothing,4,2500,10000,UPI,Mumbai
+ORD2644,CUST077,2026-11-04,Laptop,Electronics,3,45000,135000,Cash on Delivery,Kolkata
+ORD2645,CUST175,2026-07-20,Data Science Book,Books,3,900,2700,UPI,Delhi
+ORD2646,CUST077,2026-12-19,Lamp,Home & Kitchen,2,1500,3000,Net Banking,Kolkata
+ORD2647,CUST027,2025-03-11,Jeans,Clothing,5,1800,9000,Net Banking,Delhi
+ORD2648,CUST124,2025-01-19,Smartwatch,Electronics,5,5000,25000,Credit Card,Ahmedabad
+ORD2649,CUST038,2025-02-17,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Chennai
+ORD2650,CUST188,2025-03-27,Novel,Books,1,400,400,Credit Card,Bangalore
+ORD2651,CUST095,2026-04-14,Jacket,Clothing,3,3000,9000,Cash on Delivery,Ahmedabad
+ORD2652,CUST270,2025-01-24,Business Book,Books,5,700,3500,Credit Card,Kolkata
+ORD2653,CUST120,2025-06-28,Data Science Book,Books,1,900,900,Credit Card,Hyderabad
+ORD2654,CUST189,2026-08-01,T-Shirt,Clothing,4,800,3200,UPI,Mumbai
+ORD2655,CUST137,2025-06-13,Headphones,Electronics,4,2500,10000,UPI,Bangalore
+ORD2656,CUST174,2026-04-15,Laptop,Electronics,2,45000,90000,Credit Card,Mumbai
+ORD2657,CUST080,2026-06-11,Business Book,Books,5,700,3500,Debit Card,Mumbai
+ORD2658,CUST057,2026-12-12,Mobile,Electronics,3,20000,60000,UPI,Delhi
+ORD2659,CUST087,2026-03-14,Mobile,Electronics,1,20000,20000,Net Banking,Ahmedabad
+ORD2660,CUST005,2026-11-06,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Kolkata
+ORD2661,CUST163,2026-11-16,Mobile,Electronics,2,20000,40000,Cash on Delivery,Hyderabad
+ORD2662,CUST172,2026-03-07,Novel,Books,3,400,1200,Net Banking,Delhi
+ORD2663,CUST021,2026-01-16,Python Book,Books,4,600,2400,Credit Card,Chennai
+ORD2664,CUST227,2025-03-11,Jacket,Clothing,1,3000,3000,Cash on Delivery,Kolkata
+ORD2665,CUST254,2026-04-26,Novel,Books,5,400,2000,UPI,Bangalore
+ORD2666,CUST175,2025-11-21,Headphones,Electronics,4,2500,10000,Cash on Delivery,Pune
+ORD2667,CUST018,2025-02-13,Furniture,Home & Kitchen,2,12000,24000,UPI,Kolkata
+ORD2668,CUST225,2025-08-05,Novel,Books,5,400,2000,Debit Card,Mumbai
+ORD2669,CUST235,2025-04-17,Lamp,Home & Kitchen,2,1500,3000,UPI,Bangalore
+ORD2670,CUST167,2026-08-06,Jeans,Clothing,5,1800,9000,Debit Card,Pune
+ORD2671,CUST076,2026-07-01,Mixer,Home & Kitchen,4,3500,14000,UPI,Mumbai
+ORD2672,CUST025,2026-03-08,Business Book,Books,2,700,1400,Cash on Delivery,Pune
+ORD2673,CUST166,2026-12-04,Mixer,Home & Kitchen,3,3500,10500,Net Banking,Pune
+ORD2674,CUST062,2025-11-16,Mobile,Electronics,1,20000,20000,Debit Card,Bangalore
+ORD2675,CUST013,2026-11-06,Cookware,Home & Kitchen,5,2000,10000,Debit Card,Pune
+ORD2676,CUST144,2026-10-20,Mixer,Home & Kitchen,4,3500,14000,UPI,Pune
+ORD2677,CUST298,2025-08-21,Furniture,Home & Kitchen,4,12000,48000,Debit Card,Chennai
+ORD2678,CUST165,2026-12-07,Shoes,Clothing,5,2500,12500,UPI,Chennai
+ORD2679,CUST107,2026-05-18,Jacket,Clothing,2,3000,6000,Net Banking,Ahmedabad
+ORD2680,CUST185,2026-10-08,Business Book,Books,4,700,2800,Credit Card,Bangalore
+ORD2681,CUST146,2026-10-01,Headphones,Electronics,2,2500,5000,Debit Card,Kolkata
+ORD2682,CUST041,2025-10-23,Mixer,Home & Kitchen,2,3500,7000,Net Banking,Bangalore
+ORD2683,CUST004,2025-09-01,Jeans,Clothing,2,1800,3600,Debit Card,Bangalore
+ORD2684,CUST017,2026-12-29,Novel,Books,5,400,2000,Debit Card,Ahmedabad
+ORD2685,CUST207,2026-09-11,Jacket,Clothing,5,3000,15000,UPI,Hyderabad
+ORD2686,CUST247,2025-06-12,Python Book,Books,3,600,1800,Cash on Delivery,Kolkata
+ORD2687,CUST021,2025-06-12,T-Shirt,Clothing,3,800,2400,Debit Card,Kolkata
+ORD2688,CUST127,2026-12-06,Mixer,Home & Kitchen,1,3500,3500,Cash on Delivery,Kolkata
+ORD2689,CUST235,2026-11-27,Jacket,Clothing,3,3000,9000,UPI,Kolkata
+ORD2690,CUST001,2026-07-15,Python Book,Books,5,600,3000,Credit Card,Kolkata
+ORD2691,CUST235,2025-12-15,Data Science Book,Books,1,900,900,Cash on Delivery,Kolkata
+ORD2692,CUST051,2025-03-22,Novel,Books,1,400,400,Credit Card,Chennai
+ORD2693,CUST245,2026-09-15,Python Book,Books,4,600,2400,Cash on Delivery,Delhi
+ORD2694,CUST109,2026-08-14,T-Shirt,Clothing,3,800,2400,Net Banking,Delhi
+ORD2695,CUST207,2026-04-09,Novel,Books,2,400,800,UPI,Hyderabad
+ORD2696,CUST236,2026-11-16,Shoes,Clothing,2,2500,5000,Debit Card,Delhi
+ORD2697,CUST258,2026-11-07,Furniture,Home & Kitchen,2,12000,24000,Debit Card,Pune
+ORD2698,CUST255,2025-07-27,Jacket,Clothing,4,3000,12000,Debit Card,Bangalore
+ORD2699,CUST190,2026-12-12,Python Book,Books,4,600,2400,Cash on Delivery,Ahmedabad
+ORD2700,CUST093,2025-05-13,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Chennai
+ORD2701,CUST154,2025-10-20,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Pune
+ORD2702,CUST259,2025-05-02,Furniture,Home & Kitchen,5,12000,60000,UPI,Hyderabad
+ORD2703,CUST297,2025-12-28,Headphones,Electronics,5,2500,12500,Net Banking,Chennai
+ORD2704,CUST091,2026-02-15,Business Book,Books,4,700,2800,Credit Card,Delhi
+ORD2705,CUST191,2026-11-06,Mobile,Electronics,5,20000,100000,UPI,Pune
+ORD2706,CUST149,2026-12-17,Cookware,Home & Kitchen,2,2000,4000,UPI,Bangalore
+ORD2707,CUST196,2025-09-06,Shoes,Clothing,1,2500,2500,Credit Card,Bangalore
+ORD2708,CUST139,2025-08-09,Mobile,Electronics,1,20000,20000,Cash on Delivery,Ahmedabad
+ORD2709,CUST276,2026-05-29,Novel,Books,3,400,1200,Credit Card,Hyderabad
+ORD2710,CUST078,2025-08-29,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Pune
+ORD2711,CUST128,2026-05-18,Data Science Book,Books,2,900,1800,Cash on Delivery,Delhi
+ORD2712,CUST234,2026-12-15,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Delhi
+ORD2713,CUST162,2025-03-02,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Bangalore
+ORD2714,CUST243,2026-05-05,Laptop,Electronics,1,45000,45000,Net Banking,Pune
+ORD2715,CUST082,2026-06-06,Lamp,Home & Kitchen,1,1500,1500,UPI,Ahmedabad
+ORD2716,CUST250,2025-04-24,Jacket,Clothing,3,3000,9000,Cash on Delivery,Hyderabad
+ORD2717,CUST062,2025-08-17,Furniture,Home & Kitchen,3,12000,36000,UPI,Ahmedabad
+ORD2718,CUST076,2026-05-17,Headphones,Electronics,1,2500,2500,UPI,Ahmedabad
+ORD2719,CUST012,2025-11-15,Smartwatch,Electronics,1,5000,5000,Debit Card,Pune
+ORD2720,CUST136,2025-07-15,Laptop,Electronics,4,45000,180000,Cash on Delivery,Mumbai
+ORD2721,CUST004,2026-09-30,Furniture,Home & Kitchen,5,12000,60000,Net Banking,Ahmedabad
+ORD2722,CUST105,2026-08-01,Furniture,Home & Kitchen,1,12000,12000,UPI,Mumbai
+ORD2723,CUST250,2025-12-20,Cookware,Home & Kitchen,1,2000,2000,Credit Card,Bangalore
+ORD2724,CUST125,2025-11-15,Mixer,Home & Kitchen,2,3500,7000,Credit Card,Mumbai
+ORD2725,CUST266,2025-02-11,Laptop,Electronics,3,45000,135000,UPI,Mumbai
+ORD2726,CUST265,2026-09-18,Python Book,Books,4,600,2400,Debit Card,Hyderabad
+ORD2727,CUST095,2025-11-22,Shoes,Clothing,4,2500,10000,Net Banking,Ahmedabad
+ORD2728,CUST254,2025-08-09,Jeans,Clothing,3,1800,5400,Net Banking,Chennai
+ORD2729,CUST074,2026-09-29,Data Science Book,Books,1,900,900,Cash on Delivery,Chennai
+ORD2730,CUST250,2025-11-28,T-Shirt,Clothing,3,800,2400,Cash on Delivery,Mumbai
+ORD2731,CUST115,2025-11-09,Shoes,Clothing,2,2500,5000,Credit Card,Delhi
+ORD2732,CUST014,2026-06-12,Jacket,Clothing,2,3000,6000,UPI,Pune
+ORD2733,CUST278,2025-01-19,Jacket,Clothing,1,3000,3000,Cash on Delivery,Chennai
+ORD2734,CUST112,2025-10-01,Mixer,Home & Kitchen,5,3500,17500,Debit Card,Kolkata
+ORD2735,CUST105,2025-11-20,Headphones,Electronics,5,2500,12500,Debit Card,Bangalore
+ORD2736,CUST061,2026-09-04,Cookware,Home & Kitchen,1,2000,2000,Cash on Delivery,Bangalore
+ORD2737,CUST005,2026-03-22,Smartwatch,Electronics,5,5000,25000,Debit Card,Mumbai
+ORD2738,CUST253,2025-09-22,Mobile,Electronics,3,20000,60000,Credit Card,Ahmedabad
+ORD2739,CUST125,2026-07-27,Cookware,Home & Kitchen,1,2000,2000,Net Banking,Bangalore
+ORD2740,CUST191,2026-03-16,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Chennai
+ORD2741,CUST132,2026-09-27,Business Book,Books,3,700,2100,Cash on Delivery,Chennai
+ORD2742,CUST034,2026-08-05,Cookware,Home & Kitchen,3,2000,6000,Net Banking,Chennai
+ORD2743,CUST226,2026-04-18,Mixer,Home & Kitchen,1,3500,3500,UPI,Kolkata
+ORD2744,CUST222,2026-09-07,Jacket,Clothing,3,3000,9000,Debit Card,Delhi
+ORD2745,CUST068,2026-06-24,Jeans,Clothing,3,1800,5400,Cash on Delivery,Hyderabad
+ORD2746,CUST134,2026-10-03,Python Book,Books,3,600,1800,Debit Card,Delhi
+ORD2747,CUST281,2026-11-18,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Chennai
+ORD2748,CUST093,2026-01-29,Business Book,Books,1,700,700,UPI,Delhi
+ORD2749,CUST122,2025-01-10,Lamp,Home & Kitchen,1,1500,1500,Credit Card,Delhi
+ORD2750,CUST210,2026-12-31,Mobile,Electronics,5,20000,100000,Net Banking,Ahmedabad
+ORD2751,CUST216,2025-03-21,Lamp,Home & Kitchen,3,1500,4500,Debit Card,Hyderabad
+ORD2752,CUST018,2025-06-14,Mobile,Electronics,5,20000,100000,Credit Card,Pune
+ORD2753,CUST001,2025-11-15,Mobile,Electronics,2,20000,40000,Cash on Delivery,Kolkata
+ORD2754,CUST080,2026-11-08,Smartwatch,Electronics,4,5000,20000,UPI,Ahmedabad
+ORD2755,CUST212,2025-10-09,Novel,Books,2,400,800,Cash on Delivery,Delhi
+ORD2756,CUST298,2025-11-13,T-Shirt,Clothing,2,800,1600,Net Banking,Chennai
+ORD2757,CUST271,2026-04-19,Mixer,Home & Kitchen,2,3500,7000,Debit Card,Chennai
+ORD2758,CUST086,2026-01-25,Novel,Books,5,400,2000,UPI,Delhi
+ORD2759,CUST093,2025-09-13,Shoes,Clothing,5,2500,12500,Debit Card,Pune
+ORD2760,CUST069,2026-03-22,Data Science Book,Books,2,900,1800,Debit Card,Hyderabad
+ORD2761,CUST114,2025-07-03,Data Science Book,Books,5,900,4500,Net Banking,Chennai
+ORD2762,CUST293,2025-10-20,Headphones,Electronics,3,2500,7500,Cash on Delivery,Kolkata
+ORD2763,CUST222,2025-09-01,Python Book,Books,2,600,1200,UPI,Ahmedabad
+ORD2764,CUST135,2026-06-04,Python Book,Books,3,600,1800,Credit Card,Mumbai
+ORD2765,CUST176,2026-09-12,Furniture,Home & Kitchen,2,12000,24000,Cash on Delivery,Mumbai
+ORD2766,CUST233,2025-11-23,Data Science Book,Books,2,900,1800,Debit Card,Kolkata
+ORD2767,CUST029,2026-12-15,Laptop,Electronics,4,45000,180000,Credit Card,Chennai
+ORD2768,CUST184,2025-04-05,Laptop,Electronics,5,45000,225000,UPI,Bangalore
+ORD2769,CUST265,2026-10-09,Novel,Books,2,400,800,Debit Card,Chennai
+ORD2770,CUST125,2026-12-17,Mobile,Electronics,2,20000,40000,Net Banking,Mumbai
+ORD2771,CUST255,2025-03-26,Shoes,Clothing,2,2500,5000,Cash on Delivery,Mumbai
+ORD2772,CUST088,2025-03-10,Laptop,Electronics,4,45000,180000,Cash on Delivery,Bangalore
+ORD2773,CUST168,2026-07-20,Jeans,Clothing,1,1800,1800,Net Banking,Kolkata
+ORD2774,CUST106,2025-05-17,Shoes,Clothing,5,2500,12500,Cash on Delivery,Hyderabad
+ORD2775,CUST300,2026-10-24,Jacket,Clothing,3,3000,9000,Debit Card,Chennai
+ORD2776,CUST170,2026-01-14,Jeans,Clothing,5,1800,9000,Credit Card,Bangalore
+ORD2777,CUST122,2025-09-09,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Bangalore
+ORD2778,CUST063,2025-12-13,Novel,Books,1,400,400,UPI,Pune
+ORD2779,CUST094,2026-01-08,Mixer,Home & Kitchen,4,3500,14000,Net Banking,Mumbai
+ORD2780,CUST040,2025-12-25,Cookware,Home & Kitchen,5,2000,10000,Net Banking,Delhi
+ORD2781,CUST170,2026-11-21,Headphones,Electronics,4,2500,10000,Debit Card,Hyderabad
+ORD2782,CUST057,2025-08-06,Lamp,Home & Kitchen,4,1500,6000,Net Banking,Chennai
+ORD2783,CUST247,2026-12-31,Laptop,Electronics,4,45000,180000,Credit Card,Mumbai
+ORD2784,CUST272,2026-11-14,Python Book,Books,2,600,1200,UPI,Mumbai
+ORD2785,CUST128,2025-08-23,Laptop,Electronics,5,45000,225000,Debit Card,Hyderabad
+ORD2786,CUST249,2026-12-05,Python Book,Books,4,600,2400,Net Banking,Delhi
+ORD2787,CUST166,2025-12-14,Mobile,Electronics,3,20000,60000,UPI,Delhi
+ORD2788,CUST286,2026-11-28,Cookware,Home & Kitchen,3,2000,6000,Credit Card,Pune
+ORD2789,CUST098,2026-07-08,Furniture,Home & Kitchen,3,12000,36000,Debit Card,Bangalore
+ORD2790,CUST077,2025-02-14,Novel,Books,4,400,1600,UPI,Pune
+ORD2791,CUST092,2025-01-22,Business Book,Books,5,700,3500,UPI,Mumbai
+ORD2792,CUST179,2025-08-26,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Mumbai
+ORD2793,CUST265,2025-04-22,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Ahmedabad
+ORD2794,CUST191,2025-11-21,Mobile,Electronics,2,20000,40000,Net Banking,Delhi
+ORD2795,CUST014,2026-10-31,Data Science Book,Books,5,900,4500,Net Banking,Bangalore
+ORD2796,CUST038,2026-11-30,Smartwatch,Electronics,3,5000,15000,Cash on Delivery,Kolkata
+ORD2797,CUST035,2026-12-28,Lamp,Home & Kitchen,2,1500,3000,Cash on Delivery,Kolkata
+ORD2798,CUST252,2025-01-08,Novel,Books,1,400,400,Debit Card,Ahmedabad
+ORD2799,CUST197,2026-10-16,Business Book,Books,2,700,1400,Debit Card,Bangalore
+ORD2800,CUST168,2025-02-20,Mixer,Home & Kitchen,5,3500,17500,UPI,Delhi
+ORD2801,CUST255,2025-01-11,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Pune
+ORD2802,CUST228,2026-10-02,Furniture,Home & Kitchen,4,12000,48000,Debit Card,Delhi
+ORD2803,CUST045,2026-09-09,Python Book,Books,2,600,1200,Net Banking,Mumbai
+ORD2804,CUST225,2025-05-22,Business Book,Books,1,700,700,Credit Card,Kolkata
+ORD2805,CUST207,2025-06-26,Furniture,Home & Kitchen,5,12000,60000,UPI,Ahmedabad
+ORD2806,CUST056,2026-06-11,Mobile,Electronics,3,20000,60000,UPI,Ahmedabad
+ORD2807,CUST008,2026-04-22,Mixer,Home & Kitchen,1,3500,3500,Debit Card,Delhi
+ORD2808,CUST231,2026-01-18,Furniture,Home & Kitchen,3,12000,36000,UPI,Mumbai
+ORD2809,CUST018,2025-01-12,Python Book,Books,3,600,1800,Net Banking,Pune
+ORD2810,CUST218,2025-10-05,Mobile,Electronics,5,20000,100000,Net Banking,Pune
+ORD2811,CUST077,2026-06-05,Novel,Books,4,400,1600,Net Banking,Chennai
+ORD2812,CUST172,2025-11-23,Python Book,Books,1,600,600,Credit Card,Mumbai
+ORD2813,CUST164,2026-01-07,Smartwatch,Electronics,1,5000,5000,Net Banking,Delhi
+ORD2814,CUST155,2025-09-14,Data Science Book,Books,4,900,3600,Net Banking,Hyderabad
+ORD2815,CUST259,2025-11-03,Furniture,Home & Kitchen,2,12000,24000,Net Banking,Chennai
+ORD2816,CUST187,2026-01-08,Data Science Book,Books,5,900,4500,UPI,Delhi
+ORD2817,CUST051,2025-06-27,Lamp,Home & Kitchen,2,1500,3000,Net Banking,Mumbai
+ORD2818,CUST048,2026-01-16,Laptop,Electronics,2,45000,90000,Debit Card,Mumbai
+ORD2819,CUST015,2025-11-21,Headphones,Electronics,4,2500,10000,Net Banking,Delhi
+ORD2820,CUST134,2026-03-31,Jeans,Clothing,1,1800,1800,Debit Card,Mumbai
+ORD2821,CUST021,2025-05-29,Python Book,Books,5,600,3000,Debit Card,Hyderabad
+ORD2822,CUST043,2026-03-01,Laptop,Electronics,2,45000,90000,Cash on Delivery,Delhi
+ORD2823,CUST053,2026-08-19,Shoes,Clothing,1,2500,2500,Cash on Delivery,Delhi
+ORD2824,CUST286,2025-03-29,Lamp,Home & Kitchen,4,1500,6000,Cash on Delivery,Kolkata
+ORD2825,CUST221,2026-03-04,Novel,Books,5,400,2000,Net Banking,Chennai
+ORD2826,CUST049,2025-10-04,Cookware,Home & Kitchen,2,2000,4000,Cash on Delivery,Ahmedabad
+ORD2827,CUST015,2025-08-22,Lamp,Home & Kitchen,3,1500,4500,Net Banking,Hyderabad
+ORD2828,CUST052,2025-11-15,Laptop,Electronics,1,45000,45000,Cash on Delivery,Chennai
+ORD2829,CUST043,2026-10-09,Mobile,Electronics,4,20000,80000,Net Banking,Delhi
+ORD2830,CUST255,2025-12-02,Mobile,Electronics,4,20000,80000,Credit Card,Pune
+ORD2831,CUST195,2025-08-30,Mobile,Electronics,3,20000,60000,Net Banking,Bangalore
+ORD2832,CUST108,2026-03-29,Smartwatch,Electronics,4,5000,20000,Credit Card,Bangalore
+ORD2833,CUST083,2025-05-11,Smartwatch,Electronics,1,5000,5000,UPI,Kolkata
+ORD2834,CUST290,2025-04-15,Laptop,Electronics,3,45000,135000,Debit Card,Mumbai
+ORD2835,CUST259,2026-09-06,Business Book,Books,5,700,3500,Debit Card,Delhi
+ORD2836,CUST251,2025-11-27,Laptop,Electronics,1,45000,45000,UPI,Pune
+ORD2837,CUST065,2026-01-22,Cookware,Home & Kitchen,5,2000,10000,Credit Card,Kolkata
+ORD2838,CUST030,2025-09-23,Business Book,Books,1,700,700,Debit Card,Hyderabad
+ORD2839,CUST184,2025-11-26,Python Book,Books,5,600,3000,Net Banking,Hyderabad
+ORD2840,CUST258,2025-11-10,Cookware,Home & Kitchen,4,2000,8000,Credit Card,Chennai
+ORD2841,CUST029,2025-09-28,T-Shirt,Clothing,5,800,4000,UPI,Mumbai
+ORD2842,CUST107,2025-08-08,Headphones,Electronics,3,2500,7500,Credit Card,Mumbai
+ORD2843,CUST060,2026-06-30,Python Book,Books,1,600,600,Cash on Delivery,Bangalore
+ORD2844,CUST231,2025-10-02,Jacket,Clothing,2,3000,6000,Net Banking,Hyderabad
+ORD2845,CUST166,2025-05-08,Mobile,Electronics,3,20000,60000,Debit Card,Ahmedabad
+ORD2846,CUST195,2026-01-29,Furniture,Home & Kitchen,3,12000,36000,Credit Card,Chennai
+ORD2847,CUST280,2025-11-29,Python Book,Books,4,600,2400,Net Banking,Hyderabad
+ORD2848,CUST098,2025-04-30,Smartwatch,Electronics,1,5000,5000,Cash on Delivery,Bangalore
+ORD2849,CUST140,2025-05-29,Lamp,Home & Kitchen,3,1500,4500,Credit Card,Mumbai
+ORD2850,CUST044,2025-03-19,Jeans,Clothing,1,1800,1800,Net Banking,Mumbai
+ORD2851,CUST144,2025-04-19,Jacket,Clothing,3,3000,9000,Debit Card,Chennai
+ORD2852,CUST243,2025-09-21,Jeans,Clothing,3,1800,5400,Net Banking,Kolkata
+ORD2853,CUST087,2026-06-19,Jeans,Clothing,3,1800,5400,Cash on Delivery,Bangalore
+ORD2854,CUST266,2025-06-24,Novel,Books,2,400,800,Debit Card,Kolkata
+ORD2855,CUST055,2026-06-27,Jacket,Clothing,4,3000,12000,UPI,Mumbai
+ORD2856,CUST147,2026-04-30,Lamp,Home & Kitchen,5,1500,7500,Net Banking,Chennai
+ORD2857,CUST028,2026-04-12,Data Science Book,Books,5,900,4500,Credit Card,Hyderabad
+ORD2858,CUST300,2026-11-13,Python Book,Books,4,600,2400,Credit Card,Chennai
+ORD2859,CUST156,2025-03-15,T-Shirt,Clothing,2,800,1600,Debit Card,Kolkata
+ORD2860,CUST236,2026-12-13,Business Book,Books,3,700,2100,UPI,Mumbai
+ORD2861,CUST233,2026-08-21,Data Science Book,Books,1,900,900,UPI,Pune
+ORD2862,CUST108,2025-06-14,Headphones,Electronics,3,2500,7500,Net Banking,Bangalore
+ORD2863,CUST060,2026-04-27,Shoes,Clothing,5,2500,12500,Debit Card,Bangalore
+ORD2864,CUST033,2025-02-13,Smartwatch,Electronics,5,5000,25000,UPI,Mumbai
+ORD2865,CUST287,2025-10-13,Business Book,Books,4,700,2800,Debit Card,Hyderabad
+ORD2866,CUST244,2026-10-26,Data Science Book,Books,4,900,3600,Debit Card,Delhi
+ORD2867,CUST091,2025-07-19,Shoes,Clothing,4,2500,10000,UPI,Kolkata
+ORD2868,CUST078,2025-05-10,Headphones,Electronics,5,2500,12500,Net Banking,Kolkata
+ORD2869,CUST291,2026-06-19,Jeans,Clothing,2,1800,3600,Net Banking,Chennai
+ORD2870,CUST067,2025-06-24,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Ahmedabad
+ORD2871,CUST284,2026-04-20,Jeans,Clothing,3,1800,5400,Cash on Delivery,Pune
+ORD2872,CUST120,2026-12-04,Mobile,Electronics,5,20000,100000,Cash on Delivery,Kolkata
+ORD2873,CUST235,2026-10-24,Laptop,Electronics,5,45000,225000,Net Banking,Delhi
+ORD2874,CUST046,2025-02-16,Headphones,Electronics,3,2500,7500,Cash on Delivery,Ahmedabad
+ORD2875,CUST006,2025-05-24,T-Shirt,Clothing,1,800,800,Cash on Delivery,Kolkata
+ORD2876,CUST222,2025-02-21,Data Science Book,Books,5,900,4500,Net Banking,Delhi
+ORD2877,CUST019,2026-01-27,Mixer,Home & Kitchen,2,3500,7000,Debit Card,Kolkata
+ORD2878,CUST227,2025-07-05,Smartwatch,Electronics,1,5000,5000,Credit Card,Ahmedabad
+ORD2879,CUST256,2025-06-29,Business Book,Books,2,700,1400,Cash on Delivery,Kolkata
+ORD2880,CUST210,2026-05-28,T-Shirt,Clothing,5,800,4000,Debit Card,Mumbai
+ORD2881,CUST232,2025-12-30,Cookware,Home & Kitchen,4,2000,8000,Net Banking,Hyderabad
+ORD2882,CUST296,2025-02-03,Business Book,Books,5,700,3500,Debit Card,Pune
+ORD2883,CUST078,2025-06-21,Laptop,Electronics,4,45000,180000,Cash on Delivery,Delhi
+ORD2884,CUST007,2025-06-09,Novel,Books,5,400,2000,Credit Card,Ahmedabad
+ORD2885,CUST203,2025-10-15,Laptop,Electronics,1,45000,45000,Net Banking,Ahmedabad
+ORD2886,CUST184,2025-01-27,Jeans,Clothing,2,1800,3600,Net Banking,Kolkata
+ORD2887,CUST104,2025-09-02,Laptop,Electronics,4,45000,180000,Net Banking,Bangalore
+ORD2888,CUST125,2026-06-21,Shoes,Clothing,4,2500,10000,Credit Card,Delhi
+ORD2889,CUST019,2026-11-13,Jeans,Clothing,1,1800,1800,Net Banking,Bangalore
+ORD2890,CUST037,2026-11-20,T-Shirt,Clothing,1,800,800,UPI,Ahmedabad
+ORD2891,CUST046,2026-01-27,Mixer,Home & Kitchen,3,3500,10500,Cash on Delivery,Pune
+ORD2892,CUST233,2026-08-29,Furniture,Home & Kitchen,2,12000,24000,Credit Card,Ahmedabad
+ORD2893,CUST046,2026-05-23,Jacket,Clothing,5,3000,15000,Debit Card,Mumbai
+ORD2894,CUST157,2026-05-26,Smartwatch,Electronics,2,5000,10000,Net Banking,Kolkata
+ORD2895,CUST250,2026-07-25,Furniture,Home & Kitchen,2,12000,24000,Net Banking,Pune
+ORD2896,CUST113,2026-09-13,T-Shirt,Clothing,1,800,800,UPI,Pune
+ORD2897,CUST016,2026-07-10,Shoes,Clothing,4,2500,10000,UPI,Kolkata
+ORD2898,CUST260,2025-11-16,Data Science Book,Books,2,900,1800,Debit Card,Kolkata
+ORD2899,CUST056,2026-06-28,Novel,Books,4,400,1600,UPI,Kolkata
+ORD2900,CUST200,2026-11-04,Mixer,Home & Kitchen,4,3500,14000,UPI,Bangalore
+ORD2901,CUST141,2026-09-30,Lamp,Home & Kitchen,4,1500,6000,Credit Card,Chennai
+ORD2902,CUST048,2025-03-19,T-Shirt,Clothing,4,800,3200,UPI,Pune
+ORD2903,CUST282,2026-07-16,Jacket,Clothing,2,3000,6000,UPI,Hyderabad
+ORD2904,CUST061,2026-04-25,Python Book,Books,5,600,3000,Debit Card,Mumbai
+ORD2905,CUST240,2026-08-24,Furniture,Home & Kitchen,5,12000,60000,UPI,Ahmedabad
+ORD2906,CUST166,2025-03-28,Jeans,Clothing,1,1800,1800,Cash on Delivery,Chennai
+ORD2907,CUST141,2025-04-13,Jeans,Clothing,2,1800,3600,Cash on Delivery,Ahmedabad
+ORD2908,CUST264,2026-12-02,Business Book,Books,1,700,700,Credit Card,Mumbai
+ORD2909,CUST228,2026-12-01,Headphones,Electronics,5,2500,12500,Debit Card,Pune
+ORD2910,CUST133,2025-12-17,Smartwatch,Electronics,2,5000,10000,Cash on Delivery,Hyderabad
+ORD2911,CUST280,2025-09-20,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Bangalore
+ORD2912,CUST170,2026-08-21,Smartwatch,Electronics,2,5000,10000,Credit Card,Kolkata
+ORD2913,CUST252,2026-06-11,Furniture,Home & Kitchen,1,12000,12000,Debit Card,Bangalore
+ORD2914,CUST089,2025-05-05,Laptop,Electronics,1,45000,45000,Debit Card,Kolkata
+ORD2915,CUST068,2025-11-17,Jeans,Clothing,5,1800,9000,Cash on Delivery,Hyderabad
+ORD2916,CUST100,2025-09-09,T-Shirt,Clothing,4,800,3200,Net Banking,Chennai
+ORD2917,CUST201,2025-08-05,Business Book,Books,2,700,1400,Debit Card,Kolkata
+ORD2918,CUST256,2025-01-12,Novel,Books,3,400,1200,Cash on Delivery,Ahmedabad
+ORD2919,CUST273,2026-11-22,Python Book,Books,4,600,2400,Cash on Delivery,Ahmedabad
+ORD2920,CUST109,2025-06-17,Smartwatch,Electronics,2,5000,10000,Net Banking,Bangalore
+ORD2921,CUST079,2026-04-05,Laptop,Electronics,1,45000,45000,Credit Card,Pune
+ORD2922,CUST017,2026-05-11,Laptop,Electronics,4,45000,180000,UPI,Chennai
+ORD2923,CUST069,2026-12-28,Mobile,Electronics,1,20000,20000,UPI,Chennai
+ORD2924,CUST269,2026-03-30,Cookware,Home & Kitchen,1,2000,2000,Debit Card,Kolkata
+ORD2925,CUST138,2025-02-20,Furniture,Home & Kitchen,4,12000,48000,Cash on Delivery,Mumbai
+ORD2926,CUST042,2025-02-26,Shoes,Clothing,5,2500,12500,Credit Card,Mumbai
+ORD2927,CUST026,2026-02-14,Jacket,Clothing,1,3000,3000,Net Banking,Mumbai
+ORD2928,CUST106,2026-04-09,T-Shirt,Clothing,5,800,4000,Cash on Delivery,Bangalore
+ORD2929,CUST224,2025-09-21,Mobile,Electronics,2,20000,40000,Credit Card,Ahmedabad
+ORD2930,CUST172,2025-09-22,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Pune
+ORD2931,CUST026,2025-02-03,Data Science Book,Books,3,900,2700,Credit Card,Pune
+ORD2932,CUST168,2026-09-23,Mixer,Home & Kitchen,5,3500,17500,Credit Card,Ahmedabad
+ORD2933,CUST062,2025-02-15,Furniture,Home & Kitchen,5,12000,60000,Cash on Delivery,Ahmedabad
+ORD2934,CUST016,2025-12-26,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Mumbai
+ORD2935,CUST265,2026-03-23,T-Shirt,Clothing,3,800,2400,Net Banking,Delhi
+ORD2936,CUST152,2025-10-17,Business Book,Books,1,700,700,UPI,Delhi
+ORD2937,CUST096,2026-01-05,Mixer,Home & Kitchen,2,3500,7000,Net Banking,Delhi
+ORD2938,CUST118,2025-01-05,Business Book,Books,3,700,2100,Net Banking,Ahmedabad
+ORD2939,CUST128,2025-05-04,T-Shirt,Clothing,2,800,1600,Net Banking,Hyderabad
+ORD2940,CUST116,2026-12-01,Headphones,Electronics,4,2500,10000,Credit Card,Ahmedabad
+ORD2941,CUST070,2025-12-17,Furniture,Home & Kitchen,2,12000,24000,Credit Card,Ahmedabad
+ORD2942,CUST065,2025-11-22,Laptop,Electronics,5,45000,225000,Cash on Delivery,Kolkata
+ORD2943,CUST093,2025-09-25,Furniture,Home & Kitchen,3,12000,36000,UPI,Chennai
+ORD2944,CUST062,2025-10-27,Furniture,Home & Kitchen,4,12000,48000,Credit Card,Delhi
+ORD2945,CUST222,2026-04-23,Headphones,Electronics,5,2500,12500,UPI,Pune
+ORD2946,CUST205,2025-09-24,Shoes,Clothing,3,2500,7500,Credit Card,Ahmedabad
+ORD2947,CUST055,2026-12-22,Smartwatch,Electronics,5,5000,25000,Cash on Delivery,Kolkata
+ORD2948,CUST138,2025-06-23,Python Book,Books,3,600,1800,Credit Card,Kolkata
+ORD2949,CUST242,2025-10-31,Headphones,Electronics,2,2500,5000,Cash on Delivery,Bangalore
+ORD2950,CUST250,2026-08-04,Jeans,Clothing,5,1800,9000,Debit Card,Ahmedabad
+ORD2951,CUST095,2026-03-22,Laptop,Electronics,5,45000,225000,Credit Card,Bangalore
+ORD2952,CUST236,2025-06-11,Shoes,Clothing,1,2500,2500,Cash on Delivery,Delhi
+ORD2953,CUST125,2026-11-13,Mixer,Home & Kitchen,1,3500,3500,UPI,Mumbai
+ORD2954,CUST293,2025-06-11,Mobile,Electronics,2,20000,40000,Debit Card,Pune
+ORD2955,CUST040,2025-09-30,Novel,Books,5,400,2000,Credit Card,Hyderabad
+ORD2956,CUST107,2025-11-24,Laptop,Electronics,5,45000,225000,Cash on Delivery,Kolkata
+ORD2957,CUST024,2026-06-24,Jacket,Clothing,1,3000,3000,Net Banking,Mumbai
+ORD2958,CUST003,2026-02-25,Jacket,Clothing,3,3000,9000,Net Banking,Ahmedabad
+ORD2959,CUST003,2025-07-12,Headphones,Electronics,1,2500,2500,Credit Card,Hyderabad
+ORD2960,CUST034,2026-10-11,Shoes,Clothing,3,2500,7500,Net Banking,Delhi
+ORD2961,CUST257,2025-03-30,Novel,Books,4,400,1600,Cash on Delivery,Kolkata
+ORD2962,CUST180,2026-06-06,Python Book,Books,3,600,1800,Cash on Delivery,Pune
+ORD2963,CUST176,2026-11-17,Mobile,Electronics,4,20000,80000,Debit Card,Hyderabad
+ORD2964,CUST110,2026-01-05,Cookware,Home & Kitchen,3,2000,6000,Debit Card,Mumbai
+ORD2965,CUST010,2026-05-04,Laptop,Electronics,3,45000,135000,Debit Card,Ahmedabad
+ORD2966,CUST112,2026-06-20,Furniture,Home & Kitchen,5,12000,60000,Cash on Delivery,Pune
+ORD2967,CUST196,2026-06-29,Smartwatch,Electronics,4,5000,20000,Debit Card,Chennai
+ORD2968,CUST268,2025-01-11,Shoes,Clothing,4,2500,10000,Debit Card,Hyderabad
+ORD2969,CUST259,2025-01-03,Business Book,Books,3,700,2100,Credit Card,Ahmedabad
+ORD2970,CUST107,2026-02-28,Shoes,Clothing,3,2500,7500,Cash on Delivery,Chennai
+ORD2971,CUST277,2025-08-24,Data Science Book,Books,5,900,4500,Debit Card,Kolkata
+ORD2972,CUST214,2026-02-16,Mobile,Electronics,2,20000,40000,Cash on Delivery,Delhi
+ORD2973,CUST110,2026-07-03,Mobile,Electronics,1,20000,20000,Debit Card,Ahmedabad
+ORD2974,CUST124,2025-10-06,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Kolkata
+ORD2975,CUST030,2025-04-25,Shoes,Clothing,3,2500,7500,Debit Card,Hyderabad
+ORD2976,CUST215,2025-01-15,Furniture,Home & Kitchen,2,12000,24000,UPI,Ahmedabad
+ORD2977,CUST211,2026-06-07,Python Book,Books,5,600,3000,Credit Card,Pune
+ORD2978,CUST050,2026-08-07,Headphones,Electronics,5,2500,12500,UPI,Mumbai
+ORD2979,CUST048,2025-09-05,Headphones,Electronics,4,2500,10000,Net Banking,Mumbai
+ORD2980,CUST038,2025-12-23,Data Science Book,Books,1,900,900,Credit Card,Hyderabad
+ORD2981,CUST036,2026-02-17,Shoes,Clothing,4,2500,10000,Credit Card,Kolkata
+ORD2982,CUST228,2025-04-24,Laptop,Electronics,2,45000,90000,UPI,Delhi
+ORD2983,CUST069,2026-05-24,Jeans,Clothing,3,1800,5400,Cash on Delivery,Mumbai
+ORD2984,CUST036,2026-02-21,Mixer,Home & Kitchen,3,3500,10500,Debit Card,Ahmedabad
+ORD2985,CUST248,2025-04-11,Shoes,Clothing,2,2500,5000,Credit Card,Mumbai
+ORD2986,CUST278,2026-06-13,Furniture,Home & Kitchen,4,12000,48000,Net Banking,Pune
+ORD2987,CUST096,2026-01-30,Laptop,Electronics,2,45000,90000,Cash on Delivery,Ahmedabad
+ORD2988,CUST181,2025-08-23,Novel,Books,1,400,400,Debit Card,Delhi
+ORD2989,CUST027,2026-10-20,Cookware,Home & Kitchen,2,2000,4000,Net Banking,Bangalore
+ORD2990,CUST219,2025-04-28,Smartwatch,Electronics,3,5000,15000,Credit Card,Pune
+ORD2991,CUST207,2026-09-15,Lamp,Home & Kitchen,1,1500,1500,Debit Card,Chennai
+ORD2992,CUST285,2026-10-02,Laptop,Electronics,5,45000,225000,Net Banking,Ahmedabad
+ORD2993,CUST117,2025-03-11,Jeans,Clothing,3,1800,5400,Cash on Delivery,Ahmedabad
+ORD2994,CUST089,2025-05-17,Novel,Books,2,400,800,Debit Card,Chennai
+ORD2995,CUST100,2025-05-09,Laptop,Electronics,3,45000,135000,Debit Card,Bangalore
+ORD2996,CUST104,2026-07-21,Mobile,Electronics,4,20000,80000,Net Banking,Bangalore
+ORD2997,CUST187,2026-10-24,Data Science Book,Books,1,900,900,Credit Card,Chennai
+ORD2998,CUST211,2025-01-25,T-Shirt,Clothing,4,800,3200,Cash on Delivery,Chennai
+ORD2999,CUST066,2026-07-19,Data Science Book,Books,4,900,3600,Credit Card,Kolkata
+ORD3000,CUST104,2025-07-23,Novel,Books,2,400,800,Cash on Delivery,Chennai
